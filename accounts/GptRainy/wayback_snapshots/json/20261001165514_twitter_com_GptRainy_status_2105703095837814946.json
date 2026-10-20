@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105703083674304512"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2105703095837814946",
+    "created_at": "2026-10-01T16:55:14.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T17:55:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105703095837814946"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/l6dcEpn2BY",
+          "end": 34,
+          "expanded_url": "https://x.com/GptRainy/status/2105703095837814946/photo/1",
+          "media_key": "3_2105703083674304512",
+          "start": 11,
+          "url": "https://t.co/l6dcEpn2BY"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/GptRainy/status/2105697943747715247",
+          "start": 35,
+          "url": "https://t.co/ul1OnsInRU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105703095837814946",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2105703083674304512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105697943747715247",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "什么官方小手机🙀🙀🙀 https://t.co/l6dcEpn2BY https://t.co/ul1OnsInRU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2354,
+        "media_key": "3_2105703083674304512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTj1zFDaAAAhmNO.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2354,
+        "media_key": "3_2105697926949531651",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTjxG6wacAMtYuu.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2354,
+        "media_key": "3_2105697935300390920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTjxHZ3acAgI1Uc.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105703083674304512"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2105703095837814946",
+        "created_at": "2026-10-01T16:55:14.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T17:55:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105703095837814946"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l6dcEpn2BY",
+              "end": 34,
+              "expanded_url": "https://x.com/GptRainy/status/2105703095837814946/photo/1",
+              "media_key": "3_2105703083674304512",
+              "start": 11,
+              "url": "https://t.co/l6dcEpn2BY"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/GptRainy/status/2105697943747715247",
+              "start": 35,
+              "url": "https://t.co/ul1OnsInRU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105703095837814946",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105703083674304512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105697943747715247",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "什么官方小手机🙀🙀🙀 https://t.co/l6dcEpn2BY https://t.co/ul1OnsInRU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105697926949531651",
+            "3_2105697935300390920"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105697943747715247",
+        "created_at": "2026-10-01T16:34:46.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T17:34:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105697943747715247"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IZWbRiHzei",
+              "end": 68,
+              "expanded_url": "https://x.com/GptRainy/status/2105697943747715247/photo/1",
+              "media_key": "3_2105697926949531651",
+              "start": 45,
+              "url": "https://t.co/IZWbRiHzei"
+            },
+            {
+              "display_url": "pic.x.com/IZWbRiHzei",
+              "end": 68,
+              "expanded_url": "https://x.com/GptRainy/status/2105697943747715247/photo/1",
+              "media_key": "3_2105697935300390920",
+              "start": 45,
+              "url": "https://t.co/IZWbRiHzei"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105697943747715247",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105697926949531651"
+          },
+          {
+            "media_key": "3_2105697935300390920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 33,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "妈呀，oai你真做打电话啊🥵\n给我弄社恐了，而且和真人一样第一次打电话还不接，第二次才接 https://t.co/IZWbRiHzei"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2105703095837814946",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1459,
+          "following_count": 802,
+          "like_count": 2394,
+          "listed_count": 0,
+          "media_count": 369,
+          "tweet_count": 1360
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

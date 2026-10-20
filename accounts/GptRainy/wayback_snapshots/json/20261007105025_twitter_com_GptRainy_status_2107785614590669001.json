@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2107785614590669001",
+    "created_at": "2026-10-07T10:50:25.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T11:50:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107785614590669001"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1599424980818591744",
+          "start": 3,
+          "username": "kikicoco5743"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107785614590669001",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107705729092358197",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kikicoco5743: 我每天晚上都会幻想自己被草才能睡得着…不知道有没有人和我一样…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2107785614590669001",
+        "created_at": "2026-10-07T10:50:25.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T11:50:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107785614590669001"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1599424980818591744",
+              "start": 3,
+              "username": "kikicoco5743"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107785614590669001",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107705729092358197",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kikicoco5743: 我每天晚上都会幻想自己被草才能睡得着…不知道有没有人和我一样…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1599424980818591744",
+        "conversation_id": "2107705729092358197",
+        "created_at": "2026-10-07T05:32:59.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T06:32:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107705729092358197"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107705729092358197",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1256,
+          "like_count": 18,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我每天晚上都会幻想自己被草才能睡得着…不知道有没有人和我一样…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2107785614590669001",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1653,
+          "following_count": 935,
+          "like_count": 2765,
+          "listed_count": 0,
+          "media_count": 384,
+          "tweet_count": 1508
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-04T15:27:05.000Z",
+        "description": "负能量 l 焦虑症 l 非健全 l 跨🏳️‍⚧️l 碎碎念 l 友跨友一切 l 请不要骂我…我是玻璃心…\n此号会发负能量不喜欢的可以走了别来骂我…\n由于不想在大号上发负能量…\n所以专门开了个小号…\n（话说为什么小号创建时间比大号还久）",
+        "id": "1599424980818591744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107781236555227527",
+        "name": "葵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599424980818591744/1790907096",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105824516169674752/kmqV7KhP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 293,
+          "like_count": 1029,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 284
+        },
+        "url": "",
+        "username": "kikicoco5743",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

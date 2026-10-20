@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2104840599925121028",
+    "created_at": "2026-09-29T08:38:10.000Z",
+    "display_text_range": [
+      12,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-29T09:38:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104853226751484070"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1953494498173960192",
+          "start": 0,
+          "username": "Life_Amess"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104853226751484070",
+    "in_reply_to_user_id": "1953494498173960192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104840599925121028",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Life_Amess 对的，model is model"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2104840599925121028",
+        "created_at": "2026-09-29T08:38:10.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T09:38:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104853226751484070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1953494498173960192",
+              "start": 0,
+              "username": "Life_Amess"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104853226751484070",
+        "in_reply_to_user_id": "1953494498173960192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104840599925121028",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Life_Amess 对的，model is model"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1953494498173960192",
+        "conversation_id": "2104840599925121028",
+        "created_at": "2026-09-29T07:47:59.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T08:47:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104840599925121028"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gptrainy/statu…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/gptrainy/status/2104522784991072265",
+              "start": 24,
+              "url": "https://t.co/J8eINiJOPi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104840599925121028",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104522784991072265",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的评价是两个公鱼母鱼都丑得要死并且都很蠢很土 https://t.co/J8eINiJOPi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2104853226751484070",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1444,
+          "following_count": 799,
+          "like_count": 2341,
+          "listed_count": 0,
+          "media_count": 359,
+          "tweet_count": 1315
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-07T16:32:49.000Z",
+        "description": "创伤、酒鬼、吸烟者、受虐狂、自残",
+        "id": "1953494498173960192",
+        "is_identity_verified": false,
+        "location": "🚪52",
+        "most_recent_tweet_id": "2104843270270616047",
+        "name": "在谁的怀中会有感觉",
+        "pinned_tweet_id": "2090165488043323718",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1953494498173960192/1781342687",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1953684709134778368/rCQABMWg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 60,
+          "following_count": 69,
+          "like_count": 1984,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 743
+        },
+        "url": "",
+        "username": "Life_Amess",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

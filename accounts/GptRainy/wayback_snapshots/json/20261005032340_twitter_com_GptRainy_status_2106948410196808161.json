@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2106849329277554943",
+    "created_at": "2026-10-05T03:23:40.000Z",
+    "display_text_range": [
+      26,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T04:23:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106948410196808161"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "732358673725431808",
+          "start": 0,
+          "username": "hujiangcong1"
+        },
+        {
+          "end": 25,
+          "id": "2081144472956755968",
+          "start": 14,
+          "username": "xiaomabosn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106948410196808161",
+    "in_reply_to_user_id": "732358673725431808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106911498513879532",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hujiangcong1 @xiaomabosn source：哥们"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2106849329277554943",
+        "created_at": "2026-10-05T03:23:40.000Z",
+        "display_text_range": [
+          26,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T04:23:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106948410196808161"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "732358673725431808",
+              "start": 0,
+              "username": "hujiangcong1"
+            },
+            {
+              "end": 25,
+              "id": "2081144472956755968",
+              "start": 14,
+              "username": "xiaomabosn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106948410196808161",
+        "in_reply_to_user_id": "732358673725431808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106911498513879532",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hujiangcong1 @xiaomabosn source：哥们"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "732358673725431808",
+        "conversation_id": "2106849329277554943",
+        "created_at": "2026-10-05T00:57:00.000Z",
+        "display_text_range": [
+          12,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T01:57:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106911498513879532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2081144472956755968",
+              "start": 0,
+              "username": "xiaomabosn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106911498513879532",
+        "in_reply_to_user_id": "2081144472956755968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2784,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106910939933229140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaomabosn 光X上退订转Claude都数不过来了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2106948410196808161",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1485,
+          "following_count": 859,
+          "like_count": 2582,
+          "listed_count": 0,
+          "media_count": 377,
+          "tweet_count": 1442
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-05-16T23:54:49.000Z",
+        "description": "心理咨询师/个人成长博主/AI哲学学习与研究\n懂心理学、懂脑科学、懂哲学、懂AI",
+        "id": "732358673725431808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106940915738902566",
+        "name": "相宁",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/732358673725431808/1789850787",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094945188057960448/MqDBWPzj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1632,
+          "following_count": 1676,
+          "like_count": 1922,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 811
+        },
+        "url": "",
+        "username": "hujiangcong1",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-25T22:29:09.000Z",
+        "description": "Building for a world of AI agents. Owner of https://t.co/LWmgllNdbi. Product designer, engineer, photographer & occasional troublemaker @ PingCAP. New account in x.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "mem9.ai",
+                "end": 67,
+                "expanded_url": "http://mem9.ai",
+                "start": 44,
+                "url": "https://t.co/LWmgllNdbi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/bosn/",
+                "end": 23,
+                "expanded_url": "https://github.com/bosn/",
+                "start": 0,
+                "url": "https://t.co/qxVWLD8AJE"
+              }
+            ]
+          }
+        },
+        "id": "2081144472956755968",
+        "is_identity_verified": false,
+        "location": "Beijing, China",
+        "most_recent_tweet_id": "2106910939933229140",
+        "name": "Bosn Ma",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081144472956755968/1785018986",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099642435785936896/RiTcCLp6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 81,
+          "following_count": 433,
+          "like_count": 2493,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 452
+        },
+        "url": "https://t.co/qxVWLD8AJE",
+        "username": "xiaomabosn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

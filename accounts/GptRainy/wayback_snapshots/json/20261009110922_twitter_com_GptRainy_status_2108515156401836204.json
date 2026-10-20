@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108515156401836204",
+    "created_at": "2026-10-09T11:09:22.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T12:09:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108515156401836204"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/geminitoofly/s…",
+          "end": 79,
+          "expanded_url": "https://twitter.com/geminitoofly/status/2108274353699717518",
+          "start": 56,
+          "url": "https://t.co/zxcKhCpPTM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108515156401836204",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108274353699717518",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "this is web... the angriest one always gets found first https://t.co/zxcKhCpPTM"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108515156401836204",
+        "created_at": "2026-10-09T11:09:22.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T12:09:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108515156401836204"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/geminitoofly/s…",
+              "end": 79,
+              "expanded_url": "https://twitter.com/geminitoofly/status/2108274353699717518",
+              "start": 56,
+              "url": "https://t.co/zxcKhCpPTM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108515156401836204",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108274353699717518",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "this is web... the angriest one always gets found first https://t.co/zxcKhCpPTM"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "836781038726696960",
+        "conversation_id": "2108274353699717518",
+        "created_at": "2026-10-08T19:12:30.000Z",
+        "display_text_range": [
+          0,
+          247
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T20:12:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108274353699717518"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108274353699717518",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 23508,
+          "like_count": 779,
+          "quote_count": 32,
+          "reply_count": 105,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "as a dues paying DSA member who canvassed for Zohran, its really annoying that centrist dems are letting the most annoying leftists speak for all of us. no one is fr mad at Mamdani besides a handful of loud people who are mad at everything anyways"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108515156401836204",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1704,
+          "following_count": 966,
+          "like_count": 2873,
+          "listed_count": 0,
+          "media_count": 395,
+          "tweet_count": 1571
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-03-01T03:32:01.000Z",
+        "description": "leading ur fav rollouts @amethystcollab | writing about them @forbes",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 24,
+                "username": "amethystcollab"
+              },
+              {
+                "end": 68,
+                "start": 61,
+                "username": "forbes"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "amethyst-collab.com",
+                "end": 23,
+                "expanded_url": "http://amethyst-collab.com",
+                "start": 0,
+                "url": "https://t.co/cIgqpYLfGX"
+              }
+            ]
+          }
+        },
+        "id": "836781038726696960",
+        "is_identity_verified": false,
+        "location": "brooklyn for now, DC forever",
+        "most_recent_tweet_id": "2108291267306070343",
+        "name": "olivia",
+        "pinned_tweet_id": "1901016072758718693",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/836781038726696960/1720447852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1945294191136784384/EVD2Rrga_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14255,
+          "following_count": 1978,
+          "like_count": 108517,
+          "listed_count": 59,
+          "media_count": 2017,
+          "tweet_count": 39160
+        },
+        "url": "https://t.co/cIgqpYLfGX",
+        "username": "geminitoofly",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

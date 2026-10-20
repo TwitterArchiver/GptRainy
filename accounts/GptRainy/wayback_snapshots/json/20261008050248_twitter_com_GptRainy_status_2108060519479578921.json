@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108060503864123392"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2108060519479578921",
+    "created_at": "2026-10-08T05:02:48.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T06:02:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108060519479578921"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/8Q4pZqlt1D",
+          "end": 29,
+          "expanded_url": "https://x.com/GptRainy/status/2108060519479578921/photo/1",
+          "media_key": "3_2108060503864123392",
+          "start": 6,
+          "url": "https://t.co/8Q4pZqlt1D"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 53,
+          "expanded_url": "https://twitter.com/GptRainy/status/2108058703396233233",
+          "start": 30,
+          "url": "https://t.co/uXKaooJnEK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108060519479578921",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108060503864123392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108058703396233233",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我震惊瘫坐 https://t.co/8Q4pZqlt1D https://t.co/uXKaooJnEK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1647,
+        "media_key": "3_2108060503864123392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFV2_naIAAnp_u.jpg",
+        "width": 1327
+      },
+      {
+        "height": 894,
+        "media_key": "3_2108058563642064896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFUGDubAAACgWq.jpg",
+        "width": 1294
+      },
+      {
+        "height": 1796,
+        "media_key": "3_2108058694017785856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFUNpaaoAA0I61.jpg",
+        "width": 1349
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108060503864123392"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108060519479578921",
+        "created_at": "2026-10-08T05:02:48.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T06:02:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108060519479578921"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8Q4pZqlt1D",
+              "end": 29,
+              "expanded_url": "https://x.com/GptRainy/status/2108060519479578921/photo/1",
+              "media_key": "3_2108060503864123392",
+              "start": 6,
+              "url": "https://t.co/8Q4pZqlt1D"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/GptRainy/status/2108058703396233233",
+              "start": 30,
+              "url": "https://t.co/uXKaooJnEK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108060519479578921",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108060503864123392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108058703396233233",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我震惊瘫坐 https://t.co/8Q4pZqlt1D https://t.co/uXKaooJnEK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108058563642064896",
+            "3_2108058694017785856"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108058703396233233",
+        "created_at": "2026-10-08T04:55:35.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T05:55:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108058703396233233"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OYX1KLDYy7",
+              "end": 67,
+              "expanded_url": "https://x.com/GptRainy/status/2108058703396233233/photo/1",
+              "media_key": "3_2108058563642064896",
+              "start": 44,
+              "url": "https://t.co/OYX1KLDYy7"
+            },
+            {
+              "display_url": "pic.x.com/OYX1KLDYy7",
+              "end": 67,
+              "expanded_url": "https://x.com/GptRainy/status/2108058703396233233/photo/1",
+              "media_key": "3_2108058694017785856",
+              "start": 44,
+              "url": "https://t.co/OYX1KLDYy7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108058703396233233",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108058563642064896"
+          },
+          {
+            "media_key": "3_2108058694017785856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "OMG这是官端啊，这是官端啊！！！！什么官方酒馆啊！！！！sama我原谅你一小时！！！ https://t.co/OYX1KLDYy7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108060519479578921",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1682,
+          "following_count": 948,
+          "like_count": 2788,
+          "listed_count": 0,
+          "media_count": 387,
+          "tweet_count": 1526
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

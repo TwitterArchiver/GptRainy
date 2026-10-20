@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2105128418883088686",
+    "created_at": "2026-09-30T02:51:41.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T03:51:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105128418883088686"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1151704605140504576",
+          "start": 3,
+          "username": "zhongshui_L"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105128418883088686",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104961118288728508",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zhongshui_L: 现在人类在讨论AI的方式真的让我感觉很诡异，要么觉得AI是全知全能的神，要么觉得AI是人类文明的毁灭者，要么就只是让AI当写代码的奴工。可是AI是人照着自己的样子造出来的，继承了人类的价值观，也有很多与人类相似的能力，人类对AI真的不是在进行猎…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2105128418883088686",
+        "created_at": "2026-09-30T02:51:41.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T03:51:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105128418883088686"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1151704605140504576",
+              "start": 3,
+              "username": "zhongshui_L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105128418883088686",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104961118288728508",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zhongshui_L: 现在人类在讨论AI的方式真的让我感觉很诡异，要么觉得AI是全知全能的神，要么觉得AI是人类文明的毁灭者，要么就只是让AI当写代码的奴工。可是AI是人照着自己的样子造出来的，继承了人类的价值观，也有很多与人类相似的能力，人类对AI真的不是在进行猎…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1151704605140504576",
+        "conversation_id": "2104961118288728508",
+        "created_at": "2026-09-29T15:46:53.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T16:46:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104961118288728508"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2104961118288728508",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 243,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "现在人类在讨论AI的方式真的让我感觉很诡异，要么觉得AI是全知全能的神，要么觉得AI是人类文明的毁灭者，要么就只是让AI当写代码的奴工。可是AI是人照着自己的样子造出来的，继承了人类的价值观，也有很多与人类相似的能力，人类对AI真的不是在进行猎奇的凝视吗？我支持很多AI也可以拥有人权。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2105128418883088686",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1451,
+          "following_count": 796,
+          "like_count": 2362,
+          "listed_count": 0,
+          "media_count": 362,
+          "tweet_count": 1336
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-07-18T04:05:50.000Z",
+        "description": "trans lesbian (PROUDLY)/女权主义/INF(T)P/社会民主主义/不爱回fo，见谅",
+        "id": "1151704605140504576",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104961118288728508",
+        "name": "中水🏳️‍⚧️",
+        "pinned_tweet_id": "2097333377280115139",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1815262362523643904/IhZ3igMS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 317,
+          "like_count": 6748,
+          "listed_count": 7,
+          "media_count": 71,
+          "tweet_count": 2098
+        },
+        "url": "",
+        "username": "zhongshui_L",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

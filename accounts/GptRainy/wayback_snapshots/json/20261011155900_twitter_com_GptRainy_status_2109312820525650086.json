@@ -1,0 +1,619 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109252835909173248"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2109312820525650086",
+    "created_at": "2026-10-11T15:59:00.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T16:59:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109312820525650086"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 46,
+          "id": "1755694455901052928",
+          "start": 33,
+          "username": "Charity27023"
+        },
+        {
+          "end": 75,
+          "id": "357539288",
+          "start": 63,
+          "username": "rin917_8964"
+        },
+        {
+          "end": 89,
+          "id": "1905126166488608768",
+          "start": 76,
+          "username": "QQ2158278027"
+        },
+        {
+          "end": 100,
+          "id": "1862621780562911233",
+          "start": 90,
+          "username": "IIM363636"
+        },
+        {
+          "end": 109,
+          "id": "1801354933796741120",
+          "start": 101,
+          "username": "aotnryu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hMzISOvECC",
+          "end": 149,
+          "expanded_url": "https://x.com/GptRainy/status/2109312820525650086/photo/1",
+          "media_key": "3_2109252835909173248",
+          "start": 126,
+          "url": "https://t.co/hMzISOvECC"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 173,
+          "expanded_url": "https://twitter.com/GptRainy/status/2107430899273150907",
+          "start": 150,
+          "url": "https://t.co/NVXhiieruu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109312820525650086",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109252835909173248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107430899273150907",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谢谢大家🫶❤居然已经1700fo了😭\n¥68 口令红包🎁（1名）：@Charity27023\n¥18.8 口令红包🎁（4名）：@rin917_8964\n@QQ2158278027\n@IIM363636\n@aotnryu\n\n中奖的宝宝请私信我来领奖~🥰 https://t.co/hMzISOvECC https://t.co/NVXhiieruu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 633,
+        "media_key": "3_2109252835909173248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWSR2naAAAL2-L.jpg",
+        "width": 1074
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109252835909173248"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2109312820525650086",
+        "created_at": "2026-10-11T15:59:00.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:59:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109312820525650086"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 46,
+              "id": "1755694455901052928",
+              "start": 33,
+              "username": "Charity27023"
+            },
+            {
+              "end": 75,
+              "id": "357539288",
+              "start": 63,
+              "username": "rin917_8964"
+            },
+            {
+              "end": 89,
+              "id": "1905126166488608768",
+              "start": 76,
+              "username": "QQ2158278027"
+            },
+            {
+              "end": 100,
+              "id": "1862621780562911233",
+              "start": 90,
+              "username": "IIM363636"
+            },
+            {
+              "end": 109,
+              "id": "1801354933796741120",
+              "start": 101,
+              "username": "aotnryu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hMzISOvECC",
+              "end": 149,
+              "expanded_url": "https://x.com/GptRainy/status/2109312820525650086/photo/1",
+              "media_key": "3_2109252835909173248",
+              "start": 126,
+              "url": "https://t.co/hMzISOvECC"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 173,
+              "expanded_url": "https://twitter.com/GptRainy/status/2107430899273150907",
+              "start": 150,
+              "url": "https://t.co/NVXhiieruu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109312820525650086",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109252835909173248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107430899273150907",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谢谢大家🫶❤居然已经1700fo了😭\n¥68 口令红包🎁（1名）：@Charity27023\n¥18.8 口令红包🎁（4名）：@rin917_8964\n@QQ2158278027\n@IIM363636\n@aotnryu\n\n中奖的宝宝请私信我来领奖~🥰 https://t.co/hMzISOvECC https://t.co/NVXhiieruu"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2107430899273150907",
+        "created_at": "2026-10-06T11:20:55.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T12:20:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107430899273150907"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107430899273150907",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 8433,
+          "like_count": 204,
+          "quote_count": 3,
+          "reply_count": 189,
+          "retweet_count": 178
+        },
+        "reply_settings": "everyone",
+        "text": "1500fo抽奖来啦\n要求是转发+关注+评论。\n🎁1：￥68口令红包 x 1\n🎁2：￥18.8口令红包 x 4\n做梦也想不到6kfo号被msk杀了之后转生还能有1500fo呜呜我爱大家🥹🥹🙏\n截止日期是2026/10/11 周天的24:00！到时候会用grok开奖！！阿里嘎多"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2109312820525650086",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1738,
+          "following_count": 994,
+          "like_count": 2983,
+          "listed_count": 0,
+          "media_count": 406,
+          "tweet_count": 1627
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-08T20:46:01.000Z",
+        "description": "YongB27023",
+        "id": "1755694455901052928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108697515835199966",
+        "name": "母狗",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798999570636271617/4Xk8_Ui6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 39,
+          "like_count": 141,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 224
+        },
+        "url": "",
+        "username": "Charity27023",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-08-18T14:39:37.000Z",
+        "description": "我恨msk收了我的钱还这样（23.0预备）\n- ✰*🎀 ੈ✩🍥✰*💗ੈ✩-\n互联网永生 同类fo/我是低龄糖逼，别和我计较了，\n宇宙级严重失眠 -12现役初中生\n^✟❀里号@yumumu_msknb❀\n工作号@AminoXx_killer\n❀姐姐大人@NEKONO14❀\n❀💞@woaiuai0721❀✟",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 86,
+                "username": "yumumu_msknb"
+              },
+              {
+                "end": 119,
+                "start": 104,
+                "username": "AminoXx_killer"
+              },
+              {
+                "end": 134,
+                "start": 125,
+                "username": "NEKONO14"
+              },
+              {
+                "end": 150,
+                "start": 138,
+                "username": "woaiuai0721"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ii_rin/pix",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ii_rin/pix",
+                "start": 0,
+                "url": "https://t.co/dMn9bxVA8H"
+              }
+            ]
+          }
+        },
+        "id": "357539288",
+        "is_identity_verified": false,
+        "location": "你看看你身后",
+        "most_recent_tweet_id": "2109305881322303764",
+        "name": "传奇病娇18.霖",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/357539288/1789783693",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106747764986265600/j8egGsOC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5178,
+          "following_count": 533,
+          "like_count": 4287,
+          "listed_count": 2,
+          "media_count": 234,
+          "tweet_count": 2434
+        },
+        "url": "https://t.co/dMn9bxVA8H",
+        "username": "rin917_8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-27T05:14:23.000Z",
+        "description": "",
+        "id": "1905126166488608768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108825713239564312",
+        "name": "爱猫小能手",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1905126166488608768/1743065598",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1905179968516296704/Y00TtNqp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 49,
+          "like_count": 73,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 67
+        },
+        "url": "",
+        "username": "QQ2158278027",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-29T22:17:08.000Z",
+        "description": "",
+        "id": "1862621780562911233",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108833403227509215",
+        "name": "36",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109070172581470208/xAxK1cuQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 85,
+          "like_count": 78,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 118
+        },
+        "url": "",
+        "username": "IIM363636",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T20:44:28.000Z",
+        "description": "",
+        "id": "1801354933796741120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108837405486891216",
+        "name": "被喝茶的可怜人",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 145,
+          "like_count": 306,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 313
+        },
+        "url": "",
+        "username": "aotnryu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

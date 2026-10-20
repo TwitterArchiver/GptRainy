@@ -1,0 +1,151 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2107717716262154326",
+    "created_at": "2026-10-07T06:20:37.000Z",
+    "display_text_range": [
+      0,
+      266
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T07:20:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107717716262154326"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "display_url": "huggingface.co/raincandy-u/Ma…",
+          "end": 266,
+          "expanded_url": "https://huggingface.co/raincandy-u/MacroStories",
+          "start": 243,
+          "status": 200,
+          "title": "raincandy-u/MacroStories · Hugging Face",
+          "unwound_url": "https://huggingface.co/raincandy-u/MacroStories",
+          "url": "https://t.co/ujg0E19pr2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107717716262154326",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "Introducing MacroStories: the smallest Transformer that can write stories. 🔥\n\n→ ~50× smaller than TinyStories-1M\n→ ~3,000× smaller than AlexNet\n→ 81 KB FP32\n→ 100+ words, with plot &amp; resolution\n→ One decoder block — looped 4×.\n\nTry it 🚀👇🏻\nhttps://t.co/ujg0E19pr2"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2107717716262154326",
+        "created_at": "2026-10-07T06:20:37.000Z",
+        "display_text_range": [
+          0,
+          266
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T07:20:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107717716262154326"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+              "display_url": "huggingface.co/raincandy-u/Ma…",
+              "end": 266,
+              "expanded_url": "https://huggingface.co/raincandy-u/MacroStories",
+              "start": 243,
+              "status": 200,
+              "title": "raincandy-u/MacroStories · Hugging Face",
+              "unwound_url": "https://huggingface.co/raincandy-u/MacroStories",
+              "url": "https://t.co/ujg0E19pr2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107717716262154326",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Introducing MacroStories: the smallest Transformer that can write stories. 🔥\n\n→ ~50× smaller than TinyStories-1M\n→ ~3,000× smaller than AlexNet\n→ 81 KB FP32\n→ 100+ words, with plot &amp; resolution\n→ One decoder block — looped 4×.\n\nTry it 🚀👇🏻\nhttps://t.co/ujg0E19pr2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2107717716262154326",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1640,
+          "following_count": 925,
+          "like_count": 2742,
+          "listed_count": 0,
+          "media_count": 383,
+          "tweet_count": 1502
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

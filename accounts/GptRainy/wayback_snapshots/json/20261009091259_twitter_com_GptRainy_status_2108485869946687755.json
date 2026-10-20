@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108485869946687755",
+    "created_at": "2026-10-09T09:12:59.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T10:12:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108485869946687755"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Acyn/status/21…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/Acyn/status/2108396710292783532",
+          "start": 34,
+          "url": "https://t.co/QCcALuPXjM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108485869946687755",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108396710292783532",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我已经无法用语言表达我的情绪，我只能看着这一切发生，我是多么的无力 https://t.co/QCcALuPXjM"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 45545,
+        "height": 720,
+        "media_key": "13_2108396679942807552",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108396679942807552/img/pJ50kPDc0fBQlXsD.jpg",
+        "public_metrics": {
+          "view_count": 127613
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108396679942807552/vid/avc1/480x270/Zz_VF_3gq2j8-bjw.mp4?tag=16"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108396679942807552/vid/avc1/640x360/g7afz5mMlN63cmot.mp4?tag=16"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108396679942807552/vid/avc1/1280x720/41SbPwMwrDyy0ivC.mp4?tag=16"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108396679942807552/pl/3R9ljpntWceHWI0-.m3u8?tag=16&v=536"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108485869946687755",
+        "created_at": "2026-10-09T09:12:59.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T10:12:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108485869946687755"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Acyn/status/21…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/Acyn/status/2108396710292783532",
+              "start": 34,
+              "url": "https://t.co/QCcALuPXjM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108485869946687755",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108396710292783532",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我已经无法用语言表达我的情绪，我只能看着这一切发生，我是多么的无力 https://t.co/QCcALuPXjM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108396679942807552"
+          ]
+        },
+        "author_id": "16635277",
+        "conversation_id": "2108396710292783532",
+        "created_at": "2026-10-09T03:18:42.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T04:18:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108396710292783532"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zmHYKCSFaC",
+              "end": 303,
+              "expanded_url": "https://x.com/Acyn/status/2108396710292783532/video/1",
+              "media_key": "13_2108396679942807552",
+              "start": 280,
+              "url": "https://t.co/zmHYKCSFaC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108396710292783532",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2108396679942807552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Mamdani: This afternoon, a New Yorker was shot by ICE agents. ICE agents surrounded the man's vehicle before opening fire. They wore construction vests and masks that concealed their faces. There was no reasonable way to way to identify them as JCE agents. School had just gotten out. The street was crowded with families and children. When ICE agents opened fire. A five year old child, a five year old child was in the car."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 527,
+          "impression_count": 225041,
+          "like_count": 7320,
+          "quote_count": 101,
+          "reply_count": 138,
+          "retweet_count": 2142
+        },
+        "reply_settings": "everyone",
+        "text": "Mamdani: This afternoon, a New Yorker was shot by ICE agents. ICE agents surrounded the man's vehicle before opening fire. They wore construction vests and masks that concealed their faces. There was no reasonable way to way to identify them as JCE agents. School had just gotten https://t.co/zmHYKCSFaC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108485869946687755",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1703,
+          "following_count": 959,
+          "like_count": 2841,
+          "listed_count": 0,
+          "media_count": 395,
+          "tweet_count": 1558
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-10-07T19:37:09.000Z",
+        "description": "Senior Digital Editor for https://t.co/ok280opPL9  Clips made with @SnapStream  Internet Hooligan…",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 67,
+                "username": "SnapStream"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "MeidasTouch.com",
+                "end": 49,
+                "expanded_url": "http://MeidasTouch.com",
+                "start": 26,
+                "url": "https://t.co/ok280opPL9"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bit.ly/acyn-snapstrea…",
+                "end": 23,
+                "expanded_url": "https://bit.ly/acyn-snapstream-twitter-2023a",
+                "start": 0,
+                "url": "https://t.co/6SPj6LVBVO"
+              }
+            ]
+          }
+        },
+        "id": "16635277",
+        "is_identity_verified": false,
+        "location": "Los Angeles, California",
+        "most_recent_tweet_id": "2108447803328606428",
+        "name": "Acyn",
+        "pinned_tweet_id": "1644545528628379652",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/16635277/1678250349",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1332231334761119745/wMzlpuHi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 783261,
+          "following_count": 5477,
+          "like_count": 605028,
+          "listed_count": 5301,
+          "media_count": 76905,
+          "tweet_count": 207175
+        },
+        "url": "https://t.co/6SPj6LVBVO",
+        "username": "Acyn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

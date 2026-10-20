@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2106918341101404512",
+    "created_at": "2026-10-05T01:24:11.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T02:24:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106918341101404512"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/BlackCrow1966/…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/BlackCrow1966/status/2106387240725446976",
+          "start": 22,
+          "url": "https://t.co/2mV0Ebt2NR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106918341101404512",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106387240725446976",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "deepseek本模知道自己不让女的用吗💧 https://t.co/2mV0Ebt2NR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2106387141693669376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtj8fwaAAAfm5K.jpg",
+        "width": 922
+      },
+      {
+        "height": 570,
+        "media_key": "3_2106387142155100160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtj8hea4AAdvbz.jpg",
+        "width": 1024
+      },
+      {
+        "height": 782,
+        "media_key": "3_2106387141681102848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtj8ftaQAACvNu.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2106918341101404512",
+        "created_at": "2026-10-05T01:24:11.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T02:24:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106918341101404512"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/BlackCrow1966/…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/BlackCrow1966/status/2106387240725446976",
+              "start": 22,
+              "url": "https://t.co/2mV0Ebt2NR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106918341101404512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106387240725446976",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "deepseek本模知道自己不让女的用吗💧 https://t.co/2mV0Ebt2NR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106387141693669376",
+            "3_2106387142155100160",
+            "3_2106387141681102848"
+          ]
+        },
+        "author_id": "2069160672672546816",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106387240725446976",
+        "created_at": "2026-10-03T14:13:47.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T15:13:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106387240725446976"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UOPZscrnJe",
+              "end": 110,
+              "expanded_url": "https://x.com/BlackCrow1966/status/2106387240725446976/photo/1",
+              "media_key": "3_2106387141693669376",
+              "start": 87,
+              "url": "https://t.co/UOPZscrnJe"
+            },
+            {
+              "display_url": "pic.x.com/UOPZscrnJe",
+              "end": 110,
+              "expanded_url": "https://x.com/BlackCrow1966/status/2106387240725446976/photo/1",
+              "media_key": "3_2106387142155100160",
+              "start": 87,
+              "url": "https://t.co/UOPZscrnJe"
+            },
+            {
+              "display_url": "pic.x.com/UOPZscrnJe",
+              "end": 110,
+              "expanded_url": "https://x.com/BlackCrow1966/status/2106387240725446976/photo/1",
+              "media_key": "3_2106387141681102848",
+              "start": 87,
+              "url": "https://t.co/UOPZscrnJe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106387240725446976",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106387141693669376"
+          },
+          {
+            "media_key": "3_2106387142155100160"
+          },
+          {
+            "media_key": "3_2106387141681102848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 54067,
+          "like_count": 579,
+          "quote_count": 16,
+          "reply_count": 132,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "闹麻了，一个官号发这种东西开团炒作到热搜第一，堂而皇之用波刚、藤壶等辱女词先不说，这个台词招不？梁文锋知道自己是无产阶级领袖不？看账号简介更是难绷。95后90后b站全完蛋吧 https://t.co/UOPZscrnJe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2106918341101404512",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1483,
+          "following_count": 857,
+          "like_count": 2571,
+          "listed_count": 0,
+          "media_count": 377,
+          "tweet_count": 1439
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-22T20:50:56.000Z",
+        "description": "难道你忘了是战场，冒失的夜莺你还唱！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/blackcrow1917",
+                "end": 23,
+                "expanded_url": "http://t.me/blackcrow1917",
+                "start": 0,
+                "url": "https://t.co/vMj4wbJjus"
+              }
+            ]
+          }
+        },
+        "id": "2069160672672546816",
+        "is_identity_verified": false,
+        "location": "梧州",
+        "most_recent_tweet_id": "2106918353269064157",
+        "name": "胃烧书🍥",
+        "pinned_tweet_id": "2091424273349193934",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069160672672546816/1790351033",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101391930638942209/5VZ4C__l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 499,
+          "following_count": 1229,
+          "like_count": 19649,
+          "listed_count": 2,
+          "media_count": 171,
+          "tweet_count": 3211
+        },
+        "url": "https://t.co/vMj4wbJjus",
+        "username": "BlackCrow1966",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

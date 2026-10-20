@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105882219894214656",
+        "3_2105882241914302464"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2105882256900510103",
+    "created_at": "2026-10-02T04:47:10.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T05:47:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105882256900510103"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rgEeNhCKkP",
+          "end": 33,
+          "expanded_url": "https://x.com/GptRainy/status/2105882256900510103/photo/1",
+          "media_key": "3_2105882219894214656",
+          "start": 10,
+          "url": "https://t.co/rgEeNhCKkP"
+        },
+        {
+          "display_url": "pic.x.com/rgEeNhCKkP",
+          "end": 33,
+          "expanded_url": "https://x.com/GptRainy/status/2105882256900510103/photo/1",
+          "media_key": "3_2105882241914302464",
+          "start": 10,
+          "url": "https://t.co/rgEeNhCKkP"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/GptRainy/status/2105862595328831793",
+          "start": 34,
+          "url": "https://t.co/DYL56JYVjw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105882256900510103",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105882219894214656"
+      },
+      {
+        "media_key": "3_2105882241914302464"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105862595328831793",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "泺源大街，中银大厦 https://t.co/rgEeNhCKkP https://t.co/DYL56JYVjw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2105882219894214656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTmYuLebEAAsCIl.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2105882241914302464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTmYvdga8AAC73L.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105882219894214656",
+            "3_2105882241914302464"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105882256900510103",
+        "created_at": "2026-10-02T04:47:10.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T05:47:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105882256900510103"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rgEeNhCKkP",
+              "end": 33,
+              "expanded_url": "https://x.com/GptRainy/status/2105882256900510103/photo/1",
+              "media_key": "3_2105882219894214656",
+              "start": 10,
+              "url": "https://t.co/rgEeNhCKkP"
+            },
+            {
+              "display_url": "pic.x.com/rgEeNhCKkP",
+              "end": 33,
+              "expanded_url": "https://x.com/GptRainy/status/2105882256900510103/photo/1",
+              "media_key": "3_2105882241914302464",
+              "start": 10,
+              "url": "https://t.co/rgEeNhCKkP"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/GptRainy/status/2105862595328831793",
+              "start": 34,
+              "url": "https://t.co/DYL56JYVjw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105882256900510103",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105882219894214656"
+          },
+          {
+            "media_key": "3_2105882241914302464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105862595328831793",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "泺源大街，中银大厦 https://t.co/rgEeNhCKkP https://t.co/DYL56JYVjw"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2105862595328831793",
+        "created_at": "2026-10-02T03:29:02.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T04:29:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105862595328831793"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105862595328831793",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 240,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "当时在韩国用中国银行手机银行把美元汇给自己，结果在韩国取不了只能回中国银行柜台取。今天打了两个电话终于弄回来了呜呜"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2105882256900510103",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1460,
+          "following_count": 803,
+          "like_count": 2405,
+          "listed_count": 0,
+          "media_count": 370,
+          "tweet_count": 1367
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

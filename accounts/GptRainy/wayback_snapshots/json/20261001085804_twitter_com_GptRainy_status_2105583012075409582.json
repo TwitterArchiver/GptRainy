@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2105583012075409582",
+    "created_at": "2026-10-01T08:58:04.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T09:58:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105583012075409582"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/modaleap/statu…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/modaleap/status/2105551970820120667",
+          "start": 16,
+          "url": "https://t.co/YjtvxCef9W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105583012075409582",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105551970820120667",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "到底是谁在关注这样的账号。。。 https://t.co/YjtvxCef9W"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2105583012075409582",
+        "created_at": "2026-10-01T08:58:04.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T09:58:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105583012075409582"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/modaleap/statu…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/modaleap/status/2105551970820120667",
+              "start": 16,
+              "url": "https://t.co/YjtvxCef9W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105583012075409582",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105551970820120667",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "到底是谁在关注这样的账号。。。 https://t.co/YjtvxCef9W"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088586076848054272",
+        "conversation_id": "2105551970820120667",
+        "created_at": "2026-10-01T06:54:43.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T07:54:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105551970820120667"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105551970820120667",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "个人持有无人机管制变严后，我觉得个人持有的算力后面大概率也会变严。\n以前各种牛逼的安全大佬会顾忌自己已有的工作和资产所以不会肆无忌惮攻击政府和公司公网服务。但是现在各种强破甲低算力模型出来后，让一个有几万块钱的普通个人就能够对政府和企业的公网服务开展有效的攻击。目前距离这个限制条款加速推行可能只缺一个标志性事件了。\n再加速一波就是赛博朋克2077的大黑墙时代了😇"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1669,
+          "like_count": 6,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "个人持有无人机管制变严后，我觉得个人持有的算力后面大概率也会变严。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2105583012075409582",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1460,
+          "following_count": 800,
+          "like_count": 2374,
+          "listed_count": 0,
+          "media_count": 365,
+          "tweet_count": 1353
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T11:19:30.000Z",
+        "description": "模态跃迁联合创始人 / CTO｜Leap｜Grok Bot辅助运营\nCodeX/Claude/Grok/Cursor/Kimi 同时顶配订阅",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mercallure.com",
+                "end": 23,
+                "expanded_url": "https://www.mercallure.com/",
+                "start": 0,
+                "url": "https://t.co/yKwilqM57S"
+              }
+            ]
+          }
+        },
+        "id": "2088586076848054272",
+        "is_identity_verified": false,
+        "location": "🇨🇳 武汉",
+        "most_recent_tweet_id": "2105580247106331122",
+        "name": "丁震宇",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095151674570788865/lyKyps59_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 263,
+          "like_count": 568,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 68
+        },
+        "url": "https://t.co/yKwilqM57S",
+        "username": "modaleap",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

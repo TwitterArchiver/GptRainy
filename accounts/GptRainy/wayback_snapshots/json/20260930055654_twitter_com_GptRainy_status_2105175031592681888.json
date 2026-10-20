@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2105138143913820457",
+    "created_at": "2026-09-30T05:56:54.000Z",
+    "display_text_range": [
+      26,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T06:56:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105175031592681888"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1953337039510003712",
+          "start": 0,
+          "username": "thsottiaux"
+        },
+        {
+          "end": 25,
+          "id": "19016936",
+          "start": 12,
+          "username": "morganlinton"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105175031592681888",
+    "in_reply_to_user_id": "1953337039510003712",
+    "lang": "tl",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105174607439544669",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@thsottiaux @morganlinton tibo dot com"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2105138143913820457",
+        "created_at": "2026-09-30T05:56:54.000Z",
+        "display_text_range": [
+          26,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T06:56:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105175031592681888"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1953337039510003712",
+              "start": 0,
+              "username": "thsottiaux"
+            },
+            {
+              "end": 25,
+              "id": "19016936",
+              "start": 12,
+              "username": "morganlinton"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105175031592681888",
+        "in_reply_to_user_id": "1953337039510003712",
+        "lang": "tl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105174607439544669",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@thsottiaux @morganlinton tibo dot com"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1953337039510003712",
+        "conversation_id": "2105138143913820457",
+        "created_at": "2026-09-30T05:55:13.000Z",
+        "display_text_range": [
+          14,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T06:55:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105174607439544669"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "19016936",
+              "start": 0,
+              "username": "morganlinton"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105174607439544669",
+        "in_reply_to_user_id": "19016936",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 716,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105138143913820457",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@morganlinton You get it. It’s a little dot that could."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2105175031592681888",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1451,
+          "following_count": 796,
+          "like_count": 2363,
+          "listed_count": 0,
+          "media_count": 363,
+          "tweet_count": 1339
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-07T06:07:07.000Z",
+        "description": "Codex & ChatGPT @OpenAI",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 16,
+                "username": "OpenAI"
+              }
+            ]
+          }
+        },
+        "id": "1953337039510003712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105174607439544669",
+        "name": "Tibo",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 769645,
+          "following_count": 75,
+          "like_count": 10033,
+          "listed_count": 3656,
+          "media_count": 143,
+          "tweet_count": 3104
+        },
+        "url": "",
+        "username": "thsottiaux",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-01-15T09:54:24.000Z",
+        "description": "cofounder/cto @boldmetrics, running experiments @vulcanbench",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 14,
+                "username": "boldmetrics"
+              },
+              {
+                "end": 60,
+                "start": 48,
+                "username": "vulcanbench"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "morganlinton.com",
+                "end": 23,
+                "expanded_url": "https://www.morganlinton.com/",
+                "start": 0,
+                "url": "https://t.co/DakNLiTWAG"
+              }
+            ]
+          }
+        },
+        "id": "19016936",
+        "is_identity_verified": false,
+        "location": "Tahoe",
+        "most_recent_tweet_id": "2105140766804971759",
+        "name": "Morgan",
+        "pinned_tweet_id": "2103888015190073833",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/19016936/1790630639",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058612692580184064/h0dOdYSc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46312,
+          "following_count": 959,
+          "like_count": 89717,
+          "listed_count": 803,
+          "media_count": 8787,
+          "tweet_count": 83391
+        },
+        "url": "https://t.co/DakNLiTWAG",
+        "username": "morganlinton",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

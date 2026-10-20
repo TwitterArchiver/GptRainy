@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2104740877101056202",
+    "created_at": "2026-09-29T01:11:43.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-29T02:11:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2104740877101056202"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Nijika_Dark2/s…",
+          "end": 43,
+          "expanded_url": "https://twitter.com/Nijika_Dark2/status/2104633803847389321",
+          "start": 20,
+          "url": "https://t.co/wuI7k0Yv32"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104740877101056202",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104633803847389321",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "颇有种第四国际分裂之后的托派的感觉。。 https://t.co/wuI7k0Yv32"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1149,
+        "media_key": "3_2104633796020854784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTUpSWIa4AARc0S.jpg",
+        "width": 715
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2104740877101056202",
+        "created_at": "2026-09-29T01:11:43.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T02:11:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104740877101056202"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Nijika_Dark2/s…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/Nijika_Dark2/status/2104633803847389321",
+              "start": 20,
+              "url": "https://t.co/wuI7k0Yv32"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104740877101056202",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104633803847389321",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "颇有种第四国际分裂之后的托派的感觉。。 https://t.co/wuI7k0Yv32"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104633796020854784"
+          ]
+        },
+        "author_id": "2063809217488982016",
+        "conversation_id": "2104633803847389321",
+        "created_at": "2026-09-28T18:06:15.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T19:06:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104633803847389321"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UYBsEH84z6",
+              "end": 139,
+              "expanded_url": "https://x.com/Nijika_Dark2/status/2104633803847389321/photo/1",
+              "media_key": "3_2104633796020854784",
+              "start": 116,
+              "url": "https://t.co/UYBsEH84z6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104633803847389321",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2104633796020854784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 169,
+          "like_count": 15,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "速报：药百官号已更名为减害派呃呃\n评：历史已经证明了减害派路线的正确，但是尼玛比这个马鹏宇成党派代言人是否有些……过于想炒作了😅\n在此正告马哥：没有国军归降收编后自己在山头称霸王的道理，你本质哈麻批，老老实实忏悔完疑心病的事再说😅 https://t.co/UYBsEH84z6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · socialist · 🇵🇸🇺🇦\nProud Shandongese｜LLM dev｜Traveler｜Transit nerd｜Smoker🚬｜VOCALOID lover｜Depressed cat mom🐈\n\nAbundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyeZj"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2104740877101056202",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1437,
+          "following_count": 757,
+          "like_count": 2311,
+          "listed_count": 0,
+          "media_count": 358,
+          "tweet_count": 1294
+        },
+        "url": "https://t.co/LS2oOiyeZj",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-08T02:26:36.000Z",
+        "description": "这里是虹夏3.0｜前世@Nijika_overdose，漫无止境地寻回亲友中｜我有那个叫什么什么海默症来着？我忘了｜坐标重庆🚩｜看到主页记得笑一下噻❤️💙💛💜❛˓◞˂̵✧",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 11,
+                "username": "Nijika_overdose"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+ks6PZ4w8oE80N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+ks6PZ4w8oE80NjM9",
+                "start": 0,
+                "url": "https://t.co/y9FnxIAvUO"
+              }
+            ]
+          }
+        },
+        "id": "2063809217488982016",
+        "is_identity_verified": false,
+        "location": "hrt日雌泰补/减肥💊/小rc零食↓",
+        "most_recent_tweet_id": "2104723121538527324",
+        "name": "虹夏_过量",
+        "pinned_tweet_id": "2082110227827335559",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063809217488982016/1790009724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102475655879532544/fehKrK58_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 273,
+          "following_count": 220,
+          "like_count": 575,
+          "listed_count": 1,
+          "media_count": 72,
+          "tweet_count": 708
+        },
+        "url": "https://t.co/y9FnxIAvUO",
+        "username": "Nijika_Dark2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

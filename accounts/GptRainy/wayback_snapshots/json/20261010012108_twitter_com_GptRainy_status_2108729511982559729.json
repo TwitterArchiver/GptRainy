@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108729511982559729",
+    "created_at": "2026-10-10T01:21:08.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T02:21:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108729511982559729"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hakazehikage/s…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/hakazehikage/status/2108574494722064398",
+          "start": 13,
+          "url": "https://t.co/dMtR3giPV1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108729511982559729",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108574494722064398",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哥们以为自己在玩钢铁雄心 https://t.co/dMtR3giPV1"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108729511982559729",
+        "created_at": "2026-10-10T01:21:08.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T02:21:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108729511982559729"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hakazehikage/s…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/hakazehikage/status/2108574494722064398",
+              "start": 13,
+              "url": "https://t.co/dMtR3giPV1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108729511982559729",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108574494722064398",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哥们以为自己在玩钢铁雄心 https://t.co/dMtR3giPV1"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "744235735838916608",
+        "conversation_id": "2108533085008498745",
+        "created_at": "2026-10-09T15:05:09.000Z",
+        "display_text_range": [
+          8,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T16:05:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108574494722064398"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1913946244764098560",
+              "start": 0,
+              "username": "Tibmal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108574494722064398",
+        "in_reply_to_user_id": "1913946244764098560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 425,
+          "like_count": 0,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108534955265634532",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Tibmal 既然你自称巴西发展了100年，巴西远离两次世界大战，你找任何一个游戏扮演巴西100年，巴西早就打败美国统一地球啰。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108729511982559729",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1727,
+          "following_count": 969,
+          "like_count": 2896,
+          "listed_count": 0,
+          "media_count": 396,
+          "tweet_count": 1578
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-06-18T18:30:01.000Z",
+        "description": "",
+        "id": "744235735838916608",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108711121087791251",
+        "name": "hakaze hikage",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1674012794998628352/uc2qQPFX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 133,
+          "like_count": 1,
+          "listed_count": 2,
+          "media_count": 166,
+          "tweet_count": 1392
+        },
+        "url": "",
+        "username": "hakazehikage",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-20T13:22:05.000Z",
+        "description": "Prefiero la muerte antes que la traición/拉美历史趣味/",
+        "id": "1913946244764098560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108724439127077256",
+        "name": "Tibmal",
+        "pinned_tweet_id": "1913949199156330527",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1913946244764098560/1774655328",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037677262720643072/JoL8X_4k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 661,
+          "following_count": 57,
+          "like_count": 985,
+          "listed_count": 5,
+          "media_count": 282,
+          "tweet_count": 2956
+        },
+        "url": "",
+        "username": "Tibmal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

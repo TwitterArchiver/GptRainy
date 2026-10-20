@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108512795386089944",
+    "created_at": "2026-10-10T01:52:25.000Z",
+    "display_text_range": [
+      28,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T02:52:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108737384435380660"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2092567963488432128",
+          "start": 0,
+          "username": "Tonscarner"
+        },
+        {
+          "end": 27,
+          "id": "1508414669626642434",
+          "start": 12,
+          "username": "Coriandersayso"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108737384435380660",
+    "in_reply_to_user_id": "2092567963488432128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108728100125127124",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Tonscarner @Coriandersayso 虽然中国的lgbtq权益也好不到哪去，但是它至少没有公开谋杀什么的……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108512795386089944",
+        "created_at": "2026-10-10T01:52:25.000Z",
+        "display_text_range": [
+          28,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T02:52:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108737384435380660"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2092567963488432128",
+              "start": 0,
+              "username": "Tonscarner"
+            },
+            {
+              "end": 27,
+              "id": "1508414669626642434",
+              "start": 12,
+              "username": "Coriandersayso"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108737384435380660",
+        "in_reply_to_user_id": "2092567963488432128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108728100125127124",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Tonscarner @Coriandersayso 虽然中国的lgbtq权益也好不到哪去，但是它至少没有公开谋杀什么的……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092567963488432128",
+        "conversation_id": "2108512795386089944",
+        "created_at": "2026-10-10T01:15:32.000Z",
+        "display_text_range": [
+          26,
+          166
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T02:15:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108728100125127124"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1508414669626642434",
+              "start": 0,
+              "username": "Coriandersayso"
+            },
+            {
+              "end": 25,
+              "id": "2054196065172344832",
+              "start": 16,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108728100125127124",
+        "in_reply_to_user_id": "1508414669626642434",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108672406391063010",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Coriandersayso @GptRainy Lgbts em seu país sofrem muito? Você nao é obrigado a estudar como isso funciona no nosso país (Brasil), mas aqui é péssimo nessas questões."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108737384435380660",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1728,
+          "following_count": 969,
+          "like_count": 2898,
+          "listed_count": 0,
+          "media_count": 396,
+          "tweet_count": 1580
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T11:03:25.000Z",
+        "description": "he/him 🇧🇷 / 🔞NSFW🔞 / multifandom / digital artist",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tonsca…",
+                "end": 23,
+                "expanded_url": "https://bsky.app/profile/tonscarner.bsky.social",
+                "start": 0,
+                "url": "https://t.co/EKc02kXl9s"
+              }
+            ]
+          }
+        },
+        "id": "2092567963488432128",
+        "is_identity_verified": false,
+        "location": "🚫 MDNI 🚫 NO AI ",
+        "most_recent_tweet_id": "2108736556114616594",
+        "name": "TonsCarner⭐️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092567963488432128/1787742386",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099623142960267264/YkFKiSSx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 104,
+          "like_count": 9399,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 206
+        },
+        "url": "https://t.co/EKc02kXl9s",
+        "username": "Tonscarner",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-28T12:04:31.000Z",
+        "description": "一个喜欢吵架的人",
+        "id": "1508414669626642434",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108731481254437183",
+        "name": "Coriander",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1508416042162302979/PnY4kAdG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 231,
+          "following_count": 35,
+          "like_count": 2554,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 1150
+        },
+        "url": "",
+        "username": "Coriandersayso",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2109544758721069339",
+    "created_at": "2026-10-12T07:20:38.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T08:20:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109544758721069339"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jiaoxingmeiwai…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/jiaoxingmeiwai/status/2109535135444107572",
+          "start": 35,
+          "url": "https://t.co/m666WfUZjJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109544758721069339",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109535135444107572",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你真的接触过企业/政府的信息化系统，或者哪怕是一个数据库项目吗？？？ https://t.co/m666WfUZjJ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2109544758721069339",
+        "created_at": "2026-10-12T07:20:38.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T08:20:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109544758721069339"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jiaoxingmeiwai…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/jiaoxingmeiwai/status/2109535135444107572",
+              "start": 35,
+              "url": "https://t.co/m666WfUZjJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109544758721069339",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109535135444107572",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你真的接触过企业/政府的信息化系统，或者哪怕是一个数据库项目吗？？？ https://t.co/m666WfUZjJ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2104752193345863680",
+        "conversation_id": "2109291854827261954",
+        "created_at": "2026-10-12T06:42:24.000Z",
+        "display_text_range": [
+          24,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T07:42:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109535135444107572"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1675081139684294656",
+              "start": 0,
+              "username": "phil0v0_bot"
+            },
+            {
+              "end": 23,
+              "id": "826207449019514885",
+              "start": 13,
+              "username": "sssssw_fo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109535135444107572",
+        "in_reply_to_user_id": "1675081139684294656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 137,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109531179137613917",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@phil0v0_bot @sssssw_fo 很多表格和数据录入系统，都是默认的一男一女的性别，增加同性婚姻之后，数据入口都必须修改。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2109544758721069339",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1745,
+          "following_count": 925,
+          "like_count": 3028,
+          "listed_count": 0,
+          "media_count": 408,
+          "tweet_count": 1637
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-29T01:58:27.000Z",
+        "description": "",
+        "id": "2104752193345863680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109542916213608638",
+        "name": "侥幸没歪BACKUP",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104753621183422465/lsgjEI6g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 215,
+          "following_count": 68,
+          "like_count": 208,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 247
+        },
+        "url": "",
+        "username": "jiaoxingmeiwai",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-01T09:57:36.000Z",
+        "description": "私たちの約束(˚ ˃̣̣̥᷄⌓˂̣̣̥᷅ )",
+        "id": "1675081139684294656",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2109531179137613917",
+        "name": "時雨.",
+        "pinned_tweet_id": "2000172277049245951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1675081139684294656/1762109178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056967484407001088/Mr7xYhEy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 547,
+          "following_count": 419,
+          "like_count": 4519,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 1906
+        },
+        "url": "",
+        "username": "phil0v0_bot",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

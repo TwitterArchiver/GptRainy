@@ -1,0 +1,189 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110186443670999040"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2110186458049098134",
+    "created_at": "2026-10-14T01:50:31.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T02:50:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110186458049098134"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/yizh2NZRjZ",
+          "end": 72,
+          "expanded_url": "https://x.com/GptRainy/status/2110186458049098134/photo/1",
+          "media_key": "3_2110186443670999040",
+          "start": 49,
+          "url": "https://t.co/yizh2NZRjZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110186458049098134",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110186443670999040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "尝试gemini 4 argon后看到这个经典gemini刻板accent简直失去一切欲望。。。 https://t.co/yizh2NZRjZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 934,
+        "media_key": "3_2110186443670999040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUjjY-ja0AAWmpx.jpg",
+        "width": 927
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110186443670999040"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2110186458049098134",
+        "created_at": "2026-10-14T01:50:31.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T02:50:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110186458049098134"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yizh2NZRjZ",
+              "end": 72,
+              "expanded_url": "https://x.com/GptRainy/status/2110186458049098134/photo/1",
+              "media_key": "3_2110186443670999040",
+              "start": 49,
+              "url": "https://t.co/yizh2NZRjZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110186458049098134",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110186443670999040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "尝试gemini 4 argon后看到这个经典gemini刻板accent简直失去一切欲望。。。 https://t.co/yizh2NZRjZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2110186458049098134",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2109512586853232646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1757,
+          "following_count": 937,
+          "like_count": 3057,
+          "listed_count": 0,
+          "media_count": 408,
+          "tweet_count": 1655
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

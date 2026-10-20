@@ -1,0 +1,412 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2105128135402594464",
+    "created_at": "2026-09-30T02:50:33.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T03:50:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105128135402594464"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bridgemindai/s…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/bridgemindai/status/2105029119079845892",
+          "start": 27,
+          "url": "https://t.co/5N5BXcXAKI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105128135402594464",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105029119079845892",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "“奇怪，openai怎么不给我无限使用量，我要退订” https://t.co/5N5BXcXAKI"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2105128135402594464",
+        "created_at": "2026-09-30T02:50:33.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T03:50:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105128135402594464"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bridgemindai/s…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/bridgemindai/status/2105029119079845892",
+              "start": 27,
+              "url": "https://t.co/5N5BXcXAKI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105128135402594464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105029119079845892",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“奇怪，openai怎么不给我无限使用量，我要退订” https://t.co/5N5BXcXAKI"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1767869376496107520",
+        "conversation_id": "2105016612365770809",
+        "created_at": "2026-09-29T20:17:06.000Z",
+        "display_text_range": [
+          10,
+          286
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T21:17:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105029119079845892"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1887843901739823104",
+              "start": 0,
+              "username": "whoalins"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105029119079845892",
+        "in_reply_to_user_id": "1887843901739823104",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "1. The GPT 6.1 Sol subagents were running on a different account.\n\n2. These agents were not in Max effort but xhigh effort.\n\n3. This is a standard vibe coding workflow. I paid $500 for the subscription and all I get is 30 minutes for the entire week on a few simple tasks?\n\n4. OpenAI cut usage limits by 50% this morning."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 19786,
+          "like_count": 221,
+          "quote_count": 1,
+          "reply_count": 39,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105017163379855450",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whoalins 1. The GPT 6.1 Sol subagents were running on a different account.\n\n2. These agents were not in Max effort but xhigh effort.\n\n3. This is a standard vibe coding workflow. I paid $500 for the subscription and all I get is 30 minutes for the entire week on a few simple tasks?\n\n4."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2105128135402594464",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1451,
+          "following_count": 796,
+          "like_count": 2361,
+          "listed_count": 0,
+          "media_count": 362,
+          "tweet_count": 1335
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-13T11:04:48.000Z",
+        "description": "The home of the vibe coding movement.\nFounded by @matthewmillerai. 110k+ on YouTube.\nBuilding to $1M in public. https://t.co/wRtHrQMXKA",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 49,
+                "username": "matthewmillerai"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "bridgemind.ai/discord",
+                "end": 135,
+                "expanded_url": "http://bridgemind.ai/discord",
+                "start": 112,
+                "url": "https://t.co/wRtHrQMXKA"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bridgemind.ai",
+                "end": 23,
+                "expanded_url": "http://bridgemind.ai",
+                "start": 0,
+                "url": "https://t.co/ANnI8HyjJ6"
+              }
+            ]
+          }
+        },
+        "id": "1767869376496107520",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2105075987465621961",
+        "name": "BridgeMind",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1767869376496107520/1766059730",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011440113071382528/e2Qscbca_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63427,
+          "following_count": 21,
+          "like_count": 9031,
+          "listed_count": 442,
+          "media_count": 1136,
+          "tweet_count": 8729
+        },
+        "url": "https://t.co/ANnI8HyjJ6",
+        "username": "bridgemindai",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-07T12:40:41.000Z",
+        "description": "",
+        "id": "1887843901739823104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105027720224678288",
+        "name": "Alin",
+        "pinned_tweet_id": "2101320965053354455",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887843901739823104/1787176249",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042642053943672832/bb89mzoE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 88,
+          "like_count": 56,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 122
+        },
+        "url": "",
+        "username": "whoalins",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

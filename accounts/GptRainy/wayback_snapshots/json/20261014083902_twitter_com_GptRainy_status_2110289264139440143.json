@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2110289264139440143",
+    "created_at": "2026-10-14T08:39:02.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T09:39:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110289264139440143"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1913946244764098560",
+          "start": 3,
+          "username": "Tibmal"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110289264139440143",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110176245032095929",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Tibmal: nah 中国人的246说跨女太像刻板印象女时刻，等135就要说跨女长得太像男的了，周日不知道会不会炒作骂骂男同玩花洒或者跟着洋terf鹦鹉学舌跨女运动员抢生态位"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2110289264139440143",
+        "created_at": "2026-10-14T08:39:02.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T09:39:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110289264139440143"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1913946244764098560",
+              "start": 3,
+              "username": "Tibmal"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110289264139440143",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110176245032095929",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Tibmal: nah 中国人的246说跨女太像刻板印象女时刻，等135就要说跨女长得太像男的了，周日不知道会不会炒作骂骂男同玩花洒或者跟着洋terf鹦鹉学舌跨女运动员抢生态位"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1913946244764098560",
+        "conversation_id": "2110176245032095929",
+        "created_at": "2026-10-14T01:09:56.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T02:09:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110176245032095929"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lixin5jtg/stat…",
+              "end": 104,
+              "expanded_url": "https://twitter.com/lixin5jtg/status/2109845016797651284",
+              "start": 81,
+              "url": "https://t.co/DYvbSpRbbi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110176245032095929",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3305,
+          "like_count": 122,
+          "quote_count": 0,
+          "reply_count": 17,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109845016797651284",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "nah 中国人的246说跨女太像刻板印象女时刻，等135就要说跨女长得太像男的了，周日不知道会不会炒作骂骂男同玩花洒或者跟着洋terf鹦鹉学舌跨女运动员抢生态位 https://t.co/DYvbSpRbbi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2110289264139440143",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2109512586853232646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1756,
+          "following_count": 935,
+          "like_count": 3066,
+          "listed_count": 0,
+          "media_count": 408,
+          "tweet_count": 1655
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-20T13:22:05.000Z",
+        "description": "Prefiero la muerte antes que la traición/拉美历史趣味/",
+        "id": "1913946244764098560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110268439122399389",
+        "name": "Tibmal",
+        "pinned_tweet_id": "1913949199156330527",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1913946244764098560/1774655328",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037677262720643072/JoL8X_4k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 695,
+          "following_count": 57,
+          "like_count": 994,
+          "listed_count": 5,
+          "media_count": 287,
+          "tweet_count": 3023
+        },
+        "url": "",
+        "username": "Tibmal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

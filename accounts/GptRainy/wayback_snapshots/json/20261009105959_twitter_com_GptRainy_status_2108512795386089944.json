@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108512795386089944",
+    "created_at": "2026-10-09T10:59:59.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T11:59:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108512795386089944"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ElaineYiningXu…",
+          "end": 78,
+          "expanded_url": "https://twitter.com/ElaineYiningXu/status/2108280653129392263",
+          "start": 55,
+          "url": "https://t.co/Z7svupdhvl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108512795386089944",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108280653129392263",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "中国保守“左派”能设想的最坏情况：“如果LGBT在巴西会因为性取向而无法找到工作”\n实际：LGBT仇恨犯罪😊 https://t.co/Z7svupdhvl"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108512795386089944",
+        "created_at": "2026-10-09T10:59:59.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T11:59:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108512795386089944"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ElaineYiningXu…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/ElaineYiningXu/status/2108280653129392263",
+              "start": 55,
+              "url": "https://t.co/Z7svupdhvl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108512795386089944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108280653129392263",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中国保守“左派”能设想的最坏情况：“如果LGBT在巴西会因为性取向而无法找到工作”\n实际：LGBT仇恨犯罪😊 https://t.co/Z7svupdhvl"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "594792993",
+        "conversation_id": "2108280653129392263",
+        "created_at": "2026-10-08T19:37:32.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T20:37:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108280653129392263"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/madame_bovary_…",
+              "end": 110,
+              "expanded_url": "https://twitter.com/madame_bovary__/status/2108001690767024405",
+              "start": 87,
+              "url": "https://t.co/9OX3GB5vEl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108280653129392263",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2499,
+          "like_count": 44,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108001690767024405",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果LGBT在巴西会因为性取向而无法找到工作，那为他们争取平等权利无可厚非，但如果在社会政策方面LGBT和其他劳动者没有区别，那就不需要把他们单独拿出来说，我是这么认为的。 https://t.co/9OX3GB5vEl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108512795386089944",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1704,
+          "following_count": 966,
+          "like_count": 2868,
+          "listed_count": 0,
+          "media_count": 395,
+          "tweet_count": 1569
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-05-30T16:16:35.000Z",
+        "description": "No nonsense",
+        "id": "594792993",
+        "is_identity_verified": false,
+        "location": "Toronto, Ontario",
+        "most_recent_tweet_id": "2108498282309734893",
+        "name": "Elaine Xu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/594792993/1497650298",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/875834802276093953/swu9pA6U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 465,
+          "following_count": 336,
+          "like_count": 9041,
+          "listed_count": 12,
+          "media_count": 357,
+          "tweet_count": 8955
+        },
+        "url": "",
+        "username": "ElaineYiningXu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

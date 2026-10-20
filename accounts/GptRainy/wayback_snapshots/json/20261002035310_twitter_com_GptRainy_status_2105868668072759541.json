@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2105868668072759541",
+    "created_at": "2026-10-02T03:53:10.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T04:53:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105868668072759541"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/chicosiaasgard…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/chicosiaasgard/status/2105642068165169358",
+          "start": 9,
+          "url": "https://t.co/nY3OM94Ue1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105868668072759541",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105642068165169358",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "怎么会……😭😭😭 https://t.co/nY3OM94Ue1"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2105868668072759541",
+        "created_at": "2026-10-02T03:53:10.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T04:53:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105868668072759541"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/chicosiaasgard…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/chicosiaasgard/status/2105642068165169358",
+              "start": 9,
+              "url": "https://t.co/nY3OM94Ue1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105868668072759541",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105642068165169358",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "怎么会……😭😭😭 https://t.co/nY3OM94Ue1"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085914615574306816",
+        "conversation_id": "2105642068165169358",
+        "created_at": "2026-10-01T12:52:44.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T13:52:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105642068165169358"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1695649420539219968",
+              "start": 0,
+              "username": "LiciiQAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105642068165169358",
+        "in_reply_to_user_id": "1695649420539219968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 417,
+          "like_count": 10,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "@LiciiQAQ 永远都是我的好妹妹，姐姐会永远想你……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2105868668072759541",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1460,
+          "following_count": 803,
+          "like_count": 2403,
+          "listed_count": 0,
+          "media_count": 369,
+          "tweet_count": 1365
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-08T02:24:40.000Z",
+        "description": "MtF/海洋生物/HRT.2024/永远十七岁/生日10.2/🚪8964/持证含糖/ADHD/rle进行中/来和我逛街/来玩第五人格/常驻南京/南京药娘骰子/欢迎同类约我贴贴!泛左翼激跨/脑婆❤️@bghtnya/妹妹💙@LiciiQAQ/南京第一深情/屁屁虫生物学研究中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 98,
+                "username": "bghtnya"
+              },
+              {
+                "end": 119,
+                "start": 110,
+                "username": "LiciiQAQ"
+              }
+            ]
+          }
+        },
+        "id": "2085914615574306816",
+        "is_identity_verified": false,
+        "location": "佛罗里达州 种植园",
+        "most_recent_tweet_id": "2105839461343134136",
+        "name": "🪸Sea Anemone-海音寺 葵🐠🏳️‍⚧️",
+        "pinned_tweet_id": "2102198827264676221",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085914615574306816/1786156056",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085915281285849088/I6iAJqxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 116,
+          "following_count": 101,
+          "like_count": 563,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 221
+        },
+        "url": "",
+        "username": "chicosiaasgard",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-27T04:08:29.000Z",
+        "description": "素抽象mtf（xyn）🏳️‍⚧️🍥成分复杂，可能偏日常些？都来找我玩喵🥺；；求互fo（没回可私信捏）//\n🫥@Grinin_mark，❤️姐姐：@chicosiaasgard ，😺猫猫：@laneunya_QWQ，💜主人：@dddddhxwys\n出自制凝胶，可零售土色、日雌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 54,
+                "username": "Grinin_mark"
+              },
+              {
+                "end": 87,
+                "start": 72,
+                "username": "chicosiaasgard"
+              },
+              {
+                "end": 106,
+                "start": 93,
+                "username": "laneunya_QWQ"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "dddddhxwys"
+              }
+            ]
+          }
+        },
+        "id": "1695649420539219968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105366767099154478",
+        "name": "Licii🍥",
+        "pinned_tweet_id": "2054983484259889500",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1695649420539219968/1737909112",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2030963217573556224/6aahirpe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2780,
+          "following_count": 2141,
+          "like_count": 122030,
+          "listed_count": 6,
+          "media_count": 481,
+          "tweet_count": 8387
+        },
+        "url": "",
+        "username": "LiciiQAQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

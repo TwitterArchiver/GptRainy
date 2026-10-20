@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2107177108179132828",
+    "created_at": "2026-10-06T02:04:49.000Z",
+    "display_text_range": [
+      8,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T03:04:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107290954956992568"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2102797599933923328",
+          "start": 0,
+          "username": "oTvTor"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107290954956992568",
+    "in_reply_to_user_id": "2102797599933923328",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107177108179132828",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@oTvTor 我好崩溃"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107177096854355968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT4yZ8DXwAA1fQe.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2107177108179132828",
+        "created_at": "2026-10-06T02:04:49.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T03:04:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107290954956992568"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2102797599933923328",
+              "start": 0,
+              "username": "oTvTor"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107290954956992568",
+        "in_reply_to_user_id": "2102797599933923328",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107177108179132828",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oTvTor 我好崩溃"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107177096854355968"
+          ]
+        },
+        "author_id": "2102797599933923328",
+        "conversation_id": "2107177108179132828",
+        "created_at": "2026-10-05T18:32:26.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T19:32:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107177108179132828"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/q9PBrtNcMK",
+              "end": 31,
+              "expanded_url": "https://x.com/oTvTor/status/2107177108179132828/photo/1",
+              "media_key": "3_2107177096854355968",
+              "start": 8,
+              "url": "https://t.co/q9PBrtNcMK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107177108179132828",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107177096854355968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3057,
+          "like_count": 70,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "本来就烦得要死 https://t.co/q9PBrtNcMK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2107290954956992568",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1514,
+          "following_count": 886,
+          "like_count": 2665,
+          "listed_count": 0,
+          "media_count": 379,
+          "tweet_count": 1471
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-23T16:35:16.000Z",
+        "description": "娥是薏米！\n突然解封了！备用@yimiTvT\n06/心理生理都是女/双相/od/自伤/同类互fo大欢迎呀",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 14,
+                "username": "yimiTvT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yimitvt",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yimitvt",
+                "start": 0,
+                "url": "https://t.co/dmDJo7IXTl"
+              }
+            ]
+          }
+        },
+        "id": "2102797599933923328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107199658712043815",
+        "name": "薏米TvT",
+        "pinned_tweet_id": "2106392273311182955",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102797599933923328/1790362012",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102799475429560320/OedD8DIw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 111,
+          "like_count": 1356,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 354
+        },
+        "url": "https://t.co/dmDJo7IXTl",
+        "username": "oTvTor",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

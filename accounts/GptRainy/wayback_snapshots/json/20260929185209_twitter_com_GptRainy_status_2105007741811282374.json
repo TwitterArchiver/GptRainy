@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2104975264094818634",
+    "created_at": "2026-09-29T18:52:09.000Z",
+    "display_text_range": [
+      17,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-29T19:52:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105007741811282374"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1827971482540216320",
+          "start": 0,
+          "username": "hugegaleros1234"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105007741811282374",
+    "in_reply_to_user_id": "1827971482540216320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104975264094818634",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hugegaleros1234 色谱龙每2天10mg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2104975264094818634",
+        "created_at": "2026-09-29T18:52:09.000Z",
+        "display_text_range": [
+          17,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T19:52:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105007741811282374"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1827971482540216320",
+              "start": 0,
+              "username": "hugegaleros1234"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105007741811282374",
+        "in_reply_to_user_id": "1827971482540216320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104975264094818634",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hugegaleros1234 色谱龙每2天10mg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1827971482540216320",
+        "conversation_id": "2104975264094818634",
+        "created_at": "2026-09-29T16:43:06.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T17:43:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104975264094818634"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2104975264094818634",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "未成年抗雄药物到底怎么选喵\n好复杂捏😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2105007741811282374",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1449,
+          "following_count": 799,
+          "like_count": 2361,
+          "listed_count": 0,
+          "media_count": 362,
+          "tweet_count": 1334
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T07:29:14.000Z",
+        "description": "mtf｜无糖版(被迫的😭) | emo中…🏳️‍⚧️🍥\n身体和灵魂还在吵架中\n今天也想变成真正的美少女｜天残党😢\n性格软软糯糯捏｜不敢说话喵\n同类互fo喵 一起慢慢想喵｜希望认识更多同类捏～\n白天还要上学喵 | 晚上会认真浏览每条通知捏\n精神肥肠稳定(？) ❌不zc不od哦",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/galeros",
+                "end": 23,
+                "expanded_url": "https://ngl.link/galeros",
+                "start": 0,
+                "url": "https://t.co/NjWCRXmyOy"
+              }
+            ]
+          }
+        },
+        "id": "1827971482540216320",
+        "is_identity_verified": false,
+        "location": "Your heart",
+        "most_recent_tweet_id": "2104975264094818634",
+        "name": "Sakura 🌸",
+        "pinned_tweet_id": "2103751331643273696",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827971482540216320/1784350595",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078342247125577728/bp3Y7TPG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 62,
+          "following_count": 116,
+          "like_count": 21,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 13
+        },
+        "url": "https://t.co/NjWCRXmyOy",
+        "username": "hugegaleros1234",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

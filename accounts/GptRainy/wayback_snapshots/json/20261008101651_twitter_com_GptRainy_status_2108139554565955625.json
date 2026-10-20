@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108139177871364096"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Biology",
+          "id": "847896837532995585",
+          "name": "Biology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Biology",
+          "id": "847896837532995585",
+          "name": "Biology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2108139554565955625",
+    "created_at": "2026-10-08T10:16:51.000Z",
+    "display_text_range": [
+      0,
+      185
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T11:16:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108139554565955625"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/QWJxqiVW58",
+          "end": 209,
+          "expanded_url": "https://x.com/GptRainy/status/2108139554565955625/photo/1",
+          "media_key": "3_2108139177871364096",
+          "start": 186,
+          "url": "https://t.co/QWJxqiVW58"
+        },
+        {
+          "display_url": "x.com/kk2yyds/status…",
+          "end": 233,
+          "expanded_url": "https://twitter.com/kk2yyds/status/2108074328206319730",
+          "start": 210,
+          "url": "https://t.co/CFBZCdGZkC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108139554565955625",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108139177871364096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108074328206319730",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "2013年，Howard N. Bockbrader等人在 International Journal of Clinical Pharmacology and Therapeutics 发表了一项随机交叉研究，证明普瑞巴林胶囊和溶于水并没有显著的吸收差异。\n\n同时，普瑞巴林主要表现为两性离子，因此可乐和苏打水也不会显著改变药代动力学。\n\n结论：just eat it https://t.co/QWJxqiVW58 https://t.co/CFBZCdGZkC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 642,
+        "media_key": "3_2108139177871364096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUGdabIbUAA6u8b.jpg",
+        "width": 1653
+      },
+      {
+        "height": 760,
+        "media_key": "3_2108074321226956800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFibRTbAAAjhaG.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108139177871364096"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Biology",
+              "id": "847896837532995585",
+              "name": "Biology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Biology",
+              "id": "847896837532995585",
+              "name": "Biology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2108139554565955625",
+        "created_at": "2026-10-08T10:16:51.000Z",
+        "display_text_range": [
+          0,
+          185
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T11:16:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108139554565955625"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QWJxqiVW58",
+              "end": 209,
+              "expanded_url": "https://x.com/GptRainy/status/2108139554565955625/photo/1",
+              "media_key": "3_2108139177871364096",
+              "start": 186,
+              "url": "https://t.co/QWJxqiVW58"
+            },
+            {
+              "display_url": "x.com/kk2yyds/status…",
+              "end": 233,
+              "expanded_url": "https://twitter.com/kk2yyds/status/2108074328206319730",
+              "start": 210,
+              "url": "https://t.co/CFBZCdGZkC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108139554565955625",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108139177871364096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108074328206319730",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "2013年，Howard N. Bockbrader等人在 International Journal of Clinical Pharmacology and Therapeutics 发表了一项随机交叉研究，证明普瑞巴林胶囊和溶于水并没有显著的吸收差异。\n\n同时，普瑞巴林主要表现为两性离子，因此可乐和苏打水也不会显著改变药代动力学。\n\n结论：just eat it https://t.co/QWJxqiVW58 https://t.co/CFBZCdGZkC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108074321226956800"
+          ]
+        },
+        "author_id": "2093199347764887552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2108074328206319730",
+        "created_at": "2026-10-08T05:57:40.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T06:57:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108074328206319730"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KGWwesrWBh",
+              "end": 59,
+              "expanded_url": "https://x.com/kk2yyds/status/2108074328206319730/photo/1",
+              "media_key": "3_2108074321226956800",
+              "start": 36,
+              "url": "https://t.co/KGWwesrWBh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108074328206319730",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108074321226956800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3373,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想问一下这种pr原粉是直接称重装进胶囊服用吗…？我第一次买原粉en…… https://t.co/KGWwesrWBh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108139554565955625",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1690,
+          "following_count": 948,
+          "like_count": 2803,
+          "listed_count": 0,
+          "media_count": 391,
+          "tweet_count": 1535
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-28T04:50:53.000Z",
+        "description": "💊｜🩸｜🔪｜🚬\n不常看黑茶但是看到会秒回\n大号已炸@YA_0542 三号坤防炸@pr80yyds \nod妹直接fo会回我喜欢交朋友",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 25,
+                "username": "YA_0542"
+              },
+              {
+                "end": 48,
+                "start": 39,
+                "username": "pr80yyds"
+              }
+            ]
+          }
+        },
+        "id": "2093199347764887552",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2108113334457471102",
+        "name": "親愛なるあなたは火葬",
+        "pinned_tweet_id": "2106006494017905079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093199347764887552/1789731333",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100756071988248576/JLQsWvNi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 277,
+          "following_count": 205,
+          "like_count": 253,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 310
+        },
+        "url": "",
+        "username": "kk2yyds",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

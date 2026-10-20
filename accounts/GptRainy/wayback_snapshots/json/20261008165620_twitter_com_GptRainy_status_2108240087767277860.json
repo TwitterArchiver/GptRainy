@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108240087767277860",
+    "created_at": "2026-10-08T16:56:20.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T17:56:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108240087767277860"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hongjunlv/stat…",
+          "end": 55,
+          "expanded_url": "https://twitter.com/hongjunlv/status/2108200702929510815",
+          "start": 32,
+          "url": "https://t.co/IFm04KTNmd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108240087767277860",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108200702929510815",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "某些人belike：“啊啊啊他们拿枪好恐怖🥺🥺大家要做好孩子” https://t.co/IFm04KTNmd"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108240087767277860",
+        "created_at": "2026-10-08T16:56:20.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T17:56:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108240087767277860"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hongjunlv/stat…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/hongjunlv/status/2108200702929510815",
+              "start": 32,
+              "url": "https://t.co/IFm04KTNmd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108240087767277860",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108200702929510815",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "某些人belike：“啊啊啊他们拿枪好恐怖🥺🥺大家要做好孩子” https://t.co/IFm04KTNmd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1582294028711772160",
+        "conversation_id": "2108200702929510815",
+        "created_at": "2026-10-08T14:19:50.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:19:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108200702929510815"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108200702929510815",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 131,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "anyway从此以后不会再花一秒钟回复“啊啊啊可是xxx杀了人。”是的然后？城市游击者，抵抗组织，内战里我支持的那方，随便怎么说，总是要杀人的。需要的就是对未来清晰且合理的，得到人民支持的计划，以及对己方伤亡的注意，其他的东西会随之而来。他们总是比他们的对手更好。因为他们是有未来的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108240087767277860",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1696,
+          "following_count": 956,
+          "like_count": 2815,
+          "listed_count": 0,
+          "media_count": 393,
+          "tweet_count": 1545
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-18T08:55:51.000Z",
+        "description": "La société，c'est moi😉",
+        "id": "1582294028711772160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108239136146743505",
+        "name": "大都会抽象工作室",
+        "pinned_tweet_id": "1902405185961333134",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1582294028711772160/1726549555",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1632894612871282698/OB_yL8tP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 339,
+          "following_count": 118,
+          "like_count": 14151,
+          "listed_count": 2,
+          "media_count": 229,
+          "tweet_count": 6034
+        },
+        "url": "",
+        "username": "hongjunlv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

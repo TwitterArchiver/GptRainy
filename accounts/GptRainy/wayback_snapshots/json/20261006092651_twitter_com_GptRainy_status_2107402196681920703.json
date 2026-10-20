@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2107402196681920703",
+    "created_at": "2026-10-06T09:26:51.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T10:26:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107402196681920703"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Tibmal/status/…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/Tibmal/status/2106945715243188690",
+          "start": 35,
+          "url": "https://t.co/RZXARrrNJt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107402196681920703",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106945715243188690",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "整个世界的灯正在一盏盏熄灭；我们这一生，恐怕再也看不到它们重新亮起了 https://t.co/RZXARrrNJt"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2107402196681920703",
+        "created_at": "2026-10-06T09:26:51.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T10:26:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107402196681920703"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Tibmal/status/…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/Tibmal/status/2106945715243188690",
+              "start": 35,
+              "url": "https://t.co/RZXARrrNJt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107402196681920703",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106945715243188690",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "整个世界的灯正在一盏盏熄灭；我们这一生，恐怕再也看不到它们重新亮起了 https://t.co/RZXARrrNJt"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1913946244764098560",
+        "conversation_id": "2106945715243188690",
+        "created_at": "2026-10-05T03:12:58.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T04:12:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106945715243188690"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106945715243188690",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 708,
+          "like_count": 29,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "从特朗普到马克龙到藤森到卢拉到诺博亚，我很难想到除了打内战以外的解决办法，任何包括什么加强透明度啦加强独立媒体了都显得可笑。弗拉迪录像带、洗车行动……好像什么时候问题在于什么信息不足一样"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2107402196681920703",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1522,
+          "following_count": 896,
+          "like_count": 2697,
+          "listed_count": 0,
+          "media_count": 382,
+          "tweet_count": 1488
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-20T13:22:05.000Z",
+        "description": "Prefiero la muerte antes que la traición/拉美历史趣味/",
+        "id": "1913946244764098560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107363402243006474",
+        "name": "Tibmal",
+        "pinned_tweet_id": "1913949199156330527",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1913946244764098560/1774655328",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037677262720643072/JoL8X_4k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 649,
+          "following_count": 58,
+          "like_count": 977,
+          "listed_count": 5,
+          "media_count": 280,
+          "tweet_count": 2916
+        },
+        "url": "",
+        "username": "Tibmal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

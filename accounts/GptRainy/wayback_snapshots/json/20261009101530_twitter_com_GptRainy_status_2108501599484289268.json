@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108493137547350021",
+    "created_at": "2026-10-09T10:15:30.000Z",
+    "display_text_range": [
+      15,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T11:15:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108501599484289268"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1928497561939431424",
+          "start": 0,
+          "username": "lyuntng362934"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108501599484289268",
+    "in_reply_to_user_id": "1928497561939431424",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108493137547350021",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lyuntng362934 唉这些人都没搞懂父权制是一个system，，，"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108493137547350021",
+        "created_at": "2026-10-09T10:15:30.000Z",
+        "display_text_range": [
+          15,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T11:15:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108501599484289268"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1928497561939431424",
+              "start": 0,
+              "username": "lyuntng362934"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108501599484289268",
+        "in_reply_to_user_id": "1928497561939431424",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108493137547350021",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lyuntng362934 唉这些人都没搞懂父权制是一个system，，，"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1928497561939431424",
+        "conversation_id": "2108493137547350021",
+        "created_at": "2026-10-09T09:41:52.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T10:41:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108493137547350021"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108493137547350021",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "男性也会被强奸，对啊，大部分是其他男性干的。男性也会被谋杀，对啊，大部分也是其他男性干的。社会对男性的压迫，大部分也来自于父权制啊，难不成来自于女权主义吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108501599484289268",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1704,
+          "following_count": 965,
+          "like_count": 2862,
+          "listed_count": 0,
+          "media_count": 395,
+          "tweet_count": 1565
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-30T17:04:43.000Z",
+        "description": "中文/日本語/English/Français OK\nLesbian😚 Yuri manga and anime suki\nintp/163/20/L/大2\nbutch/dom/1\ni love my femme https://t.co/eDStSUb334",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/spuppylov",
+                "end": 130,
+                "expanded_url": "https://x.com/spuppylov",
+                "start": 107,
+                "url": "https://t.co/eDStSUb334"
+              }
+            ]
+          }
+        },
+        "id": "1928497561939431424",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2108493137547350021",
+        "name": "Charlie or つばさ⚢",
+        "pinned_tweet_id": "2108258473054232671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1928497561939431424/1782805079",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094670650430676993/EC2M3H3P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 395,
+          "like_count": 9583,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 1288
+        },
+        "url": "",
+        "username": "lyuntng362934",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

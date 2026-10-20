@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2111108895683088690",
+    "created_at": "2026-10-16T16:07:17.000Z",
+    "display_text_range": [
+      15,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T17:07:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111126845156712485"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1889053815485456384",
+          "start": 0,
+          "username": "honetogetsu69"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111126845156712485",
+    "in_reply_to_user_id": "1889053815485456384",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111126474866745525",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@honetogetsu69 诶，我不太看电影的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2111108895683088690",
+        "created_at": "2026-10-16T16:07:17.000Z",
+        "display_text_range": [
+          15,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T17:07:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111126845156712485"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1889053815485456384",
+              "start": 0,
+              "username": "honetogetsu69"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111126845156712485",
+        "in_reply_to_user_id": "1889053815485456384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111126474866745525",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@honetogetsu69 诶，我不太看电影的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1889053815485456384",
+        "conversation_id": "2111108895683088690",
+        "created_at": "2026-10-16T16:05:49.000Z",
+        "display_text_range": [
+          10,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T17:05:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111126474866745525"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054196065172344832",
+              "start": 0,
+              "username": "GptRainy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "help.ifabu.vip",
+              "end": 123,
+              "expanded_url": "https://help.ifabu.vip/",
+              "start": 100,
+              "status": 200,
+              "title": "站点导航 · 发布页",
+              "unwound_url": "https://help.ifabu.vip/",
+              "url": "https://t.co/hhBeEF3rkP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111126474866745525",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111123482490839389",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GptRainy 你可以\n去看看文森·吉利根(绝命毒师的导演)\n拍的新剧《同乐者》，\n里面的部分设定\n就类似全知全能的Ai和人类聊天一样，\n国内可以找找专搜网盘资源的网站，\n或者可以直接进网站搜\n\nhttps://t.co/hhBeEF3rkP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2111126845156712485",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2109512586853232646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1766,
+          "following_count": 907,
+          "like_count": 3181,
+          "listed_count": 0,
+          "media_count": 413,
+          "tweet_count": 1703
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-10T20:49:08.000Z",
+        "description": "糅杂繁多，已然混沌。识悬颅顶，线提壳行。\n淡世观事，左右不得。何时安了？何处容身？\n目遮光掩，耳闻腹藏，喉噎口缝，不知不知。",
+        "id": "1889053815485456384",
+        "is_identity_verified": false,
+        "location": "创生之柱",
+        "most_recent_tweet_id": "2111126474866745525",
+        "name": "🍂苦月🌙",
+        "pinned_tweet_id": "2102391464890405180",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1889053815485456384/1739865040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1889054785602801665/ZyY4Z8Kr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 1119,
+          "like_count": 3040,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 184
+        },
+        "url": "",
+        "username": "honetogetsu69",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

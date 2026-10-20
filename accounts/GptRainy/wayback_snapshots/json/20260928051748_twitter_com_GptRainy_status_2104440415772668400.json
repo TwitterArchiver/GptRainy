@@ -1,0 +1,191 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2104440415772668400",
+    "created_at": "2026-09-28T05:17:48.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T06:17:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2104440415772668400"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "Where possible begins.",
+          "display_url": "linux.do",
+          "end": 31,
+          "expanded_url": "https://linux.do",
+          "images": [
+            {
+              "height": 896,
+              "url": "https://pbs.twimg.com/news_img/2104286172495429632/1FNzdhTL?format=png&name=orig",
+              "width": 896
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2104286172495429632/1FNzdhTL?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 8,
+          "status": 200,
+          "title": "LINUX DO",
+          "unwound_url": "https://linux.do",
+          "url": "https://t.co/9MsTSAWfjN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104440415772668400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "现在的v2ex和https://t.co/9MsTSAWfjN颇有一种90-00年代赛博华强北，中关村的感觉，令人感慨"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2104440415772668400",
+        "created_at": "2026-09-28T05:17:48.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T06:17:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104440415772668400"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Where possible begins.",
+              "display_url": "linux.do",
+              "end": 31,
+              "expanded_url": "https://linux.do",
+              "images": [
+                {
+                  "height": 896,
+                  "url": "https://pbs.twimg.com/news_img/2104286172495429632/1FNzdhTL?format=png&name=orig",
+                  "width": 896
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2104286172495429632/1FNzdhTL?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 8,
+              "status": 200,
+              "title": "LINUX DO",
+              "unwound_url": "https://linux.do",
+              "url": "https://t.co/9MsTSAWfjN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104440415772668400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "现在的v2ex和https://t.co/9MsTSAWfjN颇有一种90-00年代赛博华强北，中关村的感觉，令人感慨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · socialist · 🇵🇸🇺🇦\nProud Shandongese｜LLM dev｜Traveler｜Transit nerd｜Smoker🚬｜VOCALOID lover｜Cat mom🐈\n\nAbundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyeZj"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2104440415772668400",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1433,
+          "following_count": 750,
+          "like_count": 2283,
+          "listed_count": 1,
+          "media_count": 350,
+          "tweet_count": 1273
+        },
+        "url": "https://t.co/LS2oOiyeZj",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

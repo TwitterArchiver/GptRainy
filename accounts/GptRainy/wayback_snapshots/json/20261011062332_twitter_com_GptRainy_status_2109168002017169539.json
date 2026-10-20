@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109167992173117440"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2109168002017169539",
+    "created_at": "2026-10-11T06:23:32.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T07:23:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109168002017169539"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/2CVt9eHQZP",
+          "end": 23,
+          "expanded_url": "https://x.com/GptRainy/status/2109168002017169539/photo/1",
+          "media_key": "3_2109167992173117440",
+          "start": 0,
+          "url": "https://t.co/2CVt9eHQZP"
+        },
+        {
+          "display_url": "x.com/Akaroad_Aki/st…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/Akaroad_Aki/status/2108930478455828970",
+          "start": 24,
+          "url": "https://t.co/AlwOpFjugY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109168002017169539",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2109167992173117440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108930478455828970",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/2CVt9eHQZP https://t.co/AlwOpFjugY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 489,
+        "media_key": "3_2109167992173117440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUVFHTEaQAAB96B.png",
+        "width": 396
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109167992173117440"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2109168002017169539",
+        "created_at": "2026-10-11T06:23:32.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T07:23:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109168002017169539"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2CVt9eHQZP",
+              "end": 23,
+              "expanded_url": "https://x.com/GptRainy/status/2109168002017169539/photo/1",
+              "media_key": "3_2109167992173117440",
+              "start": 0,
+              "url": "https://t.co/2CVt9eHQZP"
+            },
+            {
+              "display_url": "x.com/Akaroad_Aki/st…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/Akaroad_Aki/status/2108930478455828970",
+              "start": 24,
+              "url": "https://t.co/AlwOpFjugY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109168002017169539",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109167992173117440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108930478455828970",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/2CVt9eHQZP https://t.co/AlwOpFjugY"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "831766793219874816",
+        "conversation_id": "2108930478455828970",
+        "created_at": "2026-10-10T14:39:42.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T15:39:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108930478455828970"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108930478455828970",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 788,
+          "impression_count": 204765,
+          "like_count": 5566,
+          "quote_count": 150,
+          "reply_count": 161,
+          "retweet_count": 428
+        },
+        "reply_settings": "everyone",
+        "text": "我真是操了你们的妈了巴西左派，你们这帮畜生脑子里面是他妈屎吗？仅凭指甲盖大小的认知就开始幻想中国是一个社会主义地上天国了？\n中国最左的政治派别都比你们这帮巴西畜生最右的博索纳罗还要右。\n在中国政坛里，博索纳罗是中左翼，卢拉都算是极左了，你们这群低能左畜幻想中的地上天国根本就不存在"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2109168002017169539",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1733,
+          "following_count": 980,
+          "like_count": 2937,
+          "listed_count": 0,
+          "media_count": 400,
+          "tweet_count": 1609
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-02-15T07:27:11.000Z",
+        "description": "永远不会忘记大家",
+        "id": "831766793219874816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109154712939614356",
+        "name": "明路亚纪",
+        "pinned_tweet_id": "1783931974865813988",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/831766793219874816/1692376118",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1802373893811806209/j_ATyCVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153,
+          "following_count": 586,
+          "like_count": 29273,
+          "listed_count": 7,
+          "media_count": 76,
+          "tweet_count": 1689
+        },
+        "url": "",
+        "username": "Akaroad_Aki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

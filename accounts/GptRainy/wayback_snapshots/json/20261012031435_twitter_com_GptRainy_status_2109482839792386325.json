@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+          "id": "1552291412820893697",
+          "name": "Education Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Education through the lens of those passionate about resources and news. This topic excludes Education policy and reform.",
+          "id": "847546154439000064",
+          "name": "Education"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "id": "1188908088570470400",
+          "name": "School entrance exams"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2109482839792386325",
+    "created_at": "2026-10-12T03:14:35.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T04:14:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109482839792386325"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sachi20251030/…",
+          "end": 119,
+          "expanded_url": "https://twitter.com/sachi20251030/status/2109241847172497834",
+          "start": 96,
+          "url": "https://t.co/duvOPk2jsg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109482839792386325",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109241847172497834",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "是啊，我哪里踩错了一步呢\n初中开始请长假的时候？中考的时候？开始抽烟喝酒/0D的时候？开始玩Twitter的时候？开始紫餐的时候？放弃高考的时候？搬出去自己住的时候？0D闹到住院洗胃的时候？ https://t.co/duvOPk2jsg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Education through the lens of those passionate about resources and news. This topic excludes Education policy and reform.",
+              "id": "847546154439000064",
+              "name": "Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1188908088570470400",
+              "name": "School entrance exams"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2109482839792386325",
+        "created_at": "2026-10-12T03:14:35.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T04:14:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109482839792386325"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sachi20251030/…",
+              "end": 119,
+              "expanded_url": "https://twitter.com/sachi20251030/status/2109241847172497834",
+              "start": 96,
+              "url": "https://t.co/duvOPk2jsg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109482839792386325",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109241847172497834",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "是啊，我哪里踩错了一步呢\n初中开始请长假的时候？中考的时候？开始抽烟喝酒/0D的时候？开始玩Twitter的时候？开始紫餐的时候？放弃高考的时候？搬出去自己住的时候？0D闹到住院洗胃的时候？ https://t.co/duvOPk2jsg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983757627374104576",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Education through the lens of those passionate about resources and news. This topic excludes Education policy and reform.",
+              "id": "847546154439000064",
+              "name": "Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1188908088570470400",
+              "name": "School entrance exams"
+            }
+          }
+        ],
+        "conversation_id": "2109241847172497834",
+        "created_at": "2026-10-11T11:16:58.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:16:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109241847172497834"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109241847172497834",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 9472,
+          "like_count": 524,
+          "quote_count": 6,
+          "reply_count": 4,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "どこで踏み間違えたかな\nリスカ始めた時？中学受験？中学自主退学したとき？たばこと酒はじめたとき？ODはじめたとき？体売り始めたとき？根性焼きはじめたとき？高校受験？高校辞めた時？通信選んだ時？入院した時？\n死ねばよかった"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2109482839792386325",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1739,
+          "following_count": 995,
+          "like_count": 3012,
+          "listed_count": 0,
+          "media_count": 406,
+          "tweet_count": 1633
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T04:47:39.000Z",
+        "description": "病み垢 日常垢 闘病垢\n精神疾患持ち 入院歴あり 隔離歴拘束暦あり\n喫煙、自傷\nくそガキッズですがよろしくね",
+        "id": "1983757627374104576",
+        "is_identity_verified": false,
+        "location": "かながわ",
+        "most_recent_tweet_id": "2109253566678626359",
+        "name": "sachi",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983757627374104576/1765894457",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1983758300371152896/0Ot_cl8L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 95,
+          "following_count": 38,
+          "like_count": 876,
+          "listed_count": 1,
+          "media_count": 37,
+          "tweet_count": 893
+        },
+        "url": "",
+        "username": "sachi20251030",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

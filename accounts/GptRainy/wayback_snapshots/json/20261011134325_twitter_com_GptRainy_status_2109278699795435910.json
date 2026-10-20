@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2109278699795435910",
+    "created_at": "2026-10-11T13:43:25.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T14:43:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109278699795435910"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Bap2Rage/statu…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/Bap2Rage/status/2109084176725299550",
+          "start": 17,
+          "url": "https://t.co/igQ4ti5GDK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109278699795435910",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109084176725299550",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不知道的还以为是爸爸怀孕的。。。 https://t.co/igQ4ti5GDK"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2109278699795435910",
+        "created_at": "2026-10-11T13:43:25.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T14:43:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109278699795435910"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Bap2Rage/statu…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/Bap2Rage/status/2109084176725299550",
+              "start": 17,
+              "url": "https://t.co/igQ4ti5GDK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109278699795435910",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109084176725299550",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不知道的还以为是爸爸怀孕的。。。 https://t.co/igQ4ti5GDK"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1713900322882543616",
+        "conversation_id": "2109084176725299550",
+        "created_at": "2026-10-11T00:50:27.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T01:50:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109084176725299550"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109084176725299550",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 50204,
+          "like_count": 1008,
+          "quote_count": 6,
+          "reply_count": 178,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "我昨天怼了一下我爸  然后他就一边摸着肚子 一边唱那个“是谁把你带到人世间 是谁含辛茹苦供你吃喝穿……”我不知道他咋了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2109278699795435910",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1733,
+          "following_count": 991,
+          "like_count": 2967,
+          "listed_count": 0,
+          "media_count": 405,
+          "tweet_count": 1621
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-16T12:51:08.000Z",
+        "description": "发的都是日常碎碎念^_^｜",
+        "id": "1713900322882543616",
+        "is_identity_verified": false,
+        "location": "(｡ì _ í｡)",
+        "most_recent_tweet_id": "2109250383147360428",
+        "name": "凌晨四点",
+        "pinned_tweet_id": "2104624589225812017",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1713900322882543616/1789796587",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101130776750489601/ywvCEVof_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 207,
+          "like_count": 4699,
+          "listed_count": 5,
+          "media_count": 81,
+          "tweet_count": 556
+        },
+        "url": "",
+        "username": "Bap2Rage",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

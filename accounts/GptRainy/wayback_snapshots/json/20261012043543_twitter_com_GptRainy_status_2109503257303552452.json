@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109503118627246080",
+        "3_2109503168552079360"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2109503257303552452",
+    "created_at": "2026-10-12T04:35:43.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T05:35:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109503257303552452"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/PUQD0HOOfW",
+          "end": 67,
+          "expanded_url": "https://x.com/GptRainy/status/2109503257303552452/photo/1",
+          "media_key": "3_2109503118627246080",
+          "start": 44,
+          "url": "https://t.co/PUQD0HOOfW"
+        },
+        {
+          "display_url": "pic.x.com/PUQD0HOOfW",
+          "end": 67,
+          "expanded_url": "https://x.com/GptRainy/status/2109503257303552452/photo/1",
+          "media_key": "3_2109503168552079360",
+          "start": 44,
+          "url": "https://t.co/PUQD0HOOfW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109503257303552452",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109503118627246080"
+      },
+      {
+        "media_key": "3_2109503168552079360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "2025年10月我的大号……当时就已经4000粉了，怀念呀。当时写bio的风格也好萌。 https://t.co/PUQD0HOOfW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 825,
+        "media_key": "3_2109503118627246080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUZ16OZbEAA9OwP.jpg",
+        "width": 1209
+      },
+      {
+        "height": 470,
+        "media_key": "3_2109503168552079360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUZ19IYbkAAd-Hw.png",
+        "width": 234
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109503118627246080",
+            "3_2109503168552079360"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109503257303552452",
+        "created_at": "2026-10-12T04:35:43.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T05:35:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109503257303552452"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PUQD0HOOfW",
+              "end": 67,
+              "expanded_url": "https://x.com/GptRainy/status/2109503257303552452/photo/1",
+              "media_key": "3_2109503118627246080",
+              "start": 44,
+              "url": "https://t.co/PUQD0HOOfW"
+            },
+            {
+              "display_url": "pic.x.com/PUQD0HOOfW",
+              "end": 67,
+              "expanded_url": "https://x.com/GptRainy/status/2109503257303552452/photo/1",
+              "media_key": "3_2109503168552079360",
+              "start": 44,
+              "url": "https://t.co/PUQD0HOOfW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109503257303552452",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109503118627246080"
+          },
+          {
+            "media_key": "3_2109503168552079360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "2025年10月我的大号……当时就已经4000粉了，怀念呀。当时写bio的风格也好萌。 https://t.co/PUQD0HOOfW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2109503257303552452",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1742,
+          "following_count": 923,
+          "like_count": 3019,
+          "listed_count": 0,
+          "media_count": 407,
+          "tweet_count": 1634
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

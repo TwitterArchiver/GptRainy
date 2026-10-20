@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108032288495923200"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108032322541076709",
+    "created_at": "2026-10-08T03:10:45.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T04:10:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108032322541076709"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rgUHDVMHOS",
+          "end": 23,
+          "expanded_url": "https://x.com/GptRainy/status/2108032322541076709/photo/1",
+          "media_key": "3_2108032288495923200",
+          "start": 0,
+          "url": "https://t.co/rgUHDVMHOS"
+        },
+        {
+          "display_url": "x.com/Hoshikawa_ran/…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/Hoshikawa_ran/status/2107860304185168053",
+          "start": 24,
+          "url": "https://t.co/PjTvbCiO1r"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108032322541076709",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2108032288495923200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107860304185168053",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/rgUHDVMHOS https://t.co/PjTvbCiO1r"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 393,
+        "media_key": "3_2108032288495923200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUE8MpLacAApDaM.jpg",
+        "width": 1266
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108032288495923200"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108032322541076709",
+        "created_at": "2026-10-08T03:10:45.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T04:10:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108032322541076709"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rgUHDVMHOS",
+              "end": 23,
+              "expanded_url": "https://x.com/GptRainy/status/2108032322541076709/photo/1",
+              "media_key": "3_2108032288495923200",
+              "start": 0,
+              "url": "https://t.co/rgUHDVMHOS"
+            },
+            {
+              "display_url": "x.com/Hoshikawa_ran/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/Hoshikawa_ran/status/2107860304185168053",
+              "start": 24,
+              "url": "https://t.co/PjTvbCiO1r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108032322541076709",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2108032288495923200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107860304185168053",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/rgUHDVMHOS https://t.co/PjTvbCiO1r"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2689170356",
+        "conversation_id": "2107860304185168053",
+        "created_at": "2026-10-07T15:47:13.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T16:47:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107860304185168053"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/_franciniramos…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/_franciniramos/status/2107787795087626288",
+              "start": 25,
+              "url": "https://t.co/aSsHuK4Kr0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107860304185168053",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 12975,
+          "like_count": 529,
+          "quote_count": 7,
+          "reply_count": 23,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107787795087626288",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我支持博索纳罗干死巴西左逼，你可以给我发台湾籍了 https://t.co/aSsHuK4Kr0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108032322541076709",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1679,
+          "following_count": 946,
+          "like_count": 2782,
+          "listed_count": 0,
+          "media_count": 385,
+          "tweet_count": 1524
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-07-29T04:45:18.000Z",
+        "description": "被困在男性身体里的灵体生物 | 经济学&历史学背景 | 社自🗽为体，社民🌹为用 | 减速主义 | 混乱善良 | 反法西斯反威权，声援各国进步和民主运动 | 自然神论 | “庸俗的资产阶级人道主义者” | “恶贯满盈的中道壬” | 浮生辗转承一诺，不容青史尽成灰 | 美国不是我爹，是你以及一切混蛋的爹",
+        "id": "2689170356",
+        "is_identity_verified": false,
+        "location": "自由人联合体",
+        "most_recent_tweet_id": "2107993064484860093",
+        "name": "星川 蘭🇺🇦🇪🇺🇬🇱🇮🇷（🚫☫）Fereydun ver.🌻📄",
+        "pinned_tweet_id": "1892408950336663584",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2689170356/1786196171",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1503035329233580034/bXYTE57g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15262,
+          "following_count": 384,
+          "like_count": 162822,
+          "listed_count": 81,
+          "media_count": 2855,
+          "tweet_count": 27702
+        },
+        "url": "",
+        "username": "Hoshikawa_ran",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

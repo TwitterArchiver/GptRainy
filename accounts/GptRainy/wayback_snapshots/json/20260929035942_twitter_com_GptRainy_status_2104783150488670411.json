@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2104522784991072265",
+    "created_at": "2026-09-29T03:59:42.000Z",
+    "display_text_range": [
+      23,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-29T04:59:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104783150488670411"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1610984228338151425",
+          "start": 0,
+          "username": "zhetaichele"
+        },
+        {
+          "end": 22,
+          "id": "2050507476911738880",
+          "start": 13,
+          "username": "clod_333"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104783150488670411",
+    "in_reply_to_user_id": "1610984228338151425",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104781582586487294",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "@zhetaichele @clod_333 评价冰箱必须要会制冷吗?"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2104522784991072265",
+        "created_at": "2026-09-29T03:59:42.000Z",
+        "display_text_range": [
+          23,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T04:59:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104783150488670411"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1610984228338151425",
+              "start": 0,
+              "username": "zhetaichele"
+            },
+            {
+              "end": 22,
+              "id": "2050507476911738880",
+              "start": 13,
+              "username": "clod_333"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104783150488670411",
+        "in_reply_to_user_id": "1610984228338151425",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104781582586487294",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "@zhetaichele @clod_333 评价冰箱必须要会制冷吗?"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1610984228338151425",
+        "conversation_id": "2104522784991072265",
+        "created_at": "2026-09-29T03:53:28.000Z",
+        "display_text_range": [
+          20,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T04:53:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104781582586487294"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2050507476911738880",
+              "start": 0,
+              "username": "clod_333"
+            },
+            {
+              "end": 19,
+              "id": "2054196065172344832",
+              "start": 10,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104781582586487294",
+        "in_reply_to_user_id": "2050507476911738880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104616125715591471",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "@clod_333 @GptRainy 那你就做个好形象给肥鱼挤下去"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · socialist · 🇵🇸🇺🇦\nProud Shandongese｜LLM dev｜Traveler｜Transit nerd｜Smoker🚬｜VOCALOID lover｜Depressed cat mom🐈\n\nAbundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyeZj"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2104783150488670411",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1438,
+          "following_count": 777,
+          "like_count": 2322,
+          "listed_count": 0,
+          "media_count": 359,
+          "tweet_count": 1304
+        },
+        "url": "https://t.co/LS2oOiyeZj",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-05T12:59:42.000Z",
+        "description": "",
+        "id": "1610984228338151425",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104781582586487294",
+        "name": "这太扯了",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1610984386354380800/YAQys7w5_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 8,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 21
+        },
+        "url": "",
+        "username": "zhetaichele",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-02T09:27:53.000Z",
+        "description": "Just call me Clod!! \nI'm Chinese 🇨🇳 and my English isn't very good, sorry TT  Thanks for liking my art^^",
+        "id": "2050507476911738880",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104616125715591471",
+        "name": "clod",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050507476911738880/1790297235",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104426552876269569/Y9zU_Xlu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 9,
+          "like_count": 814,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 21
+        },
+        "url": "",
+        "username": "clod_333",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

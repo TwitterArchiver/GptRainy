@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2105777349614829568"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2105780910864093517",
+    "created_at": "2026-10-01T22:04:27.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T23:04:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105780910864093517"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fuj7lJAOmh",
+          "end": 72,
+          "expanded_url": "https://x.com/GptRainy/status/2105780910864093517/video/1",
+          "media_key": "13_2105777349614829568",
+          "start": 49,
+          "url": "https://t.co/fuj7lJAOmh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105780910864093517",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2105777349614829568"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "Opus 5.5/GPT-6.1 制作的 world.execute(me) MV\n真的太强了😭 https://t.co/fuj7lJAOmh"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 211933,
+        "height": 1080,
+        "media_key": "13_2105777349614829568",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2105777349614829568/img/RPb0BBTAXMF15PUG.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105777349614829568/vid/avc1/480x270/apKRChocplP_jlEZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105777349614829568/vid/avc1/1280x720/qL4Aqf7DK7scx6SX.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2105777349614829568/pl/-hwG11sNSwn1rwfJ.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105777349614829568/vid/avc1/640x360/A7VySDRRhrBMbshP.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105777349614829568/vid/avc1/1920x1080/fuhETrRNH7J-q59Z.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2105777349614829568"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2105780910864093517",
+        "created_at": "2026-10-01T22:04:27.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T23:04:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105780910864093517"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fuj7lJAOmh",
+              "end": 72,
+              "expanded_url": "https://x.com/GptRainy/status/2105780910864093517/video/1",
+              "media_key": "13_2105777349614829568",
+              "start": 49,
+              "url": "https://t.co/fuj7lJAOmh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105780910864093517",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2105777349614829568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Opus 5.5/GPT-6.1 制作的 world.execute(me) MV\n真的太强了😭 https://t.co/fuj7lJAOmh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2105780910864093517",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1459,
+          "following_count": 802,
+          "like_count": 2397,
+          "listed_count": 0,
+          "media_count": 370,
+          "tweet_count": 1361
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

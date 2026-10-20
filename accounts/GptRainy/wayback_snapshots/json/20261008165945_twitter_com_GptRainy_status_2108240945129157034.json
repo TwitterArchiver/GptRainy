@@ -1,0 +1,468 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "id": "1129067985451118593",
+          "name": "Physical Education"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "TONIGHT: Democratic Gov. Tim Walz of Minnesota and GOP Sen. JD Vance of Ohio participate in the CBS News Vice Presidential Debate live in New York City. Watch live at 9pm ET via @CBSNews on @X.",
+          "id": "1840858535829057537",
+          "name": "CBS News 2024 Vice Presidential Debate"
+        }
+      }
+    ],
+    "conversation_id": "2108240945129157034",
+    "created_at": "2026-10-08T16:59:45.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T17:59:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108240945129157034"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/BulwarkClips/s…",
+          "end": 74,
+          "expanded_url": "https://twitter.com/BulwarkClips/status/2108216920772104617",
+          "start": 51,
+          "url": "https://t.co/MkyomvkICf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108240945129157034",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108216920772104617",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "MAGA vocab：\n厕所厕所厕所厕所体育比赛体育比赛体育比赛体育比赛体育比赛移民移民移民移民移民 https://t.co/MkyomvkICf"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 49949,
+        "height": 720,
+        "media_key": "13_2108216888815677440",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108216888815677440/img/Ql3tUZ3LXdRJfT6i.jpg",
+        "public_metrics": {
+          "view_count": 122467
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108216888815677440/vid/avc1/480x270/p0th8vTguV6oQRpQ.mp4?tag=16"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108216888815677440/vid/avc1/640x360/FoR3tZSl6rkZjt99.mp4?tag=16"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108216888815677440/vid/avc1/1280x720/6VePUVMmZvYXacx5.mp4?tag=16"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108216888815677440/pl/rVZxfHhhIWK8MPU3.m3u8?tag=16&v=416"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1129067985451118593",
+              "name": "Physical Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "TONIGHT: Democratic Gov. Tim Walz of Minnesota and GOP Sen. JD Vance of Ohio participate in the CBS News Vice Presidential Debate live in New York City. Watch live at 9pm ET via @CBSNews on @X.",
+              "id": "1840858535829057537",
+              "name": "CBS News 2024 Vice Presidential Debate"
+            }
+          }
+        ],
+        "conversation_id": "2108240945129157034",
+        "created_at": "2026-10-08T16:59:45.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T17:59:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108240945129157034"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/BulwarkClips/s…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/BulwarkClips/status/2108216920772104617",
+              "start": 51,
+              "url": "https://t.co/MkyomvkICf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108240945129157034",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108216920772104617",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "MAGA vocab：\n厕所厕所厕所厕所体育比赛体育比赛体育比赛体育比赛体育比赛移民移民移民移民移民 https://t.co/MkyomvkICf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108216888815677440"
+          ]
+        },
+        "author_id": "2072413147856871424",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "TONIGHT: Democratic Gov. Tim Walz of Minnesota and GOP Sen. JD Vance of Ohio participate in the CBS News Vice Presidential Debate live in New York City. Watch live at 9pm ET via @CBSNews on @X.",
+              "id": "1840858535829057537",
+              "name": "CBS News 2024 Vice Presidential Debate"
+            }
+          }
+        ],
+        "conversation_id": "2108216920772104617",
+        "created_at": "2026-10-08T15:24:17.000Z",
+        "display_text_range": [
+          0,
+          232
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T16:24:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108216920772104617"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KKk6xBUqlW",
+              "end": 256,
+              "expanded_url": "https://x.com/BulwarkClips/status/2108216920772104617/video/1",
+              "media_key": "13_2108216888815677440",
+              "start": 233,
+              "url": "https://t.co/KKk6xBUqlW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108216920772104617",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2108216888815677440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 266,
+          "impression_count": 282311,
+          "like_count": 791,
+          "quote_count": 331,
+          "reply_count": 444,
+          "retweet_count": 89
+        },
+        "reply_settings": "everyone",
+        "text": "Q: “How do you define socialism personally?”\n\nVance: “I think in reality, what it actually means in the American context is that you want to replace American workers with foreign workers, and you want boys to play in girls' sports.” https://t.co/KKk6xBUqlW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108240945129157034",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1696,
+          "following_count": 956,
+          "like_count": 2817,
+          "listed_count": 0,
+          "media_count": 393,
+          "tweet_count": 1546
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-01T20:12:52.000Z",
+        "description": "Breaking news clips and the best moments from The Bulwark.\n\nFollow @BulwarkOnline for the full range of our coverage.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 81,
+                "start": 67,
+                "username": "BulwarkOnline"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "thebulwark.com",
+                "end": 23,
+                "expanded_url": "https://www.thebulwark.com/",
+                "start": 0,
+                "url": "https://t.co/srtRGJYQ0i"
+              }
+            ]
+          }
+        },
+        "id": "2072413147856871424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108237261129007118",
+        "name": "Bulwark Clips",
+        "pinned_tweet_id": "2089382382012928362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072413147856871424/1786657844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088019513896013824/dkogUfCF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5814,
+          "following_count": 27,
+          "like_count": 114,
+          "listed_count": 29,
+          "media_count": 686,
+          "tweet_count": 797
+        },
+        "url": "https://t.co/srtRGJYQ0i",
+        "username": "BulwarkClips",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

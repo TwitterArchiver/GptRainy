@@ -1,0 +1,380 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2104199518950662428",
+    "created_at": "2026-10-03T08:46:46.000Z",
+    "display_text_range": [
+      10,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T09:46:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106304945805037872"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1935978302982045696",
+          "start": 0,
+          "username": "tefnut42"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 33,
+          "expanded_url": "https://x.com/GptRainy/status/2105780910864093517?s=20",
+          "start": 10,
+          "url": "https://t.co/wDf5t7U3jZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106304945805037872",
+    "in_reply_to_user_id": "1935978302982045696",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105780910864093517",
+        "type": "quoted"
+      },
+      {
+        "id": "2104199518950662428",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tefnut42 https://t.co/wDf5t7U3jZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 211933,
+        "height": 1080,
+        "media_key": "13_2105777349614829568",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2105777349614829568/img/RPb0BBTAXMF15PUG.jpg",
+        "public_metrics": {
+          "view_count": 614
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2105777349614829568/pl/-hwG11sNSwn1rwfJ.m3u8?v=a57"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105777349614829568/vid/avc1/480x270/apKRChocplP_jlEZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105777349614829568/vid/avc1/1280x720/qL4Aqf7DK7scx6SX.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105777349614829568/vid/avc1/640x360/A7VySDRRhrBMbshP.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105777349614829568/vid/avc1/1920x1080/fuhETrRNH7J-q59Z.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2104199518950662428",
+        "created_at": "2026-10-03T08:46:46.000Z",
+        "display_text_range": [
+          10,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T09:46:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106304945805037872"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1935978302982045696",
+              "start": 0,
+              "username": "tefnut42"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 33,
+              "expanded_url": "https://x.com/GptRainy/status/2105780910864093517?s=20",
+              "start": 10,
+              "url": "https://t.co/wDf5t7U3jZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106304945805037872",
+        "in_reply_to_user_id": "1935978302982045696",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105780910864093517",
+            "type": "quoted"
+          },
+          {
+            "id": "2104199518950662428",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tefnut42 https://t.co/wDf5t7U3jZ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1935978302982045696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1480944078392999937",
+              "name": "Oracle"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1480944078392999937",
+              "name": "Oracle"
+            }
+          }
+        ],
+        "conversation_id": "2104199518950662428",
+        "created_at": "2026-09-27T13:20:34.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T14:20:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104199518950662428"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xiangyuli/stat…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/xiangyuli/status/2104160786038006072",
+              "start": 35,
+              "url": "https://t.co/62aZ4Jnha7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104199518950662428",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 74,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104160786038006072",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "模型只是人类的drafter，它能加速，但是不能替你给出oracle https://t.co/62aZ4Jnha7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2105777349614829568"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2105780910864093517",
+        "created_at": "2026-10-01T22:04:27.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T23:04:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105780910864093517"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fuj7lJAOmh",
+              "end": 72,
+              "expanded_url": "https://x.com/GptRainy/status/2105780910864093517/video/1",
+              "media_key": "13_2105777349614829568",
+              "start": 49,
+              "url": "https://t.co/fuj7lJAOmh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105780910864093517",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2105777349614829568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1094,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Opus 5.5/GPT-6.1 制作的 world.execute(me) MV\n真的太强了😭 https://t.co/fuj7lJAOmh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2106304945805037872",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1466,
+          "following_count": 830,
+          "like_count": 2433,
+          "listed_count": 0,
+          "media_count": 372,
+          "tweet_count": 1387
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-20T08:29:44.000Z",
+        "description": "CS PhD | AI Native | Smarter Growth",
+        "id": "1935978302982045696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106279783588147642",
+        "name": "Tefnut L",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1935978359877754880/4z5UnfAK_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 1394,
+          "like_count": 1250,
+          "listed_count": 1,
+          "media_count": 10,
+          "tweet_count": 659
+        },
+        "url": "",
+        "username": "tefnut42",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

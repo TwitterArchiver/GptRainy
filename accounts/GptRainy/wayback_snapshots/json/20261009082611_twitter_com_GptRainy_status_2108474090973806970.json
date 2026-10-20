@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108474090973806970",
+    "created_at": "2026-10-09T08:26:11.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T09:26:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108474090973806970"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/QuteMike/statu…",
+          "end": 49,
+          "expanded_url": "https://twitter.com/QuteMike/status/2108332451064098844",
+          "start": 26,
+          "url": "https://t.co/01jKwhKkhD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108474090973806970",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108332451064098844",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "「游击队呀，快带我走吧，\n 我实在不能再忍受……」 https://t.co/01jKwhKkhD"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108474090973806970",
+        "created_at": "2026-10-09T08:26:11.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T09:26:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108474090973806970"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/QuteMike/statu…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/QuteMike/status/2108332451064098844",
+              "start": 26,
+              "url": "https://t.co/01jKwhKkhD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108474090973806970",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108332451064098844",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "「游击队呀，快带我走吧，\n 我实在不能再忍受……」 https://t.co/01jKwhKkhD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "243007168",
+        "conversation_id": "2108332451064098844",
+        "created_at": "2026-10-08T23:03:21.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T00:03:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108332451064098844"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kelmand1/statu…",
+              "end": 76,
+              "expanded_url": "https://twitter.com/kelmand1/status/2108088736164745377",
+              "start": 53,
+              "url": "https://t.co/AOiHqTVCA9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108332451064098844",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 254,
+          "like_count": 7,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108088736164745377",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "无论是卢拉还是博索纳罗 都改变不了巴西存在的系统性深层次根源问题 巴西需要属于自己尤其是年轻人的觉醒时代 https://t.co/AOiHqTVCA9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108474090973806970",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1703,
+          "following_count": 959,
+          "like_count": 2829,
+          "listed_count": 0,
+          "media_count": 395,
+          "tweet_count": 1555
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-01-26T02:44:39.000Z",
+        "description": "Vancouver Chinese Media Practitioner,Socialist 躬耕加拿大温哥华的90后华文媒体人，心系中华，往返中加两地，汉服汉文化与古代史古建筑爱好者，社会主义者,不随便ban 人，但极端人士必ban。",
+        "id": "243007168",
+        "is_identity_verified": false,
+        "location": "Coquitlam, BC, Canada",
+        "most_recent_tweet_id": "2108332976283308043",
+        "name": "温哥华的小麦克Vancouver Mike🇨🇳🇨🇦🇨🇺🇵🇸",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/243007168/1456488512",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1561640151926710273/IBCiDPFZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1715,
+          "following_count": 4471,
+          "like_count": 15822,
+          "listed_count": 15,
+          "media_count": 663,
+          "tweet_count": 6299
+        },
+        "url": "",
+        "username": "QuteMike",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

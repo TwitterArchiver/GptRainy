@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2104805481642336581",
+    "created_at": "2026-09-29T06:56:25.000Z",
+    "display_text_range": [
+      12,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-29T07:56:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104827621150532051"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "54608439",
+          "start": 0,
+          "username": "AngieNixon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104827621150532051",
+    "in_reply_to_user_id": "54608439",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104805481642336581",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AngieNixon love ANGIE!!🥺❤️"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2104805481642336581",
+        "created_at": "2026-09-29T06:56:25.000Z",
+        "display_text_range": [
+          12,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T07:56:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104827621150532051"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "54608439",
+              "start": 0,
+              "username": "AngieNixon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104827621150532051",
+        "in_reply_to_user_id": "54608439",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104805481642336581",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AngieNixon love ANGIE!!🥺❤️"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "54608439",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Society",
+              "id": "847896364256067584",
+              "name": "Society"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Marriage",
+              "id": "847896538105782272",
+              "name": "Marriage"
+            }
+          }
+        ],
+        "conversation_id": "2104805481642336581",
+        "created_at": "2026-09-29T05:28:26.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T06:28:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104805481642336581"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/plies/status/2…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/plies/status/2103571226719551761",
+              "start": 9,
+              "url": "https://t.co/SocbrFyavf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104805481642336581",
+        "lang": "art",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1362,
+          "like_count": 47,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103571226719551761",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "😝🤣😭😅💛🩷💛🩷 https://t.co/SocbrFyavf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2104827621150532051",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1442,
+          "following_count": 798,
+          "like_count": 2339,
+          "listed_count": 0,
+          "media_count": 359,
+          "tweet_count": 1313
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-07-07T17:04:57.000Z",
+        "description": "Mom. Organizer. Florida State Rep. ☀️ Running for US Senate because Floridians deserve better. 🗳️ Primary Election: August 18.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angienixon.com",
+                "end": 23,
+                "expanded_url": "https://angienixon.com",
+                "start": 0,
+                "url": "https://t.co/GNmEV0ecbI"
+              }
+            ]
+          }
+        },
+        "id": "54608439",
+        "is_identity_verified": true,
+        "location": "Jacksonville, FL",
+        "most_recent_tweet_id": "2104805481642336581",
+        "name": "State Rep. Angie Nixon",
+        "pinned_tweet_id": "2014322778984378816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/54608439/1782952101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060701729088585728/HeHWnPaE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64837,
+          "following_count": 1061,
+          "like_count": 2178,
+          "listed_count": 384,
+          "media_count": 2266,
+          "tweet_count": 13935
+        },
+        "url": "https://t.co/GNmEV0ecbI",
+        "username": "AngieNixon",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

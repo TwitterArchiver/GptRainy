@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2109559230403645702",
+    "created_at": "2026-10-12T08:18:08.000Z",
+    "display_text_range": [
+      0,
+      108
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T09:18:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109559230403645702"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1297792617623805952",
+          "start": 3,
+          "username": "EroNekoUwU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109559230403645702",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4141
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109292735467323860",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EroNekoUwU: el motivo por el que estás enganchado a twitter es porque no tienes a nadie con quien hablar"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2109559230403645702",
+        "created_at": "2026-10-12T08:18:08.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T09:18:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109559230403645702"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1297792617623805952",
+              "start": 3,
+              "username": "EroNekoUwU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109559230403645702",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4141
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109292735467323860",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EroNekoUwU: el motivo por el que estás enganchado a twitter es porque no tienes a nadie con quien hablar"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1297792617623805952",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2109292735467323860",
+        "created_at": "2026-10-11T14:39:11.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:39:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109292735467323860"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109292735467323860",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 687,
+          "impression_count": 350853,
+          "like_count": 27944,
+          "quote_count": 1180,
+          "reply_count": 605,
+          "retweet_count": 4141
+        },
+        "reply_settings": "everyone",
+        "text": "el motivo por el que estás enganchado a twitter es porque no tienes a nadie con quien hablar"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2109559230403645702",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2109512586853232646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1746,
+          "following_count": 926,
+          "like_count": 3030,
+          "listed_count": 0,
+          "media_count": 408,
+          "tweet_count": 1638
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-24T07:07:36.000Z",
+        "description": "🐾 私は猫です ♡ /ᐠ. ｡.ᐟ\\\n|| Cosplayer || Gamer ||",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/eronekowo?u",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/eronekowo?u",
+                "start": 0,
+                "url": "https://t.co/xFMrHRvr86"
+              }
+            ]
+          }
+        },
+        "id": "1297792617623805952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109480378071175556",
+        "name": "𝓔𝓻𝓸𝓝𝓮𝓴𝓸",
+        "pinned_tweet_id": "2034448816166887636",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1297792617623805952/1790310315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103339981573869568/-g--5iU0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14824,
+          "following_count": 2075,
+          "like_count": 89505,
+          "listed_count": 14,
+          "media_count": 10853,
+          "tweet_count": 111953
+        },
+        "url": "https://t.co/xFMrHRvr86",
+        "username": "EroNekoUwU",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

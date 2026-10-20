@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106600662134063104"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2106600674876358974",
+    "created_at": "2026-10-04T04:21:54.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T05:21:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106600674876358974"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/0lOd4UOcvM",
+          "end": 86,
+          "expanded_url": "https://x.com/GptRainy/status/2106600674876358974/photo/1",
+          "media_key": "3_2106600662134063104",
+          "start": 63,
+          "url": "https://t.co/0lOd4UOcvM"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 110,
+          "expanded_url": "https://twitter.com/GptRainy/status/2106593102417088882",
+          "start": 87,
+          "url": "https://t.co/ncwjoSt7wx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106600674876358974",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106600662134063104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106593102417088882",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "如果你没有粉色饮料，你可以尝试使用茶。我制作了2个这样的烟灰缸，茶的版本里凝胶颗粒似乎要更为细腻。——当然，千万不要食用它们 https://t.co/0lOd4UOcvM https://t.co/ncwjoSt7wx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2106600662134063104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTwmJBYagAAGP1I.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2106593092996620288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTwfQcJa4AAscM7.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106600662134063104"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2106600674876358974",
+        "created_at": "2026-10-04T04:21:54.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T05:21:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106600674876358974"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0lOd4UOcvM",
+              "end": 86,
+              "expanded_url": "https://x.com/GptRainy/status/2106600674876358974/photo/1",
+              "media_key": "3_2106600662134063104",
+              "start": 63,
+              "url": "https://t.co/0lOd4UOcvM"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 110,
+              "expanded_url": "https://twitter.com/GptRainy/status/2106593102417088882",
+              "start": 87,
+              "url": "https://t.co/ncwjoSt7wx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106600674876358974",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106600662134063104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106593102417088882",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果你没有粉色饮料，你可以尝试使用茶。我制作了2个这样的烟灰缸，茶的版本里凝胶颗粒似乎要更为细腻。——当然，千万不要食用它们 https://t.co/0lOd4UOcvM https://t.co/ncwjoSt7wx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106593092996620288"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2106593102417088882",
+        "created_at": "2026-10-04T03:51:48.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T04:51:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106593102417088882"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ylDWEXA55Q",
+              "end": 58,
+              "expanded_url": "https://x.com/GptRainy/status/2106593102417088882/photo/1",
+              "media_key": "3_2106593092996620288",
+              "start": 35,
+              "url": "https://t.co/ylDWEXA55Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106593102417088882",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106593092996620288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "冷知识:你可以用粉色饮料（而不是矿泉水）制作青绿色的一次性烟灰缸☺️ https://t.co/ylDWEXA55Q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2106600674876358974",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1479,
+          "following_count": 838,
+          "like_count": 2514,
+          "listed_count": 0,
+          "media_count": 375,
+          "tweet_count": 1414
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

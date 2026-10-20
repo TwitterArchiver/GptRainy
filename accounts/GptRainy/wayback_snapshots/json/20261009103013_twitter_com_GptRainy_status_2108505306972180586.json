@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108196453315379684",
+    "created_at": "2026-10-09T10:30:13.000Z",
+    "display_text_range": [
+      13,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T11:30:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108505306972180586"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1586066050046623746",
+          "start": 0,
+          "username": "lovesjeikey"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108505306972180586",
+    "in_reply_to_user_id": "1586066050046623746",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108196453315379684",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lovesjeikey followed"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108196453315379684",
+        "created_at": "2026-10-09T10:30:13.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T11:30:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108505306972180586"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1586066050046623746",
+              "start": 0,
+              "username": "lovesjeikey"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108505306972180586",
+        "in_reply_to_user_id": "1586066050046623746",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108196453315379684",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lovesjeikey followed"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1586066050046623746",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "description": "Political News",
+              "id": "840159122012102656",
+              "name": "Political News"
+            }
+          }
+        ],
+        "conversation_id": "2108196453315379684",
+        "created_at": "2026-10-08T14:02:57.000Z",
+        "display_text_range": [
+          0,
+          262
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:02:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108196453315379684"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108196453315379684",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 13051,
+          "like_count": 2166,
+          "quote_count": 6,
+          "reply_count": 65,
+          "retweet_count": 362
+        },
+        "reply_settings": "everyone",
+        "text": "Hola, yo también voy a dejar claro algo ya que muchas me andan siguiendo. Soy de izquierda, amo todo lo que la derecha odia. Soy pro palestina, detesto al estado de Israel y a USA. Si no estás de acuerdo con mis ideales, por favor, déjame de seguir. Bye gracias."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108505306972180586",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1704,
+          "following_count": 966,
+          "like_count": 2865,
+          "listed_count": 0,
+          "media_count": 395,
+          "tweet_count": 1567
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-28T18:43:27.000Z",
+        "description": "◐' 방탄 : 소년단 𝖻𝗈𝗋𝗇 𝗍𝗈 𝘀𝗮𝘃𝗲.\nonly army fan acc",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bangtan.♡",
+                "end": 23,
+                "expanded_url": "http://bangtan.xn--c6h",
+                "start": 0,
+                "url": "https://t.co/366oVBSZz4"
+              }
+            ]
+          }
+        },
+        "id": "1586066050046623746",
+        "is_identity_verified": false,
+        "location": "💌 — 23y",
+        "most_recent_tweet_id": "2108408393761194218",
+        "name": "nay⁷ 🇨🇴 VIÓ A BTS",
+        "pinned_tweet_id": "2107470497437102109",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586066050046623746/1791205268",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092449229411176448/NBvPkqbv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1813,
+          "following_count": 777,
+          "like_count": 18011,
+          "listed_count": 5,
+          "media_count": 752,
+          "tweet_count": 6383
+        },
+        "url": "https://t.co/366oVBSZz4",
+        "username": "lovesjeikey",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

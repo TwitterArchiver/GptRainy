@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108033182335693120",
+    "created_at": "2026-10-08T03:14:10.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T04:14:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108033182335693120"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/_franciniramos…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/_franciniramos/status/2107787795087626288",
+          "start": 21,
+          "url": "https://t.co/vCl6Ueww1Z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108033182335693120",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107787795087626288",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "bro用一个推特帖子发出了几百本台湾护照 https://t.co/vCl6Ueww1Z"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108033182335693120",
+        "created_at": "2026-10-08T03:14:10.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T04:14:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108033182335693120"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/_franciniramos…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/_franciniramos/status/2107787795087626288",
+              "start": 21,
+              "url": "https://t.co/vCl6Ueww1Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108033182335693120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107787795087626288",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "bro用一个推特帖子发出了几百本台湾护照 https://t.co/vCl6Ueww1Z"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "319025644",
+        "conversation_id": "2107787795087626288",
+        "created_at": "2026-10-07T10:59:05.000Z",
+        "display_text_range": [
+          0,
+          255
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T11:59:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107787795087626288"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107787795087626288",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 444,
+          "impression_count": 371169,
+          "like_count": 8684,
+          "quote_count": 123,
+          "reply_count": 308,
+          "retweet_count": 419
+        },
+        "reply_settings": "everyone",
+        "text": "fica o alerta para vocês brasileiros aqui, animados com alguns perfis chineses \n\nse vc vê com mt papo liberal, dizendo que não tem sindicato, de colônia, ou que a China não é comunista e que não tem expressão… - eles são em sua maioria taiwaneses, ok?! 👍🏽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108033182335693120",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1679,
+          "following_count": 946,
+          "like_count": 2783,
+          "listed_count": 0,
+          "media_count": 385,
+          "tweet_count": 1525
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-06-17T12:58:42.000Z",
+        "description": "baiana, IT manager, cultural producer, product owner, designer, pesquisadora musical e LINDA\n🇧🇷",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/_franciniramos",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/_franciniramos",
+                "start": 0,
+                "url": "https://t.co/CIVejxXWkq"
+              }
+            ]
+          }
+        },
+        "id": "319025644",
+        "is_identity_verified": false,
+        "location": "Salvador, Brasil",
+        "most_recent_tweet_id": "2107996776468787621",
+        "name": "franasty",
+        "pinned_tweet_id": "1278148350353780736",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/319025644/1592156836",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1958224216941047808/ccyFoIgD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2733,
+          "following_count": 1475,
+          "like_count": 179215,
+          "listed_count": 11,
+          "media_count": 2289,
+          "tweet_count": 75592
+        },
+        "url": "https://t.co/CIVejxXWkq",
+        "username": "_franciniramos",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

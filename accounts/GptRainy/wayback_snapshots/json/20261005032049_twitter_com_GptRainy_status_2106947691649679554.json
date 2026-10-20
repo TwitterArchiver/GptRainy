@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2106947691649679554",
+    "created_at": "2026-10-05T03:20:49.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T04:20:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106947691649679554"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/holly0437/stat…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/holly0437/status/2105957926053806146",
+          "start": 5,
+          "url": "https://t.co/Z8UbJNHRCI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106947691649679554",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105957926053806146",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我不行了 https://t.co/Z8UbJNHRCI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2105957858227757056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTndg6OboAA7YsG.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2105957916083884032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTndkRwaEAA1Hg2.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2106947691649679554",
+        "created_at": "2026-10-05T03:20:49.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T04:20:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106947691649679554"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/holly0437/stat…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/holly0437/status/2105957926053806146",
+              "start": 5,
+              "url": "https://t.co/Z8UbJNHRCI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106947691649679554",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105957926053806146",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不行了 https://t.co/Z8UbJNHRCI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105957858227757056",
+            "3_2105957916083884032"
+          ]
+        },
+        "author_id": "791622046056796160",
+        "conversation_id": "2105659702470492390",
+        "created_at": "2026-10-02T09:47:51.000Z",
+        "display_text_range": [
+          12,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T10:47:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105957926053806146"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2859797750",
+              "start": 0,
+              "username": "nemutai_ru"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/I09JzvyJwU",
+              "end": 50,
+              "expanded_url": "https://x.com/holly0437/status/2105957926053806146/photo/1",
+              "media_key": "3_2105957858227757056",
+              "start": 27,
+              "url": "https://t.co/I09JzvyJwU"
+            },
+            {
+              "display_url": "pic.x.com/I09JzvyJwU",
+              "end": 50,
+              "expanded_url": "https://x.com/holly0437/status/2105957926053806146/photo/1",
+              "media_key": "3_2105957916083884032",
+              "start": 27,
+              "url": "https://t.co/I09JzvyJwU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105957926053806146",
+        "in_reply_to_user_id": "2859797750",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105957858227757056"
+          },
+          {
+            "media_key": "3_2105957916083884032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 27584,
+          "like_count": 96,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105659702470492390",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nemutai_ru 絵文字も行けると分かって驚愕 https://t.co/I09JzvyJwU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2106947691649679554",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1485,
+          "following_count": 859,
+          "like_count": 2582,
+          "listed_count": 0,
+          "media_count": 377,
+          "tweet_count": 1441
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-10-27T12:46:18.000Z",
+        "description": "ゲーム、仮面ライダーといった特撮、YouTube(実況視聴)、東方なども結構好きな就活中の男\n趣味が多くて界限安定しない人\n趣味が合いそうな人は無言フォローするかも\nフォロバはある程度って感じ\n変人ですが生暖かい目で見てくださると助かります\nヘッダーは色んな方に描いてもらった絵です\n下の自己紹介ツイートも見てね！",
+        "id": "791622046056796160",
+        "is_identity_verified": false,
+        "location": "https://marshmallow-qa.com/hol",
+        "most_recent_tweet_id": "2106931322438688804",
+        "name": "ホリ➖",
+        "pinned_tweet_id": "1979967884215648592",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/791622046056796160/1762622551",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032041372623294465/ScCaFTkE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 670,
+          "following_count": 2038,
+          "like_count": 180848,
+          "listed_count": 3,
+          "media_count": 2949,
+          "tweet_count": 51776
+        },
+        "url": "",
+        "username": "holly0437",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-10-17T08:29:29.000Z",
+        "description": "緑と生きる。ゲームをつくる。 緑の子はれんげちゃん / Discord、youtubeあるよ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@nemutairu",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@nemutairu",
+                "start": 0,
+                "url": "https://t.co/WYrub29FpB"
+              }
+            ]
+          }
+        },
+        "id": "2859797750",
+        "is_identity_verified": false,
+        "location": "ｵﾌﾄｩﾝ ( ˘ω˘ )ｽﾔｧ… ",
+        "most_recent_tweet_id": "2106945821149458857",
+        "name": "ru",
+        "pinned_tweet_id": "2105659702470492390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2859797750/1734181449",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1765398869188481024/lnuDkvpQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2634,
+          "following_count": 728,
+          "like_count": 16989,
+          "listed_count": 5,
+          "media_count": 1947,
+          "tweet_count": 8761
+        },
+        "url": "https://t.co/WYrub29FpB",
+        "username": "nemutai_ru",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

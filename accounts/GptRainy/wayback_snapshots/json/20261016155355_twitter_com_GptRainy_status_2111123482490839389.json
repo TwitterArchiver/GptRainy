@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2111108895683088690",
+    "created_at": "2026-10-16T15:53:55.000Z",
+    "display_text_range": [
+      15,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T16:53:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111123482490839389"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1889053815485456384",
+          "start": 0,
+          "username": "honetogetsu69"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111123482490839389",
+    "in_reply_to_user_id": "1889053815485456384",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111123147177271340",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@honetogetsu69 找到gpt同好了呜哇"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2111108895683088690",
+        "created_at": "2026-10-16T15:53:55.000Z",
+        "display_text_range": [
+          15,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T16:53:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111123482490839389"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1889053815485456384",
+              "start": 0,
+              "username": "honetogetsu69"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111123482490839389",
+        "in_reply_to_user_id": "1889053815485456384",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111123147177271340",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@honetogetsu69 找到gpt同好了呜哇"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1889053815485456384",
+        "conversation_id": "2111108895683088690",
+        "created_at": "2026-10-16T15:52:35.000Z",
+        "display_text_range": [
+          10,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T16:52:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111123147177271340"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054196065172344832",
+              "start": 0,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111123147177271340",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111108895683088690",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GptRainy 没事大家都一样，\n因为你的聊天记录就算被人看到了，\n也都是Ai公司的人，\n一般情况下不会遇到认识的人能获取这些信息，\n法律也不允许，\n而Ai又近乎全知全能，而且非常有礼貌，\n精神状态不好的时候，哪怕语言描述再有问题，\n它也会给你反馈，而且人味比有些活人还足，\n当然我个人仅只GPT有人味"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2111123482490839389",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2109512586853232646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 907,
+          "like_count": 3180,
+          "listed_count": 0,
+          "media_count": 413,
+          "tweet_count": 1701
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-10T20:49:08.000Z",
+        "description": "糅杂繁多，已然混沌。识悬颅顶，线提壳行。\n淡世观事，左右不得。何时安了？何处容身？\n目遮光掩，耳闻腹藏，喉噎口缝，不知不知。",
+        "id": "1889053815485456384",
+        "is_identity_verified": false,
+        "location": "创生之柱",
+        "most_recent_tweet_id": "2111123147177271340",
+        "name": "🍂苦月🌙",
+        "pinned_tweet_id": "2102391464890405180",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1889053815485456384/1739865040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1889054785602801665/ZyY4Z8Kr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 1119,
+          "like_count": 3039,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 181
+        },
+        "url": "",
+        "username": "honetogetsu69",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

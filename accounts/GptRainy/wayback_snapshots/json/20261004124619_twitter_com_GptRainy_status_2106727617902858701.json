@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2105622929832620032"
+      ],
+      "media_source_tweet_id": [
+        "2105623604474073465"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2106727617902858701",
+    "created_at": "2026-10-04T12:46:19.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T13:46:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106727617902858701"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "308362443",
+          "start": 3,
+          "username": "Lambdactu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zAK469TkOV",
+          "end": 113,
+          "expanded_url": "https://x.com/Lambdactu/status/2105623604474073465/video/1",
+          "media_key": "13_2105622929832620032",
+          "start": 90,
+          "url": "https://t.co/zAK469TkOV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106727617902858701",
+    "lang": "fr",
+    "media_metadata": [
+      {
+        "media_key": "13_2105622929832620032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1557
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105623604474073465",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lambdactu: 🇫🇷- Des lycéens chantent La Marseillaise face à la milice du gouvernement. https://t.co/zAK469TkOV"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 50062,
+        "height": 848,
+        "media_key": "13_2105622929832620032",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2105622929832620032/img/5iqUXyf_uTVe3SAc.jpg",
+        "public_metrics": {
+          "view_count": 435123
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105622929832620032/vid/avc1/320x564/G0vn4BKgWRlwpK-v.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105622929832620032/vid/avc1/480x848/jRfWyoxSYkewnsOb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2105622929832620032/pl/mYYab_j0VKGtBs8u.m3u8?v=a8e"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2105622929832620032"
+          ],
+          "media_source_tweet_id": [
+            "2105623604474073465"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2106727617902858701",
+        "created_at": "2026-10-04T12:46:19.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T13:46:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106727617902858701"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "308362443",
+              "start": 3,
+              "username": "Lambdactu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zAK469TkOV",
+              "end": 113,
+              "expanded_url": "https://x.com/Lambdactu/status/2105623604474073465/video/1",
+              "media_key": "13_2105622929832620032",
+              "start": 90,
+              "url": "https://t.co/zAK469TkOV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106727617902858701",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2105622929832620032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1557
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105623604474073465",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lambdactu: 🇫🇷- Des lycéens chantent La Marseillaise face à la milice du gouvernement. https://t.co/zAK469TkOV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2105622929832620032"
+          ]
+        },
+        "author_id": "308362443",
+        "conversation_id": "2105623604474073465",
+        "created_at": "2026-10-01T11:39:22.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T12:39:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105623604474073465"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zAK469TkOV",
+              "end": 98,
+              "expanded_url": "https://x.com/Lambdactu/status/2105623604474073465/video/1",
+              "media_key": "13_2105622929832620032",
+              "start": 75,
+              "url": "https://t.co/zAK469TkOV"
+            },
+            {
+              "display_url": "x.com/Lambdactu/stat…",
+              "end": 122,
+              "expanded_url": "https://twitter.com/Lambdactu/status/2105620111465779306",
+              "start": 99,
+              "url": "https://t.co/zr0Q7ZKBOF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105623604474073465",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2105622929832620032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1014,
+          "impression_count": 859096,
+          "like_count": 10259,
+          "quote_count": 223,
+          "reply_count": 59,
+          "retweet_count": 1557
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105620111465779306",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🇫🇷- Des lycéens chantent La Marseillaise face à la milice du gouvernement. https://t.co/zAK469TkOV https://t.co/zr0Q7ZKBOF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2106727617902858701",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1481,
+          "following_count": 852,
+          "like_count": 2536,
+          "listed_count": 0,
+          "media_count": 376,
+          "tweet_count": 1428
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-05-31T08:34:35.000Z",
+        "description": "📰 Actualités Politiques & Géopolitiques – France & Monde 🌍 | Insoumission & Révolution Citoyenne. 🚩",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@lambdactu",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@lambdactu",
+                "start": 0,
+                "url": "https://t.co/BqSAW9gHpm"
+              }
+            ]
+          }
+        },
+        "id": "308362443",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2106726525416685800",
+        "name": "Lambdactu🔻",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/308362443/1781261987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1899050839215321088/bvqzm1YY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13135,
+          "following_count": 2081,
+          "like_count": 17115,
+          "listed_count": 79,
+          "media_count": 11758,
+          "tweet_count": 20935
+        },
+        "url": "https://t.co/BqSAW9gHpm",
+        "username": "Lambdactu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

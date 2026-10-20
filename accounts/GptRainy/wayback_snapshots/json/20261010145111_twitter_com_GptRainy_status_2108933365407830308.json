@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108933365407830308",
+    "created_at": "2026-10-10T14:51:11.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T15:51:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108933365407830308"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sey90880/statu…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/sey90880/status/2108626875778318810",
+          "start": 22,
+          "url": "https://t.co/FV2o4fgENd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108933365407830308",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108626875778318810",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "普瑞巴林把我普瑞巴林到了近乎普瑞巴林的地步 https://t.co/FV2o4fgENd"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108933365407830308",
+        "created_at": "2026-10-10T14:51:11.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T15:51:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108933365407830308"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sey90880/statu…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/sey90880/status/2108626875778318810",
+              "start": 22,
+              "url": "https://t.co/FV2o4fgENd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108933365407830308",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108626875778318810",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "普瑞巴林把我普瑞巴林到了近乎普瑞巴林的地步 https://t.co/FV2o4fgENd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2084896347480829952",
+        "conversation_id": "2108626875778318810",
+        "created_at": "2026-10-09T18:33:18.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T19:33:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108626875778318810"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108626875778318810",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 299,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "普瑞巴林把我害到了近乎自杀的地步"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108933365407830308",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1727,
+          "following_count": 978,
+          "like_count": 2914,
+          "listed_count": 0,
+          "media_count": 398,
+          "tweet_count": 1596
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T06:57:22.000Z",
+        "description": "前世@26suversider\n专注我的ky生活\n我不作了msk别封了\n🚪38TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 2,
+                "username": "26suversider"
+              }
+            ]
+          }
+        },
+        "id": "2084896347480829952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108932871536918795",
+        "name": "孙笑川籍吧3.0",
+        "pinned_tweet_id": "2106030816140636468",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084896347480829952/1786681390",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088119075470004225/nTWlYfi2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 84,
+          "following_count": 62,
+          "like_count": 153,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 240
+        },
+        "url": "",
+        "username": "sey90880",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

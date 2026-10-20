@@ -1,0 +1,631 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+          "id": "1557697121477832705",
+          "name": "Publisher & News Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597105094656",
+          "name": "TV/Movies Related - Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "BBC News",
+          "id": "10047963348",
+          "name": "BBC News"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "BBC News",
+          "id": "10047963348",
+          "name": "BBC News"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "News",
+          "id": "1046545033657081857",
+          "name": "News"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1196447117297905665",
+          "name": "News outlets"
+        }
+      }
+    ],
+    "conversation_id": "2108728466166460451",
+    "created_at": "2026-10-10T01:16:59.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T02:16:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108728466166460451"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "292891307",
+          "start": 3,
+          "username": "IndiaWilloughby"
+        },
+        {
+          "end": 44,
+          "id": "612473",
+          "start": 36,
+          "username": "BBCNews"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108728466166460451",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 213
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108555814914928871",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @IndiaWilloughby: In 2021, terfy @bbcnews ran a completely fake story supplied to them by the Gender Critical movement that trans people…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1864,
+        "media_key": "3_2108555490334593024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUMYC_6X0AA_wkl.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2108555490288340992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUMYC_vWEAAIKot.jpg",
+        "width": 1176
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "BBC News",
+              "id": "10047963348",
+              "name": "BBC News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BBC News",
+              "id": "10047963348",
+              "name": "BBC News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196447117297905665",
+              "name": "News outlets"
+            }
+          }
+        ],
+        "conversation_id": "2108728466166460451",
+        "created_at": "2026-10-10T01:16:59.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T02:16:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108728466166460451"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "292891307",
+              "start": 3,
+              "username": "IndiaWilloughby"
+            },
+            {
+              "end": 44,
+              "id": "612473",
+              "start": 36,
+              "username": "BBCNews"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108728466166460451",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 213
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108555814914928871",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @IndiaWilloughby: In 2021, terfy @bbcnews ran a completely fake story supplied to them by the Gender Critical movement that trans people…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108555490334593024",
+            "3_2108555490288340992"
+          ]
+        },
+        "author_id": "292891307",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "BBC News",
+              "id": "10047963348",
+              "name": "BBC News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BBC News",
+              "id": "10047963348",
+              "name": "BBC News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196447117297905665",
+              "name": "News outlets"
+            }
+          }
+        ],
+        "conversation_id": "2108555814914928871",
+        "created_at": "2026-10-09T13:50:56.000Z",
+        "display_text_range": [
+          0,
+          271
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T14:49:03.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108555344053961087",
+          "2108555506054762977",
+          "2108555814914928871"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 23,
+              "id": "612473",
+              "start": 15,
+              "username": "BBCNews"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sYdVNC7onr",
+              "end": 295,
+              "expanded_url": "https://x.com/IndiaWilloughby/status/2108555814914928871/photo/1",
+              "media_key": "3_2108555490334593024",
+              "start": 272,
+              "url": "https://t.co/sYdVNC7onr"
+            },
+            {
+              "display_url": "pic.x.com/sYdVNC7onr",
+              "end": 295,
+              "expanded_url": "https://x.com/IndiaWilloughby/status/2108555814914928871/photo/1",
+              "media_key": "3_2108555490288340992",
+              "start": 272,
+              "url": "https://t.co/sYdVNC7onr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108555814914928871",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108555490334593024"
+          },
+          {
+            "media_key": "3_2108555490288340992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 23,
+                "id": "612473",
+                "start": 15,
+                "username": "bbcnews"
+              },
+              {
+                "end": 682,
+                "id": "147732420",
+                "start": 670,
+                "username": "rburgessbbc"
+              },
+              {
+                "end": 692,
+                "id": "27987687",
+                "start": 683,
+                "username": "PinkNews"
+              }
+            ]
+          },
+          "text": "In 2021, terfy @bbcnews ran a completely fake story supplied to them by the Gender Critical movement that trans people were pressuring lesbians to have sex with them.\n\nIt turned out the story was made up by a convicted ‘gender critical’ sex predator - who 24 hours later, published on Twitter a list of trans people they planned to execute. \n\nIn the old normal times, I promise you that story would have been instantly pulled - because of the source’s credibility.\n\nHowever, because BBC News IS anti-trans, the story remained. All they did was rewrite it to remove direct quotes from the would-be trans executioner.\n\nThe story is still on the BBC news site to this day. @rburgessbbc @PinkNews"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 97,
+          "impression_count": 10837,
+          "like_count": 914,
+          "quote_count": 4,
+          "reply_count": 3,
+          "retweet_count": 213
+        },
+        "reply_settings": "following",
+        "text": "In 2021, terfy @bbcnews ran a completely fake story supplied to them by the Gender Critical movement that trans people were pressuring lesbians to have sex with them.\n\nIt turned out the story was made up by a convicted ‘gender critical’ sex predator - who 24 hours later, https://t.co/sYdVNC7onr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108728466166460451",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1727,
+          "following_count": 969,
+          "like_count": 2896,
+          "listed_count": 0,
+          "media_count": 396,
+          "tweet_count": 1577
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-05-04T12:14:57.000Z",
+        "description": "Women’s Rights Campaigner. Real Variety. Broadcaster. Biological Female. Trans. Don’t identify - am. Terfs - racists for trans people. UK Woman Of Year 2023💚🙂",
+        "id": "292891307",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108728383567691856",
+        "name": "India Willoughby",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/292891307/1739308422",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069166303462502400/pBWYbGB2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77802,
+          "following_count": 9893,
+          "like_count": 232060,
+          "listed_count": 352,
+          "media_count": 14041,
+          "tweet_count": 102378
+        },
+        "url": "",
+        "username": "IndiaWilloughby",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2007-01-08T08:05:57.000Z",
+        "description": "News, features and analysis. For world news, follow @BBCWorld. Breaking news, follow @BBCBreaking. Latest sport news @BBCSport. Our Instagram: BBCNews",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 52,
+                "username": "BBCWorld"
+              },
+              {
+                "end": 97,
+                "start": 85,
+                "username": "BBCBreaking"
+              },
+              {
+                "end": 126,
+                "start": 117,
+                "username": "BBCSport"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bbc.co.uk/news",
+                "end": 23,
+                "expanded_url": "http://www.bbc.co.uk/news",
+                "start": 0,
+                "url": "https://t.co/9WpHz3Aebw"
+              }
+            ]
+          }
+        },
+        "id": "612473",
+        "is_identity_verified": false,
+        "location": "London",
+        "most_recent_tweet_id": "2108673332476334089",
+        "name": "BBC News (UK)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/612473/1663662081",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1529107486271225859/03qcVNIk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15157794,
+          "following_count": 85,
+          "like_count": 3,
+          "listed_count": 50233,
+          "media_count": 49019,
+          "tweet_count": 624175
+        },
+        "url": "https://t.co/9WpHz3Aebw",
+        "username": "BBCNews",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2107070997509664931",
+    "created_at": "2026-10-06T10:47:16.000Z",
+    "display_text_range": [
+      9,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T11:47:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107422431757631686"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "985226178251370496",
+          "start": 0,
+          "username": "surfis_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107422431757631686",
+    "in_reply_to_user_id": "985226178251370496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107070997509664931",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@surfis_ 你有什么想要和我聊的吗?"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2107070997509664931",
+        "created_at": "2026-10-06T10:47:16.000Z",
+        "display_text_range": [
+          9,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T11:47:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107422431757631686"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "985226178251370496",
+              "start": 0,
+              "username": "surfis_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107422431757631686",
+        "in_reply_to_user_id": "985226178251370496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107070997509664931",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@surfis_ 你有什么想要和我聊的吗?"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "985226178251370496",
+        "conversation_id": "2107070997509664931",
+        "created_at": "2026-10-05T11:30:47.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T12:30:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107070997509664931"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107070997509664931",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 9181,
+          "like_count": 364,
+          "quote_count": 6,
+          "reply_count": 41,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "a verdadeira liberdade está na submissão ao partido comunista... os chineses entenderam isso"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2107422431757631686",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1526,
+          "following_count": 908,
+          "like_count": 2711,
+          "listed_count": 0,
+          "media_count": 382,
+          "tweet_count": 1493
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-04-14T18:40:00.000Z",
+        "description": "",
+        "id": "985226178251370496",
+        "is_identity_verified": false,
+        "location": "nena",
+        "most_recent_tweet_id": "2107246412874359218",
+        "name": "surfis",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/985226178251370496/1773089749",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087505549474627584/2ML4sFQu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2602,
+          "following_count": 830,
+          "like_count": 63043,
+          "listed_count": 3,
+          "media_count": 1863,
+          "tweet_count": 25516
+        },
+        "url": "",
+        "username": "surfis_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2105571532135104704",
+    "created_at": "2026-10-01T09:12:35.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T10:12:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105586664517275772"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1292713592777838597",
+          "start": 0,
+          "username": "MiscanthusFugax"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105586664517275772",
+    "in_reply_to_user_id": "1292713592777838597",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105571532135104704",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MiscanthusFugax 头暴"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2105571532135104704",
+        "created_at": "2026-10-01T09:12:35.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T10:12:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105586664517275772"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1292713592777838597",
+              "start": 0,
+              "username": "MiscanthusFugax"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105586664517275772",
+        "in_reply_to_user_id": "1292713592777838597",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105571532135104704",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MiscanthusFugax 头暴"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1292713592777838597",
+        "conversation_id": "2105571532135104704",
+        "created_at": "2026-10-01T08:12:27.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T09:12:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105571532135104704"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105571532135104704",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 53,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "……是谁决定把brainstorm 叫做脑暴的  去跟把brainfry 叫脑炸的坐一桌"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2105586664517275772",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1460,
+          "following_count": 800,
+          "like_count": 2377,
+          "listed_count": 0,
+          "media_count": 365,
+          "tweet_count": 1354
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-10T06:45:20.000Z",
+        "description": "无立场小狗//已婚已婚已婚//清水自拍废话推/Quaker/道姑/100% INFP 9-4-5/但不是男的/性别或许是🪼//地质/语言学/音乐理论/景观建筑/植物分类/皮肤癌/数摇/手语/苦空非我/诡计逃禅/MLP/霹雳金光\n//transphobia is misogyny//",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "muddy-watercress-6dd.notion.site/fugax-tales",
+                "end": 23,
+                "expanded_url": "https://muddy-watercress-6dd.notion.site/fugax-tales",
+                "start": 0,
+                "url": "https://t.co/pdHQrvTniC"
+              }
+            ]
+          }
+        },
+        "id": "1292713592777838597",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2105571532135104704",
+        "name": "芒花桃蝉",
+        "pinned_tweet_id": "1303518437961011202",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1292713592777838597/1647825480",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049284170619465728/CkBWUnVo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 1108,
+          "like_count": 29757,
+          "listed_count": 1,
+          "media_count": 425,
+          "tweet_count": 3878
+        },
+        "url": "https://t.co/pdHQrvTniC",
+        "username": "MiscanthusFugax",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

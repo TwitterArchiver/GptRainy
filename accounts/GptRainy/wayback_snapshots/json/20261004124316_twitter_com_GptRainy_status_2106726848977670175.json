@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2106726848977670175",
+    "created_at": "2026-10-04T12:43:16.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T13:43:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106726848977670175"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "17235228",
+          "start": 3,
+          "username": "INP1458"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106726848977670175",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106670068520399000",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @INP1458: 最傻逼的就是国男看几部低质量小视频就意淫所有国女都媚黑，然后国女为了证明自己不媚黑开始攻击黑人，试图证明自己也讨厌他们，结果就是国男国女一起搞种族歧视😂😂😂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2106726848977670175",
+        "created_at": "2026-10-04T12:43:16.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T13:43:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106726848977670175"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "17235228",
+              "start": 3,
+              "username": "INP1458"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106726848977670175",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106670068520399000",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @INP1458: 最傻逼的就是国男看几部低质量小视频就意淫所有国女都媚黑，然后国女为了证明自己不媚黑开始攻击黑人，试图证明自己也讨厌他们，结果就是国男国女一起搞种族歧视😂😂😂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "17235228",
+        "conversation_id": "2106670068520399000",
+        "created_at": "2026-10-04T08:57:39.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T09:57:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106670068520399000"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/btc8888xf/stat…",
+              "end": 102,
+              "expanded_url": "https://twitter.com/btc8888xf/status/2106530235361763372",
+              "start": 79,
+              "url": "https://t.co/43SDamlZW6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106670068520399000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 5226,
+          "like_count": 196,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106530235361763372",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最傻逼的就是国男看几部低质量小视频就意淫所有国女都媚黑，然后国女为了证明自己不媚黑开始攻击黑人，试图证明自己也讨厌他们，结果就是国男国女一起搞种族歧视😂😂😂 https://t.co/43SDamlZW6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2106726848977670175",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1481,
+          "following_count": 852,
+          "like_count": 2527,
+          "listed_count": 0,
+          "media_count": 376,
+          "tweet_count": 1426
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-11-07T17:53:43.000Z",
+        "description": "🧡🤍🩷",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "inp.la",
+                "end": 23,
+                "expanded_url": "http://inp.la",
+                "start": 0,
+                "url": "https://t.co/J0R7fygDUG"
+              }
+            ]
+          }
+        },
+        "id": "17235228",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106675874062118968",
+        "name": "inp 🎀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/17235228/1766937845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004956808784609283/2Nfex4yM_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 463,
+          "following_count": 550,
+          "like_count": 5123,
+          "listed_count": 4,
+          "media_count": 194,
+          "tweet_count": 2618
+        },
+        "url": "https://t.co/J0R7fygDUG",
+        "username": "INP1458",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

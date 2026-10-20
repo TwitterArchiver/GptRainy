@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2106669412896145777",
+    "created_at": "2026-10-04T08:55:02.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T09:55:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106669412896145777"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/XmeowwoemX_017…",
+          "end": 72,
+          "expanded_url": "https://twitter.com/XmeowwoemX_017/status/2106615184165109950",
+          "start": 49,
+          "url": "https://t.co/Od1ZO9HzCH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106669412896145777",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106615184165109950",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我从A-Level，雅思课程，到diploma的钱花起来零零总总十五万了。。。结果一个水花都没有 https://t.co/Od1ZO9HzCH"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2106669412896145777",
+        "created_at": "2026-10-04T08:55:02.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T09:55:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106669412896145777"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/XmeowwoemX_017…",
+              "end": 72,
+              "expanded_url": "https://twitter.com/XmeowwoemX_017/status/2106615184165109950",
+              "start": 49,
+              "url": "https://t.co/Od1ZO9HzCH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106669412896145777",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106615184165109950",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我从A-Level，雅思课程，到diploma的钱花起来零零总总十五万了。。。结果一个水花都没有 https://t.co/Od1ZO9HzCH"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1430973520452800515",
+        "conversation_id": "2106615184165109950",
+        "created_at": "2026-10-04T05:19:33.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T06:19:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106615184165109950"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106615184165109950",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 599,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "following",
+        "text": "成事不说遂事不谏的道理我也懂，可是每当想到我高二下退学后 花在那些A-Level的网课（数学物理计算机（是的我还学过AL的cs）上的钱能完全覆盖srs+所有可能想做的ffs，我就生气到扭曲😅\n（这些钱算是100%地完全白花了，我现在学的专业以及未来从事的工作和这些理科半毛钱关系没有……😓"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2106669412896145777",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1479,
+          "following_count": 838,
+          "like_count": 2517,
+          "listed_count": 0,
+          "media_count": 375,
+          "tweet_count": 1417
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-26T19:22:14.000Z",
+        "description": "关于当下和过去的碎碎念 🏳️‍⚧️(not quite binary) transfem | 22yo | HRT since: Feb 2025 (CPA) / Jun 2025 (E2) \n很孤单请和我抱抱",
+        "id": "1430973520452800515",
+        "is_identity_verified": false,
+        "location": "Auckland, NZ / Beijing ",
+        "most_recent_tweet_id": "2106651726258598391",
+        "name": "💜（猫病第iii期",
+        "pinned_tweet_id": "2068660680522392030",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1430973520452800515/1685132943",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1680217398081880065/thsuWemZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1642,
+          "following_count": 423,
+          "like_count": 44749,
+          "listed_count": 7,
+          "media_count": 769,
+          "tweet_count": 6036
+        },
+        "url": "",
+        "username": "XmeowwoemX_017",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

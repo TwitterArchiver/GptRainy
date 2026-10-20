@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2106677462579245494",
+    "created_at": "2026-10-04T09:27:01.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T10:27:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106677462579245494"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2040516492479823872",
+          "start": 3,
+          "username": "Verdin14shi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106677462579245494",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106631361511707015",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Verdin14shi: 一堆人说10后完蛋10后完蛋还在下面附和，快餐时代的网络根本没有人会用心思考…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2106677462579245494",
+        "created_at": "2026-10-04T09:27:01.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T10:27:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106677462579245494"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2040516492479823872",
+              "start": 3,
+              "username": "Verdin14shi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106677462579245494",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106631361511707015",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Verdin14shi: 一堆人说10后完蛋10后完蛋还在下面附和，快餐时代的网络根本没有人会用心思考…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040516492479823872",
+        "conversation_id": "2106631361511707015",
+        "created_at": "2026-10-04T06:23:50.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T07:23:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106631361511707015"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/RX_Xron28390/s…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/RX_Xron28390/status/2106542975371129189",
+              "start": 39,
+              "url": "https://t.co/6ET9tRbGd4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106631361511707015",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "一堆人说10后完蛋10后完蛋还在下面附和，快餐时代的网络根本没有人会用心思考\n国内跨医院医学资源特别稀少而且不是家长党根本没有希望去搞这些东西，而且流程特别特别复杂，⏰家长的责任态度大部分都不是很认真，不必说这种事情了，没有一定的金钱与时间根本就不会去让搞这种东西（只有真正了解或用心经历过才知道有多么复杂多么复杂）\n并且这种情况的发生明明是我国性教育与性别教育的严重缺失导致的，现在国内还是反对lgbt教育加入常识课本，这样的情况还要至少持续五年\n而且孩子的好坏就是这个社会、家庭的总和，家庭的作用会更大一些，而家庭又是社会的缩影，孩子又是家庭的缩影\n   人是一切社会关系的总和，这句话什么时候每个人能记住并理解透彻这句话，网络舆论的气氛与舆论会好很多\n还有就是每次都说完蛋完蛋，每代人都会自己找出出路，社会是一直在变化的，并且一代人的上限与下限相差都甚大，以后更是如此（因为⏰贫富差距过大了）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 556,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106542975371129189",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "一堆人说10后完蛋10后完蛋还在下面附和，快餐时代的网络根本没有人会用心思考 https://t.co/6ET9tRbGd4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2106677462579245494",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1479,
+          "following_count": 838,
+          "like_count": 2521,
+          "listed_count": 0,
+          "media_count": 375,
+          "tweet_count": 1420
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-04T19:47:30.000Z",
+        "description": "2012 INFP 含糖日期🍥：2026/09/13  \n🦈 175l63kg \n🩷双性恋   \n🏠烟台入 mtf 青岛上学 \n📔CN/EN\n💗🦈此账号为善良人格，不知何时病变\n 😇轻抑中焦\n🛠️马克思人本主义/民主社会主义\n神秘人格（小号）@Hoshineyosa\n偶像是停电前夜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hoshineyosa"
+              }
+            ]
+          }
+        },
+        "id": "2040516492479823872",
+        "is_identity_verified": false,
+        "location": "胶东半岛",
+        "most_recent_tweet_id": "2106673707100049801",
+        "name": "Hoshine_yosa🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040516492479823872/1779507172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106201384022663168/uXmowPAn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 719,
+          "following_count": 690,
+          "like_count": 2671,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 2193
+        },
+        "url": "",
+        "username": "Verdin14shi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

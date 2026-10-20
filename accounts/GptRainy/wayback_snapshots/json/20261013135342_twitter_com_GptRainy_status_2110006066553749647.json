@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2110006066553749647",
+    "created_at": "2026-10-13T13:53:42.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T14:53:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110006066553749647"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2083858416402079745",
+          "start": 3,
+          "username": "EvansRichter"
+        },
+        {
+          "end": 32,
+          "id": "2091916146199105536",
+          "start": 18,
+          "username": "Leninbeliever"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110006066553749647",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109973012556693739",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EvansRichter: @Leninbeliever 玩梗没代价啊。\n但我也不赞成把这个设成非法要拘留什么的，要是这样公权力就大大扩张了。我想要的还是这些人整体上从社会多数变成社会少数，从跟风玩梗到玩梗人人喊打，这样最好。\n唉，这样的社会什么时候才能建成呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2110006066553749647",
+        "created_at": "2026-10-13T13:53:42.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T14:53:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110006066553749647"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2083858416402079745",
+              "start": 3,
+              "username": "EvansRichter"
+            },
+            {
+              "end": 32,
+              "id": "2091916146199105536",
+              "start": 18,
+              "username": "Leninbeliever"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110006066553749647",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109973012556693739",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EvansRichter: @Leninbeliever 玩梗没代价啊。\n但我也不赞成把这个设成非法要拘留什么的，要是这样公权力就大大扩张了。我想要的还是这些人整体上从社会多数变成社会少数，从跟风玩梗到玩梗人人喊打，这样最好。\n唉，这样的社会什么时候才能建成呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083858416402079745",
+        "conversation_id": "2109947193402790093",
+        "created_at": "2026-10-13T11:42:22.000Z",
+        "display_text_range": [
+          15,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T12:42:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109973012556693739"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2091916146199105536",
+              "start": 0,
+              "username": "Leninbeliever"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109973012556693739",
+        "in_reply_to_user_id": "2091916146199105536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 203,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109947193402790093",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Leninbeliever 玩梗没代价啊。\n但我也不赞成把这个设成非法要拘留什么的，要是这样公权力就大大扩张了。我想要的还是这些人整体上从社会多数变成社会少数，从跟风玩梗到玩梗人人喊打，这样最好。\n唉，这样的社会什么时候才能建成呢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2110006066553749647",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2109512586853232646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1756,
+          "following_count": 935,
+          "like_count": 3054,
+          "listed_count": 0,
+          "media_count": 407,
+          "tweet_count": 1649
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T10:13:53.000Z",
+        "description": "男 19岁\n自由意识共产主义\n马克思主义\nLGBTQ+全友好\n🇵🇸🕊️\nENFP\n欢迎互fo，互fo欢迎扩列",
+        "id": "2083858416402079745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109992731854750185",
+        "name": "穿靴子的猫",
+        "pinned_tweet_id": "2101715146641211874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083858416402079745/1785666289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098376155514724352/Dmxindkp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 397,
+          "following_count": 1001,
+          "like_count": 15265,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 3753
+        },
+        "url": "",
+        "username": "EvansRichter",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-24T15:53:50.000Z",
+        "description": "中国深圳女高中生/高二/列宁梦女/列宁狂热爱好者/马克思主义—女性主义/LGBTQ友好/支持各民族种族平等\n只支持文明交流，朝我骂脏话的我会骂完你之后立马拉黑\n厌女者，顺直，民粹和狗坐一桌",
+        "id": "2091916146199105536",
+        "is_identity_verified": false,
+        "location": "中华人民共和国",
+        "most_recent_tweet_id": "2110002024553312682",
+        "name": "伯恩施坦谈治国理政",
+        "pinned_tweet_id": "2100187042764509193",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091916146199105536/1788718129",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098861687982227456/7BuLpXoh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 428,
+          "following_count": 26,
+          "like_count": 1130,
+          "listed_count": 0,
+          "media_count": 63,
+          "tweet_count": 702
+        },
+        "url": "",
+        "username": "Leninbeliever",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

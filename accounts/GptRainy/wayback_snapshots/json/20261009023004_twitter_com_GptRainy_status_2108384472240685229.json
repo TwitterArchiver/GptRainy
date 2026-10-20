@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2108384472240685229",
+    "created_at": "2026-10-09T02:30:04.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T03:30:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108384472240685229"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ilovewikipedia…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/ilovewikipedia/status/2108290824647672257",
+          "start": 10,
+          "url": "https://t.co/8mGLm8iPOI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108384472240685229",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108290824647672257",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我们管那叫佐匹克隆 https://t.co/8mGLm8iPOI"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2108384472240685229",
+        "created_at": "2026-10-09T02:30:04.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T03:30:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108384472240685229"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ilovewikipedia…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/ilovewikipedia/status/2108290824647672257",
+              "start": 10,
+              "url": "https://t.co/8mGLm8iPOI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108384472240685229",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108290824647672257",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我们管那叫佐匹克隆 https://t.co/8mGLm8iPOI"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1538364829571989506",
+        "conversation_id": "2108290824647672257",
+        "created_at": "2026-10-08T20:17:57.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T21:17:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108290824647672257"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108290824647672257",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 584,
+          "impression_count": 360190,
+          "like_count": 12400,
+          "quote_count": 376,
+          "reply_count": 414,
+          "retweet_count": 881
+        },
+        "reply_settings": "everyone",
+        "text": "they should make a drug where you can’t feel anything and all your problems go away and you feel warm and fuzzy inside and then you knock out"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2108384472240685229",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1701,
+          "following_count": 958,
+          "like_count": 2821,
+          "listed_count": 0,
+          "media_count": 394,
+          "tweet_count": 1548
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-19T03:35:39.000Z",
+        "description": "american patriot, insane person, fast food lover",
+        "id": "1538364829571989506",
+        "is_identity_verified": false,
+        "location": "brooklyn",
+        "most_recent_tweet_id": "2108326121108550060",
+        "name": "🦅",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1538364829571989506/1698102798",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093507239319310336/ldJK90BY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5031,
+          "following_count": 222,
+          "like_count": 46059,
+          "listed_count": 9,
+          "media_count": 973,
+          "tweet_count": 8196
+        },
+        "url": "",
+        "username": "ilovewikipedia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

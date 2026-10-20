@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2107802040974094588",
+    "created_at": "2026-10-12T02:57:30.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T03:57:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109478539166876121"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2101187341574688768",
+          "start": 0,
+          "username": "Chargelanxue"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109478539166876121",
+    "in_reply_to_user_id": "2101187341574688768",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107802040974094588",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chargelanxue 这个特别好吃"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2107802029796331520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUBqx0rbkAAMC-A.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2107802040974094588",
+        "created_at": "2026-10-12T02:57:30.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T03:57:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109478539166876121"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2101187341574688768",
+              "start": 0,
+              "username": "Chargelanxue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109478539166876121",
+        "in_reply_to_user_id": "2101187341574688768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107802040974094588",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chargelanxue 这个特别好吃"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107802029796331520"
+          ]
+        },
+        "author_id": "2101187341574688768",
+        "conversation_id": "2107802040974094588",
+        "created_at": "2026-10-07T11:55:42.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T12:55:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107802040974094588"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PM3eLdVFQg",
+              "end": 27,
+              "expanded_url": "https://x.com/Chargelanxue/status/2107802040974094588/photo/1",
+              "media_key": "3_2107802029796331520",
+              "start": 4,
+              "url": "https://t.co/PM3eLdVFQg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107802040974094588",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107802029796331520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 52,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "豪赤😋 https://t.co/PM3eLdVFQg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2109478539166876121",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1739,
+          "following_count": 995,
+          "like_count": 3007,
+          "listed_count": 0,
+          "media_count": 406,
+          "tweet_count": 1631
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-19T05:53:38.000Z",
+        "description": "od/ed/bpd/🔪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/charge19716",
+                "end": 23,
+                "expanded_url": "https://ngl.link/charge19716",
+                "start": 0,
+                "url": "https://t.co/kZjUWOI7XT"
+              }
+            ]
+          }
+        },
+        "id": "2101187341574688768",
+        "is_identity_verified": false,
+        "location": "Chongqing",
+        "most_recent_tweet_id": "2109338661250605499",
+        "name": "charge",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101187341574688768/1791293199",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101188495712907264/IXhRy72p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 18,
+          "like_count": 1507,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 46
+        },
+        "url": "https://t.co/kZjUWOI7XT",
+        "username": "Chargelanxue",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

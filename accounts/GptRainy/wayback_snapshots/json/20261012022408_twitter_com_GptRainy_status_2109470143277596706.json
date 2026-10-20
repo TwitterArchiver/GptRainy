@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2109470143277596706",
+    "created_at": "2026-10-12T02:24:08.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T03:24:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109470143277596706"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Youngblood111_…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/Youngblood111_/status/2109292839251358076",
+          "start": 22,
+          "url": "https://t.co/Y5wLXvRVlV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109470143277596706",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109292839251358076",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "孟加拉国人知道自己的生活水平比中国人好吗？ https://t.co/Y5wLXvRVlV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1058,
+        "media_key": "3_2109292833459044352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUW2qBGagAATX6q.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2109470143277596706",
+        "created_at": "2026-10-12T02:24:08.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T03:24:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109470143277596706"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Youngblood111_…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/Youngblood111_/status/2109292839251358076",
+              "start": 22,
+              "url": "https://t.co/Y5wLXvRVlV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109470143277596706",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109292839251358076",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "孟加拉国人知道自己的生活水平比中国人好吗？ https://t.co/Y5wLXvRVlV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109292833459044352"
+          ]
+        },
+        "author_id": "2035043975158251520",
+        "conversation_id": "2109292839251358076",
+        "created_at": "2026-10-11T14:39:36.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:39:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109292839251358076"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aIUdz98cXM",
+              "end": 76,
+              "expanded_url": "https://x.com/Youngblood111_/status/2109292839251358076/photo/1",
+              "media_key": "3_2109292833459044352",
+              "start": 53,
+              "url": "https://t.co/aIUdz98cXM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109292839251358076",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2109292833459044352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 506,
+          "impression_count": 104810,
+          "like_count": 1245,
+          "quote_count": 20,
+          "reply_count": 304,
+          "retweet_count": 195
+        },
+        "reply_settings": "everyone",
+        "text": "I ranked countries by how good life really is there. https://t.co/aIUdz98cXM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Overdoser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2109470143277596706",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2107430899273150907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1739,
+          "following_count": 993,
+          "like_count": 2989,
+          "listed_count": 0,
+          "media_count": 406,
+          "tweet_count": 1629
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-20T17:21:39.000Z",
+        "description": "Just a guy with opinions, edits & bad luck",
+        "id": "2035043975158251520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109368282109362374",
+        "name": "Young blood⚡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035043975158251520/1774029289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078131969058336768/uUUH20-B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14598,
+          "following_count": 818,
+          "like_count": 10828,
+          "listed_count": 6,
+          "media_count": 33,
+          "tweet_count": 15618
+        },
+        "url": "",
+        "username": "Youngblood111_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

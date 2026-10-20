@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104714902355271680"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2104522784991072265",
+    "created_at": "2026-09-28T23:28:35.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-29T00:28:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104714919635763528"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1996538564612661248",
+          "start": 0,
+          "username": "tyuiujhnjk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zfhdWaOuwu",
+          "end": 44,
+          "expanded_url": "https://x.com/GptRainy/status/2104714919635763528/photo/1",
+          "media_key": "3_2104714902355271680",
+          "start": 21,
+          "url": "https://t.co/zfhdWaOuwu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104714919635763528",
+    "in_reply_to_user_id": "1996538564612661248",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2104714902355271680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104629942818664560",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tyuiujhnjk 支黑的平均素质👍 https://t.co/zfhdWaOuwu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 213,
+        "media_key": "3_2104714902355271680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTVzDWxbYAAsDn8.png",
+        "width": 795
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104714902355271680"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2104522784991072265",
+        "created_at": "2026-09-28T23:28:35.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T00:28:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104714919635763528"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1996538564612661248",
+              "start": 0,
+              "username": "tyuiujhnjk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zfhdWaOuwu",
+              "end": 44,
+              "expanded_url": "https://x.com/GptRainy/status/2104714919635763528/photo/1",
+              "media_key": "3_2104714902355271680",
+              "start": 21,
+              "url": "https://t.co/zfhdWaOuwu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104714919635763528",
+        "in_reply_to_user_id": "1996538564612661248",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2104714902355271680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104629942818664560",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tyuiujhnjk 支黑的平均素质👍 https://t.co/zfhdWaOuwu"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1996538564612661248",
+        "conversation_id": "2104522784991072265",
+        "created_at": "2026-09-28T17:50:55.000Z",
+        "display_text_range": [
+          10,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T18:50:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104629942818664560"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054196065172344832",
+              "start": 0,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104629942818664560",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 124,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104522784991072265",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GptRainy 蓝色大肥鱼的核心不在于它的形象而在于它的衍生的表情包二创。就像跨畜的核心不在于它长了屌，而在它的性别焦虑"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · socialist · 🇵🇸🇺🇦\nProud Shandongese｜LLM dev｜Traveler｜Transit nerd｜Smoker🚬｜VOCALOID lover｜Depressed cat mom🐈\n\nAbundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyeZj"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2104714919635763528",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2100218522408501453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1778594652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196311235457024/AR_qFcWp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1437,
+          "following_count": 758,
+          "like_count": 2308,
+          "listed_count": 0,
+          "media_count": 357,
+          "tweet_count": 1289
+        },
+        "url": "https://t.co/LS2oOiyeZj",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-04T11:14:55.000Z",
+        "description": "",
+        "id": "1996538564612661248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104639835969638635",
+        "name": "不要od要花刀",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996540833613398016/FezAhmav_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 232,
+          "like_count": 6430,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 124
+        },
+        "url": "",
+        "username": "tyuiujhnjk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
