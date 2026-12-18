@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2127654482653642962",
+    "created_at": "2026-12-01T06:42:13.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T07:42:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127654482653642962"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/corleone0414/s…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/corleone0414/status/2127438214487245248",
+          "start": 35,
+          "url": "https://t.co/kTls4C5DyF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127654482653642962",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127438214487245248",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不会，只会两个人莫名其妙地尴尬然后累了不做了，别问我怎么知道的。。。 https://t.co/kTls4C5DyF"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2127654482653642962",
+        "created_at": "2026-12-01T06:42:13.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T07:42:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127654482653642962"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/corleone0414/s…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/corleone0414/status/2127438214487245248",
+              "start": 35,
+              "url": "https://t.co/kTls4C5DyF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127654482653642962",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127438214487245248",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不会，只会两个人莫名其妙地尴尬然后累了不做了，别问我怎么知道的。。。 https://t.co/kTls4C5DyF"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "24166352",
+        "conversation_id": "2127438214487245248",
+        "created_at": "2026-11-30T16:22:50.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:22:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127438214487245248"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127438214487245248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 183,
+          "impression_count": 241565,
+          "like_count": 1640,
+          "quote_count": 10,
+          "reply_count": 46,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得那种小处男第一次做爱激动的要死浑身发抖刚找到洞插进去就射了好萌吧....女孩子不会觉得自己很有魅力吗.....\n很那个啊..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2127654482653642962",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2768,
+          "following_count": 1226,
+          "like_count": 5360,
+          "listed_count": 4,
+          "media_count": 563,
+          "tweet_count": 2828
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-03-13T13:00:37.000Z",
+        "description": "@pretending111",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 0,
+                "username": "pretending111"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/cor1eone",
+                "end": 23,
+                "expanded_url": "https://ngl.link/cor1eone",
+                "start": 0,
+                "url": "https://t.co/zRmcFlofeK"
+              }
+            ]
+          }
+        },
+        "id": "24166352",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127642250754818439",
+        "name": "寧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/24166352/1793874011",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118433880600674304/w6Hqov_f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7621,
+          "following_count": 59,
+          "like_count": 902,
+          "listed_count": 8,
+          "media_count": 96,
+          "tweet_count": 1560
+        },
+        "url": "https://t.co/zRmcFlofeK",
+        "username": "corleone0414",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2132365138032558298",
+    "created_at": "2026-12-14T06:40:40.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T07:40:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132365138032558298"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1688342881466204160",
+          "start": 3,
+          "username": "lu240204"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132365138032558298",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2925
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132062519107989782",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lu240204: 석면의 폐암 발병률은 3.5배밖에 안되니 석면 집에서 살아보시든가"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2132365138032558298",
+        "created_at": "2026-12-14T06:40:40.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T07:40:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132365138032558298"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1688342881466204160",
+              "start": 3,
+              "username": "lu240204"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132365138032558298",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2925
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132062519107989782",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lu240204: 석면의 폐암 발병률은 3.5배밖에 안되니 석면 집에서 살아보시든가"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1688342881466204160",
+        "conversation_id": "2132062519107989782",
+        "created_at": "2026-12-13T10:38:11.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T11:38:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132062519107989782"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kkxf5s9tg0sriz…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/kkxf5s9tg0srizh/status/2131588170949308777",
+              "start": 37,
+              "url": "https://t.co/1H7tvmu1il"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132062519107989782",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 476,
+          "impression_count": 386286,
+          "like_count": 15024,
+          "quote_count": 26,
+          "reply_count": 8,
+          "retweet_count": 2925
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131588170949308777",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "석면의 폐암 발병률은 3.5배밖에 안되니 석면 집에서 살아보시든가 https://t.co/1H7tvmu1il"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬🐈｜VOCALOID｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964 门槛28r好友位88r",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2132365138032558298",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈🇨🇳",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3323,
+          "following_count": 1309,
+          "like_count": 5694,
+          "listed_count": 6,
+          "media_count": 611,
+          "tweet_count": 3078
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-07T00:14:52.000Z",
+        "description": "정덕질의 끝은 중도 / 동덕여대 성신여대 공학반대",
+        "id": "1688342881466204160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132339321365827730",
+        "name": "ㄹㄹ",
+        "pinned_tweet_id": "2060677982377951556",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1688342881466204160/1761667086",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1767108752950628352/O4s-FKTT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 792,
+          "following_count": 213,
+          "like_count": 117627,
+          "listed_count": 0,
+          "media_count": 356,
+          "tweet_count": 168548
+        },
+        "url": "",
+        "username": "lu240204",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

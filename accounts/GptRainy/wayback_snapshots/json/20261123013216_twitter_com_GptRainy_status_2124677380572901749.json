@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124546741567635559",
+    "created_at": "2026-11-23T01:32:16.000Z",
+    "display_text_range": [
+      15,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T02:32:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124677380572901749"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1747704021341683712",
+          "start": 0,
+          "username": "LinerFunction"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124677380572901749",
+    "in_reply_to_user_id": "1747704021341683712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124557594593247310",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LinerFunction 我在哪里免除自己的行动责任了？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124546741567635559",
+        "created_at": "2026-11-23T01:32:16.000Z",
+        "display_text_range": [
+          15,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T02:32:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124677380572901749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1747704021341683712",
+              "start": 0,
+              "username": "LinerFunction"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124677380572901749",
+        "in_reply_to_user_id": "1747704021341683712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124557594593247310",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LinerFunction 我在哪里免除自己的行动责任了？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1747704021341683712",
+        "conversation_id": "2124546741567635559",
+        "created_at": "2026-11-22T17:36:17.000Z",
+        "display_text_range": [
+          10,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T18:36:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124557594593247310"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054196065172344832",
+              "start": 0,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124557594593247310",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124546741567635559",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GptRainy 你把自己置于一个必须产出价值才能被群体接纳的位置，通过宣称“我好没用”免除自己的行动责任，渴望得到外界的安抚与否定（“不，你不是废物”）以让自己心安理得。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124677380572901749",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2639,
+          "following_count": 1177,
+          "like_count": 4824,
+          "listed_count": 3,
+          "media_count": 540,
+          "tweet_count": 2595
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-17T19:34:55.000Z",
+        "description": "生产日期09.10.29🎂可以叫我函子/芳沈☕170cm50kg✨研究药理学以指导他人减害与恢复🍀只承认精神障碍基于生理基础且仅带来躯体症状🎀没有政治立场🍻自杀三次耐杀王💊性压抑走开🎉创伤后应激障碍|伴精神病性症状的重度抑郁症|广泛性焦虑障碍|囤积障碍|惊恐障碍|解离性失忆障碍|回避性厌食障碍|嗜睡障碍",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/inline-functio…",
+                "end": 23,
+                "expanded_url": "https://github.com/inline-function/Sublimation",
+                "start": 0,
+                "url": "https://t.co/h25ZLKfAn3"
+              }
+            ]
+          }
+        },
+        "id": "1747704021341683712",
+        "is_identity_verified": false,
+        "location": "昨天 今天 明天",
+        "most_recent_tweet_id": "2124636638873866725",
+        "name": "☕琳妮儿芳沈🍀LinearFunction",
+        "pinned_tweet_id": "2107852039086850390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747704021341683712/1770232017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111273421946404864/mL-dxeoE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 211,
+          "following_count": 86,
+          "like_count": 122,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 677
+        },
+        "url": "https://t.co/h25ZLKfAn3",
+        "username": "LinerFunction",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

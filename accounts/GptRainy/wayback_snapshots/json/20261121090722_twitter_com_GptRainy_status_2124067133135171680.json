@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124067133135171680",
+    "created_at": "2026-11-21T09:07:22.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T10:07:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124067133135171680"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Hansu0696/stat…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/Hansu0696/status/2123378267478704433",
+          "start": 5,
+          "url": "https://t.co/NZiwAy564n"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124067133135171680",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123378267478704433",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "🥺才不是 https://t.co/NZiwAy564n"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124067133135171680",
+        "created_at": "2026-11-21T09:07:22.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T10:07:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124067133135171680"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Hansu0696/stat…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/Hansu0696/status/2123378267478704433",
+              "start": 5,
+              "url": "https://t.co/NZiwAy564n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124067133135171680",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123378267478704433",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🥺才不是 https://t.co/NZiwAy564n"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2093002674279174144",
+        "conversation_id": "2123378267478704433",
+        "created_at": "2026-11-19T11:30:04.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T12:30:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123378267478704433"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123378267478704433",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 791,
+          "impression_count": 520055,
+          "like_count": 8718,
+          "quote_count": 712,
+          "reply_count": 183,
+          "retweet_count": 1027
+        },
+        "reply_settings": "following",
+        "text": "使用“🥺”的人就是想被当作性玩具使用"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124067133135171680",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2626,
+          "following_count": 1181,
+          "like_count": 4742,
+          "listed_count": 3,
+          "media_count": 534,
+          "tweet_count": 2554
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-27T15:49:58.000Z",
+        "description": "ngl:https://t.co/2EABHBxWOM",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lllk69689",
+                "end": 27,
+                "expanded_url": "https://ngl.link/lllk69689",
+                "start": 4,
+                "url": "https://t.co/2EABHBxWOM"
+              }
+            ]
+          }
+        },
+        "id": "2093002674279174144",
+        "is_identity_verified": false,
+        "location": "给我看看奶子",
+        "most_recent_tweet_id": "2123817695447863513",
+        "name": "Noir",
+        "pinned_tweet_id": "2114213896911495284",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093002674279174144/1787845914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105741182081114113/9IpcM1cd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 597,
+          "following_count": 19,
+          "like_count": 2319,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 436
+        },
+        "url": "",
+        "username": "Hansu0696",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

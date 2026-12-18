@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129918812346839040",
+        "3_2129919090169184256"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2129919515723272398",
+    "created_at": "2026-12-07T12:42:39.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T13:42:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129919515723272398"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/k0EI98fFaI",
+          "end": 42,
+          "expanded_url": "https://x.com/GptRainy/status/2129919515723272398/photo/1",
+          "media_key": "3_2129918812346839040",
+          "start": 19,
+          "url": "https://t.co/k0EI98fFaI"
+        },
+        {
+          "display_url": "pic.x.com/k0EI98fFaI",
+          "end": 42,
+          "expanded_url": "https://x.com/GptRainy/status/2129919515723272398/photo/2",
+          "media_key": "3_2129919090169184256",
+          "start": 19,
+          "url": "https://t.co/k0EI98fFaI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129919515723272398",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129918812346839040"
+      },
+      {
+        "media_key": "3_2129919090169184256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "岛娘遗诏：传位……于……小雨………… https://t.co/k0EI98fFaI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 228,
+        "media_key": "3_2129918812346839040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY794AJa8AAehkb.png",
+        "width": 580
+      },
+      {
+        "height": 150,
+        "media_key": "3_2129919090169184256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY7-ILHbgAAHTXJ.png",
+        "width": 392
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129918812346839040",
+            "3_2129919090169184256"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129919515723272398",
+        "created_at": "2026-12-07T12:42:39.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T13:42:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129919515723272398"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/k0EI98fFaI",
+              "end": 42,
+              "expanded_url": "https://x.com/GptRainy/status/2129919515723272398/photo/1",
+              "media_key": "3_2129918812346839040",
+              "start": 19,
+              "url": "https://t.co/k0EI98fFaI"
+            },
+            {
+              "display_url": "pic.x.com/k0EI98fFaI",
+              "end": 42,
+              "expanded_url": "https://x.com/GptRainy/status/2129919515723272398/photo/2",
+              "media_key": "3_2129919090169184256",
+              "start": 19,
+              "url": "https://t.co/k0EI98fFaI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129919515723272398",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129918812346839040"
+          },
+          {
+            "media_key": "3_2129919090169184256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "岛娘遗诏：传位……于……小雨………… https://t.co/k0EI98fFaI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2129919515723272398",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2129876612430938261",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3099,
+          "following_count": 1318,
+          "like_count": 5576,
+          "listed_count": 5,
+          "media_count": 584,
+          "tweet_count": 2970
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

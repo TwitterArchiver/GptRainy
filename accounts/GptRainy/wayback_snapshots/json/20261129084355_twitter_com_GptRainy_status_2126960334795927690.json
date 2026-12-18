@@ -1,0 +1,198 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126960325882949632"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2126960334795927690",
+    "created_at": "2026-11-29T08:43:55.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T09:43:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126960334795927690"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fCldBR38ma",
+          "end": 29,
+          "expanded_url": "https://x.com/GptRainy/status/2126960334795927690/photo/1",
+          "media_key": "3_2126960325882949632",
+          "start": 6,
+          "url": "https://t.co/fCldBR38ma"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126960334795927690",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2126960325882949632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "笑的我逼疼 https://t.co/fCldBR38ma"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 926,
+        "media_key": "3_2126960325882949632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYR7JbOaMAAw7aF.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126960325882949632"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2126960334795927690",
+        "created_at": "2026-11-29T08:43:55.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T09:43:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126960334795927690"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fCldBR38ma",
+              "end": 29,
+              "expanded_url": "https://x.com/GptRainy/status/2126960334795927690/photo/1",
+              "media_key": "3_2126960325882949632",
+              "start": 6,
+              "url": "https://t.co/fCldBR38ma"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126960334795927690",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126960325882949632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "笑的我逼疼 https://t.co/fCldBR38ma"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2126960334795927690",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2124477561510265103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2721,
+          "following_count": 1212,
+          "like_count": 5287,
+          "listed_count": 4,
+          "media_count": 559,
+          "tweet_count": 2785
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2111988848435900711",
+    "created_at": "2026-10-19T01:12:34.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T02:12:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111988848435900711"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Kiki36u8/statu…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/Kiki36u8/status/2111528594967343530",
+          "start": 5,
+          "url": "https://t.co/wHf7MonS7t"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111988848435900711",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111528594967343530",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "呀哈哈！ https://t.co/wHf7MonS7t"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2111988848435900711",
+        "created_at": "2026-10-19T01:12:34.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T02:12:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111988848435900711"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Kiki36u8/statu…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/Kiki36u8/status/2111528594967343530",
+              "start": 5,
+              "url": "https://t.co/wHf7MonS7t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111988848435900711",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111528594967343530",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "呀哈哈！ https://t.co/wHf7MonS7t"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031436933675757571",
+        "conversation_id": "2111528594967343530",
+        "created_at": "2026-10-17T18:43:42.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T19:43:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111528594967343530"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111528594967343530",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 33862,
+          "like_count": 560,
+          "quote_count": 14,
+          "reply_count": 245,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "说话带个“呀”给人感觉特别呆萌呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2111988848435900711",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1780,
+          "following_count": 927,
+          "like_count": 3281,
+          "listed_count": 0,
+          "media_count": 417,
+          "tweet_count": 1746
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T18:29:10.000Z",
+        "description": "每天都会胡说八道一番然后默默走开\n双性恋偏les\n我来这里就是寻开心的",
+        "id": "2031436933675757571",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111837699875512490",
+        "name": "Kiki",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031436933675757571/1774374428",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054793357797601282/xOzEnUjl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94,
+          "following_count": 90,
+          "like_count": 732,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 866
+        },
+        "url": "",
+        "username": "Kiki36u8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127883750843518976"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1486271512655003652",
+          "name": "Web3"
+        }
+      }
+    ],
+    "conversation_id": "2127883758204563486",
+    "created_at": "2026-12-01T21:53:16.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T22:53:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127883758204563486"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/2pnDrmTsUQ",
+          "end": 124,
+          "expanded_url": "https://x.com/GptRainy/status/2127883758204563486/photo/1",
+          "media_key": "3_2127883750843518976",
+          "start": 101,
+          "url": "https://t.co/2pnDrmTsUQ"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 148,
+          "expanded_url": "https://twitter.com/GptRainy/status/2127809703141147051",
+          "start": 125,
+          "url": "https://t.co/nrqKMx5QtD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127883758204563486",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127883750843518976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "没想到硬是聊了快七个小时……推友们有小雨这样十九岁的小孩子，有大学生，也有三四十岁的大叔。能从情侣发糖聊到家庭问题，大家都认真出谋划策；再聊到我的原生家庭，从小学聊到高中，又聊到现在的创业和AI研究。\n\n推特真好呀，能遇到这么多有意思的人。真的好幸福呜呜……小雨爱大家，永远爱大家……❤️❤️🥰"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127809703141147051",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "没想到硬是聊了快七个小时……推友们有小雨这样十九岁的小孩子，有大学生，也有三四十岁的大叔。能从情侣发糖聊到家庭问题，大家都认真出谋划策；再聊到我的原生家庭，从小学聊到高中，又聊到现在的创业和AI研究。 https://t.co/2pnDrmTsUQ https://t.co/nrqKMx5QtD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2051,
+        "media_key": "3_2127883750843518976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYfC_1RakAA0fjl.jpg",
+        "width": 1879
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127883750843518976"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1486271512655003652",
+              "name": "Web3"
+            }
+          }
+        ],
+        "conversation_id": "2127883758204563486",
+        "created_at": "2026-12-01T21:53:16.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T22:53:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127883758204563486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2pnDrmTsUQ",
+              "end": 124,
+              "expanded_url": "https://x.com/GptRainy/status/2127883758204563486/photo/1",
+              "media_key": "3_2127883750843518976",
+              "start": 101,
+              "url": "https://t.co/2pnDrmTsUQ"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 148,
+              "expanded_url": "https://twitter.com/GptRainy/status/2127809703141147051",
+              "start": 125,
+              "url": "https://t.co/nrqKMx5QtD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127883758204563486",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127883750843518976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "没想到硬是聊了快七个小时……推友们有小雨这样十九岁的小孩子，有大学生，也有三四十岁的大叔。能从情侣发糖聊到家庭问题，大家都认真出谋划策；再聊到我的原生家庭，从小学聊到高中，又聊到现在的创业和AI研究。\n\n推特真好呀，能遇到这么多有意思的人。真的好幸福呜呜……小雨爱大家，永远爱大家……❤️❤️🥰"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127809703141147051",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "没想到硬是聊了快七个小时……推友们有小雨这样十九岁的小孩子，有大学生，也有三四十岁的大叔。能从情侣发糖聊到家庭问题，大家都认真出谋划策；再聊到我的原生家庭，从小学聊到高中，又聊到现在的创业和AI研究。 https://t.co/2pnDrmTsUQ https://t.co/nrqKMx5QtD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1486271512655003652",
+              "name": "Web3"
+            }
+          }
+        ],
+        "conversation_id": "2127809703141147051",
+        "created_at": "2026-12-01T16:59:00.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T17:59:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127809703141147051"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/GptRainy/status/2127808420590084312",
+              "start": 51,
+              "url": "https://t.co/wpU93ghNMw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127809703141147051",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1344,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127808420590084312",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大手子聚会4.0 嗑药币圈web3美股，总之没睡觉的都来吧！呜呜总之没有睡觉的都来！！！来聊天，嘿嘿 https://t.co/wpU93ghNMw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2127883758204563486",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2870,
+          "following_count": 1271,
+          "like_count": 5395,
+          "listed_count": 4,
+          "media_count": 569,
+          "tweet_count": 2867
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

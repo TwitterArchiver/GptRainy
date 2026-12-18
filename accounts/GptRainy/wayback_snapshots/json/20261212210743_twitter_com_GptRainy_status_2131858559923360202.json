@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2131773168117567723",
+    "created_at": "2026-12-12T21:07:43.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T22:07:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131858559923360202"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1124790071314587648",
+          "start": 0,
+          "username": "LanwujiDrink"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131858559923360202",
+    "in_reply_to_user_id": "1124790071314587648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131773168117567723",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LanwujiDrink 是这样的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 924,
+        "media_key": "3_2131773150656622592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZWUYsqacAAfuDE.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2131773150660866048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZWUYsrbMAADYw3.jpg",
+        "width": 722
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2131773168117567723",
+        "created_at": "2026-12-12T21:07:43.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T22:07:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131858559923360202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1124790071314587648",
+              "start": 0,
+              "username": "LanwujiDrink"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131858559923360202",
+        "in_reply_to_user_id": "1124790071314587648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131773168117567723",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LanwujiDrink 是这样的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131773150656622592",
+            "3_2131773150660866048"
+          ]
+        },
+        "author_id": "1124790071314587648",
+        "conversation_id": "2131773168117567723",
+        "created_at": "2026-12-12T15:28:24.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T16:28:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131773168117567723"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mysvzlrF8D",
+              "end": 60,
+              "expanded_url": "https://x.com/LanwujiDrink/status/2131773168117567723/photo/1",
+              "media_key": "3_2131773150656622592",
+              "start": 37,
+              "url": "https://t.co/mysvzlrF8D"
+            },
+            {
+              "display_url": "pic.x.com/mysvzlrF8D",
+              "end": 60,
+              "expanded_url": "https://x.com/LanwujiDrink/status/2131773168117567723/photo/2",
+              "media_key": "3_2131773150660866048",
+              "start": 37,
+              "url": "https://t.co/mysvzlrF8D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131773168117567723",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131773150656622592"
+          },
+          {
+            "media_key": "3_2131773150660866048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 290,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我们GPT用户跪了两个月终于站起来了\n\n这太疯狂了，我现在感觉和过年一样 https://t.co/mysvzlrF8D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬🐈｜VOCALOID｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964 门槛28r好友位88r",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2131858559923360202",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3230,
+          "following_count": 1315,
+          "like_count": 5675,
+          "listed_count": 6,
+          "media_count": 607,
+          "tweet_count": 3053
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-04T21:37:05.000Z",
+        "description": "INTP/J ｜反者道之動 ｜BioHacker ｜朝聞道｜波粒二象性\n｜ Nootropics｜严重ADHD｜Dev Rel @Paitangofficial\n\n订单/购物相关 @lplpkkp\n無極® Manager\n\n上师：@hubermanlab",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 64,
+                "username": "Paitangofficial"
+              },
+              {
+                "end": 98,
+                "start": 90,
+                "username": "lplpkkp"
+              },
+              {
+                "end": 127,
+                "start": 115,
+                "username": "hubermanlab"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wujichem",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wujichem",
+                "start": 0,
+                "url": "https://t.co/7eJAqlg7IH"
+              }
+            ]
+          }
+        },
+        "id": "1124790071314587648",
+        "is_identity_verified": false,
+        "location": "长期主义产品only",
+        "most_recent_tweet_id": "2131800646068338707",
+        "name": "☯️🧬無極® 生物科技",
+        "pinned_tweet_id": "2130783944014766372",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1124790071314587648/1796114300",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111374897347964928/DPEudIWm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1867,
+          "following_count": 139,
+          "like_count": 4020,
+          "listed_count": 2,
+          "media_count": 127,
+          "tweet_count": 2257
+        },
+        "url": "https://t.co/7eJAqlg7IH",
+        "username": "LanwujiDrink",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

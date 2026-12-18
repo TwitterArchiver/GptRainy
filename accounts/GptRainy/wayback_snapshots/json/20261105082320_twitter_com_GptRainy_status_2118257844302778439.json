@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2118190658938884560",
+    "created_at": "2026-11-05T08:23:20.000Z",
+    "display_text_range": [
+      30,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T09:23:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118257844302778439"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1672895761996972033",
+          "start": 0,
+          "username": "WilliamPAdH"
+        },
+        {
+          "end": 29,
+          "id": "1869440990970556416",
+          "start": 13,
+          "username": "SnowfairySerina"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118257844302778439",
+    "in_reply_to_user_id": "1672895761996972033",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118239333228466281",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@WilliamPAdH @SnowfairySerina 儒教神国"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2118190658938884560",
+        "created_at": "2026-11-05T08:23:20.000Z",
+        "display_text_range": [
+          30,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T09:23:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118257844302778439"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1672895761996972033",
+              "start": 0,
+              "username": "WilliamPAdH"
+            },
+            {
+              "end": 29,
+              "id": "1869440990970556416",
+              "start": 13,
+              "username": "SnowfairySerina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118257844302778439",
+        "in_reply_to_user_id": "1672895761996972033",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118239333228466281",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WilliamPAdH @SnowfairySerina 儒教神国"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672895761996972033",
+        "conversation_id": "2118190658938884560",
+        "created_at": "2026-11-05T07:09:46.000Z",
+        "display_text_range": [
+          17,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T08:09:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118239333228466281"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1869440990970556416",
+              "start": 0,
+              "username": "SnowfairySerina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118239333228466281",
+        "in_reply_to_user_id": "1869440990970556416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 26,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118190658938884560",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SnowfairySerina 我还是一直觉得台湾是个挺可怕的地方……典型的华人国家+神权政教合一+民风欺软怕硬"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2118257844302778439",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2291,
+          "following_count": 1045,
+          "like_count": 3928,
+          "listed_count": 0,
+          "media_count": 485,
+          "tweet_count": 2148
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-25T09:13:42.000Z",
+        "description": "疯狂宇宙大狸花",
+        "id": "1672895761996972033",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118239333228466281",
+        "name": "William Ivanenko的2号（推友寻回中）",
+        "pinned_tweet_id": "2118065930941202905",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672895761996972033/1787402231",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111796591325589504/-TyCTePF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 431,
+          "like_count": 9364,
+          "listed_count": 1,
+          "media_count": 17,
+          "tweet_count": 2540
+        },
+        "url": "",
+        "username": "WilliamPAdH",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-18T17:54:48.000Z",
+        "description": "入门数字游民||星空礼品店作者//隐居在雪山脚下//注意：绝不商业化，绝不迎合流量密码。小说全文免费。真心喜欢再赞赏。谢谢你。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/novel/show.php…",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/novel/show.php?id=25860609",
+                "start": 0,
+                "url": "https://t.co/3DFuJVsHdD"
+              }
+            ]
+          }
+        },
+        "id": "1869440990970556416",
+        "is_identity_verified": false,
+        "location": "snowfairyserina.homes / 云岛灯台",
+        "most_recent_tweet_id": "2118249562125291555",
+        "name": "✨🌈摇光星辰⭐深空金芒🏳️‍⚧️✨",
+        "pinned_tweet_id": "2116895682091237472",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1869440990970556416/1789746510",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095232250095050752/vURsE0nl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1219,
+          "following_count": 1231,
+          "like_count": 4911,
+          "listed_count": 5,
+          "media_count": 932,
+          "tweet_count": 7197
+        },
+        "url": "https://t.co/3DFuJVsHdD",
+        "username": "SnowfairySerina",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

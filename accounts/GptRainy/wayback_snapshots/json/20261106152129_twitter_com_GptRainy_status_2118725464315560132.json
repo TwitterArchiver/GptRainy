@@ -1,0 +1,761 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118724855625633792",
+        "3_2118725416513069057"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "id": "1486458201117642754",
+          "name": "Inflation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Political issues",
+          "id": "900740740468191232",
+          "name": "Political issues"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1518689897296453633",
+          "name": "United States political issues"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1559626214846869504",
+          "name": "Inflation in the United States"
+        }
+      },
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "US Senator Bernie Sanders (VT)\n",
+          "id": "10037721459",
+          "name": "Bernie Sanders"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "US Senator Bernie Sanders (VT)\n",
+          "id": "10037721459",
+          "name": "Bernie Sanders"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "US Senator Bernie Sanders (VT)\n",
+          "id": "10037721459",
+          "name": "Bernie Sanders"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2118725464315560132",
+    "created_at": "2026-11-06T15:21:29.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T16:21:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118725464315560132"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Kwbe7V13BN",
+          "end": 115,
+          "expanded_url": "https://x.com/GptRainy/status/2118725464315560132/photo/1",
+          "media_key": "3_2118724855625633792",
+          "start": 92,
+          "url": "https://t.co/Kwbe7V13BN"
+        },
+        {
+          "display_url": "pic.x.com/Kwbe7V13BN",
+          "end": 115,
+          "expanded_url": "https://x.com/GptRainy/status/2118725464315560132/photo/1",
+          "media_key": "3_2118725416513069057",
+          "start": 92,
+          "url": "https://t.co/Kwbe7V13BN"
+        },
+        {
+          "display_url": "x.com/atrupar/status…",
+          "end": 139,
+          "expanded_url": "https://twitter.com/atrupar/status/2118519613050798219",
+          "start": 116,
+          "url": "https://t.co/sBbJet5V5m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118725464315560132",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118724855625633792"
+      },
+      {
+        "media_key": "3_2118725416513069057"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118519613050798219",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "2022年《Inflation Reduction Act》的参议院审议过程里，Bernie Sanders提出的多项修正案以压倒性劣势落败，留下了这张疲惫坐在国会山台阶上的照片…… https://t.co/Kwbe7V13BN https://t.co/sBbJet5V5m"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1067,
+        "media_key": "3_2118724855625633792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWc5B9xbUAAmwsu.jpg",
+        "width": 1067
+      },
+      {
+        "height": 495,
+        "media_key": "3_2118725416513069057",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWc5inPaYAEBpVQ.png",
+        "width": 1446
+      },
+      {
+        "duration_ms": 129529,
+        "height": 720,
+        "media_key": "13_2118519562744250368",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118519562744250368/img/-2gmQVBLPjbeQffP.jpg",
+        "public_metrics": {
+          "view_count": 610178
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118519562744250368/vid/avc1/480x270/UpgaERH96S6hDF5m.mp4?tag=16"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118519562744250368/vid/avc1/640x360/gXZD6AdQd6mM7E2h.mp4?tag=16"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118519562744250368/vid/avc1/1280x720/GC3hbFs4hTkNlFGB.mp4?tag=16"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118519562744250368/pl/PRo0PYXIfCKcOYnP.m3u8?tag=16&v=745"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118724855625633792",
+            "3_2118725416513069057"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1486458201117642754",
+              "name": "Inflation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political issues",
+              "id": "900740740468191232",
+              "name": "Political issues"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518689897296453633",
+              "name": "United States political issues"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1559626214846869504",
+              "name": "Inflation in the United States"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2118725464315560132",
+        "created_at": "2026-11-06T15:21:29.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T16:21:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118725464315560132"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Kwbe7V13BN",
+              "end": 115,
+              "expanded_url": "https://x.com/GptRainy/status/2118725464315560132/photo/1",
+              "media_key": "3_2118724855625633792",
+              "start": 92,
+              "url": "https://t.co/Kwbe7V13BN"
+            },
+            {
+              "display_url": "pic.x.com/Kwbe7V13BN",
+              "end": 115,
+              "expanded_url": "https://x.com/GptRainy/status/2118725464315560132/photo/1",
+              "media_key": "3_2118725416513069057",
+              "start": 92,
+              "url": "https://t.co/Kwbe7V13BN"
+            },
+            {
+              "display_url": "x.com/atrupar/status…",
+              "end": 139,
+              "expanded_url": "https://twitter.com/atrupar/status/2118519613050798219",
+              "start": 116,
+              "url": "https://t.co/sBbJet5V5m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118725464315560132",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118724855625633792"
+          },
+          {
+            "media_key": "3_2118725416513069057"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118519613050798219",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "2022年《Inflation Reduction Act》的参议院审议过程里，Bernie Sanders提出的多项修正案以压倒性劣势落败，留下了这张疲惫坐在国会山台阶上的照片…… https://t.co/Kwbe7V13BN https://t.co/sBbJet5V5m"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118519562744250368"
+          ]
+        },
+        "author_id": "288277167",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1139111921494269952",
+              "name": "Aaron Rupar"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Journalism",
+              "id": "1074755369530880001",
+              "name": "Journalists"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1139111921494269952",
+              "name": "Aaron Rupar"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Senator Bernie Sanders (VT)\n",
+              "id": "10037721459",
+              "name": "Bernie Sanders"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2118519613050798219",
+        "created_at": "2026-11-06T01:43:30.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T02:43:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118519613050798219"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GzZxBIOTk0",
+              "end": 58,
+              "expanded_url": "https://x.com/atrupar/status/2118519613050798219/video/1",
+              "media_key": "13_2118519562744250368",
+              "start": 35,
+              "url": "https://t.co/GzZxBIOTk0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118519613050798219",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118519562744250368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5516,
+          "impression_count": 1409454,
+          "like_count": 29481,
+          "quote_count": 340,
+          "reply_count": 261,
+          "retweet_count": 2576
+        },
+        "reply_settings": "everyone",
+        "text": "Bernie Sanders is on one tonight 😆 https://t.co/GzZxBIOTk0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2118725464315560132",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2331,
+          "following_count": 1041,
+          "like_count": 4024,
+          "listed_count": 0,
+          "media_count": 494,
+          "tweet_count": 2197
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-04-26T15:22:47.000Z",
+        "description": "journalist. sign up for my newsletter, Public Notice (link below). Powered by @SnapStream (more info: https://t.co/2oHPuuFBnN).",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 78,
+                "username": "SnapStream"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "go.snapstream.com/moments/aaron?…",
+                "end": 125,
+                "expanded_url": "https://go.snapstream.com/moments/aaron?utm_source=partn",
+                "start": 102,
+                "url": "https://t.co/2oHPuuFBnN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "publicnotice.co/subscribe",
+                "end": 23,
+                "expanded_url": "https://www.publicnotice.co/subscribe",
+                "start": 0,
+                "url": "https://t.co/H5kvTa6Tzt"
+              }
+            ]
+          }
+        },
+        "id": "288277167",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118722595864359015",
+        "name": "Aaron Rupar",
+        "pinned_tweet_id": "2118472511683780894",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/288277167/1469538346",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1335565046290804738/eGXNmTvg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1171009,
+          "following_count": 5732,
+          "like_count": 278857,
+          "listed_count": 10653,
+          "media_count": 82910,
+          "tweet_count": 213928
+        },
+        "url": "https://t.co/H5kvTa6Tzt",
+        "username": "atrupar",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

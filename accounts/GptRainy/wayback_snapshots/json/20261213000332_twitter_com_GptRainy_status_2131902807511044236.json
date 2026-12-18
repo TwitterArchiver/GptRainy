@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2130983258213290189",
+    "created_at": "2026-12-13T00:03:32.000Z",
+    "display_text_range": [
+      20,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T01:03:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131902807511044236"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2111888066130636800",
+          "start": 0,
+          "username": "3j1yjt"
+        },
+        {
+          "end": 19,
+          "id": "1577362467419611137",
+          "start": 8,
+          "username": "Retepa8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131902807511044236",
+    "in_reply_to_user_id": "2111888066130636800",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131872162869039273",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@3j1yjt @Retepa8964 高p战士。"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2131872162869039273].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2131872162869039273",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2131872162869039273"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2130983258213290189",
+        "created_at": "2026-12-13T00:03:32.000Z",
+        "display_text_range": [
+          20,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T01:03:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131902807511044236"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2111888066130636800",
+              "start": 0,
+              "username": "3j1yjt"
+            },
+            {
+              "end": 19,
+              "id": "1577362467419611137",
+              "start": 8,
+              "username": "Retepa8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131902807511044236",
+        "in_reply_to_user_id": "2111888066130636800",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131872162869039273",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@3j1yjt @Retepa8964 高p战士。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬🐈｜VOCALOID｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964 门槛28r好友位88r",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2131902807511044236",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3229,
+          "following_count": 1314,
+          "like_count": 5674,
+          "listed_count": 6,
+          "media_count": 607,
+          "tweet_count": 3056
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-18T18:33:47.000Z",
+        "description": "=小能/能能，生理女心理女可能自认无性别\n已成年社畜，经济独立有收入，买药秒打钱，开心会多给奶茶钱凑整，无雷点，我很好说话。\n会习惯回fo\n主页无内容是因为现生忙不在网上社交，习惯性回 fo\n只买药不混圈，不扩列不处不交友，\n⚠️发黄秒拉黑⚠️\n关注你是为了买药或者对你感兴趣，不懂药圈规矩致歉，只负责打钱投喂。",
+        "id": "2111888066130636800",
+        "is_identity_verified": false,
+        "location": "天國薬局",
+        "most_recent_tweet_id": "2130134337693831577",
+        "name": "愛無能",
+        "pinned_tweet_id": "2116533777879237117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111888066130636800/1793102681",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111888706160541696/BMlOurKl_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 107,
+          "following_count": 157,
+          "like_count": 29,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 156
+        },
+        "url": "",
+        "username": "3j1yjt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-04T18:18:25.000Z",
+        "description": "＝阿瓜｜pc街机😻/都市传说/文史哲艺爱好者/生理女友好一切/后现代/神必学游客/oder/精分/数字游民?/查成分互fo 等待戈多@1212s1212bs1242\n👁你們怎麼辦，只有天知道。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 66,
+                "username": "1212s1212bs1242"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+6qXKXLmztmUwZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+6qXKXLmztmUwZTVl",
+                "start": 0,
+                "url": "https://t.co/5HTUylHRvt"
+              }
+            ]
+          }
+        },
+        "id": "1577362467419611137",
+        "is_identity_verified": false,
+        "location": "众神死亡的荒原",
+        "most_recent_tweet_id": "2131799321956008038",
+        "name": "無機質水樂",
+        "pinned_tweet_id": "2008084757700395499",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1577362467419611137/1756231334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101293744683425792/WHovGnkv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1057,
+          "following_count": 1258,
+          "like_count": 36882,
+          "listed_count": 1,
+          "media_count": 306,
+          "tweet_count": 3721
+        },
+        "url": "https://t.co/5HTUylHRvt",
+        "username": "Retepa8964",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2127833756371137002",
+    "created_at": "2026-12-01T19:04:02.000Z",
+    "display_text_range": [
+      25,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T20:04:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127841169761857716"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1701140726367858688",
+          "start": 0,
+          "username": "cherry0104123"
+        },
+        {
+          "end": 24,
+          "id": "2114288246045741056",
+          "start": 15,
+          "username": "NBNB1949"
+        }
+      ],
+      "urls": [
+        {
+          "description": "小雨🏳️‍⚧️🏳️‍🌈's Space · 17 listening · Where live audio conversations happen",
+          "display_url": "x.com/i/spaces/1YRlq…",
+          "end": 56,
+          "expanded_url": "https://x.com/i/spaces/1YRlqKjQvvoOKv?s=20",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2127818198330593280/okw5TLuF?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2127818198330593280/okw5TLuF?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 33,
+          "status": 200,
+          "title": "Happening now: 全互联网最不想睡觉的一群人 0d留子币圈web3美股网左哲逼亚比黑暗启蒙潮酷骚孩大联欢 / X",
+          "unwound_url": "https://x.com/i/spaces/1YRlqKjQvvoOKv?s=20",
+          "url": "https://t.co/XIuzpeG3Ux"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127841169761857716",
+    "in_reply_to_user_id": "1701140726367858688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127838318696206525",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cherry0104123 @NBNB1949 宝宝要来聊天吗 https://t.co/XIuzpeG3Ux"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2127833756371137002",
+        "created_at": "2026-12-01T19:04:02.000Z",
+        "display_text_range": [
+          25,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T20:04:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127841169761857716"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1701140726367858688",
+              "start": 0,
+              "username": "cherry0104123"
+            },
+            {
+              "end": 24,
+              "id": "2114288246045741056",
+              "start": 15,
+              "username": "NBNB1949"
+            }
+          ],
+          "urls": [
+            {
+              "description": "小雨🏳️‍⚧️🏳️‍🌈's Space · 17 listening · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1YRlq…",
+              "end": 56,
+              "expanded_url": "https://x.com/i/spaces/1YRlqKjQvvoOKv?s=20",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2127818198330593280/okw5TLuF?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127818198330593280/okw5TLuF?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 33,
+              "status": 200,
+              "title": "Happening now: 全互联网最不想睡觉的一群人 0d留子币圈web3美股网左哲逼亚比黑暗启蒙潮酷骚孩大联欢 / X",
+              "unwound_url": "https://x.com/i/spaces/1YRlqKjQvvoOKv?s=20",
+              "url": "https://t.co/XIuzpeG3Ux"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127841169761857716",
+        "in_reply_to_user_id": "1701140726367858688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127838318696206525",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cherry0104123 @NBNB1949 宝宝要来聊天吗 https://t.co/XIuzpeG3Ux"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1701140726367858688",
+        "conversation_id": "2127833756371137002",
+        "created_at": "2026-12-01T18:52:43.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T19:52:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127838318696206525"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2114288246045741056",
+              "start": 0,
+              "username": "NBNB1949"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127838318696206525",
+        "in_reply_to_user_id": "2114288246045741056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127833756371137002",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NBNB1949 币圈的瓜比娱乐圈还精彩。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2127841169761857716",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2865,
+          "following_count": 1266,
+          "like_count": 5394,
+          "listed_count": 4,
+          "media_count": 567,
+          "tweet_count": 2862
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-11T07:49:07.000Z",
+        "description": "一名程序员。\n关注 AI、科技、职场与投资，记录生活中的观察和思考。\n相信长期主义，也相信普通人可以靠持续折腾，创造更多可能。",
+        "id": "1701140726367858688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127838573210804386",
+        "name": "Cherry手撕榴莲",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1701140726367858688/1793978146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907292688443138048/2I1uQ-L__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6521,
+          "following_count": 5973,
+          "like_count": 32575,
+          "listed_count": 7,
+          "media_count": 449,
+          "tweet_count": 34166
+        },
+        "url": "",
+        "username": "cherry0104123",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-25T09:30:45.000Z",
+        "description": "Exploring AI. Testing tools. Discovering opportunities.\n\nSharing insights on how AI is changing the way we think, work, and build.",
+        "id": "2114288246045741056",
+        "is_identity_verified": false,
+        "location": "全球",
+        "most_recent_tweet_id": "2127841124949917857",
+        "name": "装B王",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114288246045741056/1795810477",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126403079935270912/PI-kZKhZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2473,
+          "following_count": 2450,
+          "like_count": 426,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 1693
+        },
+        "url": "",
+        "username": "NBNB1949",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

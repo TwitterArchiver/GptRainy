@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124040189719027956",
+    "created_at": "2026-11-21T07:20:18.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T08:20:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124040189719027956"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1799924050216505344",
+          "start": 3,
+          "username": "NyashaBaka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124040189719027956",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 76
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123844264950190242",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NyashaBaka: вот бы стать чей то мейдочкой.. носить миленькую форму ухаживать за домом готовить вкусную еду а взамен разрешат жить в дом…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 270,
+        "media_key": "16_2123844259237261312",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXlpGeYW8AAJQkB.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXlpGeYW8AAJQkB.mp4"
+          }
+        ],
+        "width": 358
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124040189719027956",
+        "created_at": "2026-11-21T07:20:18.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T08:20:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124040189719027956"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1799924050216505344",
+              "start": 3,
+              "username": "NyashaBaka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124040189719027956",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 76
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123844264950190242",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NyashaBaka: вот бы стать чей то мейдочкой.. носить миленькую форму ухаживать за домом готовить вкусную еду а взамен разрешат жить в дом…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2123844259237261312"
+          ]
+        },
+        "author_id": "1799924050216505344",
+        "conversation_id": "2123844264950190242",
+        "created_at": "2026-11-20T18:21:46.000Z",
+        "display_text_range": [
+          0,
+          208
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T19:21:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123844264950190242"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/T4ERKhRrr8",
+              "end": 232,
+              "expanded_url": "https://x.com/NyashaBaka/status/2123844264950190242/photo/1",
+              "media_key": "16_2123844259237261312",
+              "start": 209,
+              "url": "https://t.co/T4ERKhRrr8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123844264950190242",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "alt_text": "Nervous K-On GIF",
+            "media_key": "16_2123844259237261312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 103,
+          "impression_count": 11947,
+          "like_count": 535,
+          "quote_count": 3,
+          "reply_count": 43,
+          "retweet_count": 76
+        },
+        "reply_settings": "everyone",
+        "text": "вот бы стать чей то мейдочкой.. носить миленькую форму ухаживать за домом готовить вкусную еду а взамен разрешат жить в доме и будут гладить по голове за хорошо проделанную работу.. и иногда шлепать по попе.. https://t.co/T4ERKhRrr8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124040189719027956",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2625,
+          "following_count": 1182,
+          "like_count": 4732,
+          "listed_count": 3,
+          "media_count": 534,
+          "tweet_count": 2548
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-09T21:58:48.000Z",
+        "description": "I have UwUtism ฅ^•ﻌ•^ฅ\n\n暁Records fan!\nStack my beloved!",
+        "id": "1799924050216505344",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123922259987292164",
+        "name": "NyashaBaka💢",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1799924050216505344/1787907823",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093263244475449345/WEEloCDf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283,
+          "following_count": 67,
+          "like_count": 14206,
+          "listed_count": 5,
+          "media_count": 195,
+          "tweet_count": 1245
+        },
+        "url": "",
+        "username": "NyashaBaka",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

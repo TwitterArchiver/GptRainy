@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2118619014884991274",
+    "created_at": "2026-11-06T08:18:29.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T09:18:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118619014884991274"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/LastExeX01/sta…",
+          "end": 74,
+          "expanded_url": "https://twitter.com/LastExeX01/status/2118617828400206001",
+          "start": 51,
+          "url": "https://t.co/QWloDwLVDE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118619014884991274",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118617828400206001",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不用怀疑，就是。包括1980s之后的新儒家运动，什么《弟子规》《三字经》，“国学”，都是台湾传来的😂 https://t.co/QWloDwLVDE"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2118619014884991274",
+        "created_at": "2026-11-06T08:18:29.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T09:18:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118619014884991274"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/LastExeX01/sta…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/LastExeX01/status/2118617828400206001",
+              "start": 51,
+              "url": "https://t.co/QWloDwLVDE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118619014884991274",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118617828400206001",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不用怀疑，就是。包括1980s之后的新儒家运动，什么《弟子规》《三字经》，“国学”，都是台湾传来的😂 https://t.co/QWloDwLVDE"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1851254945984741376",
+        "conversation_id": "2118279065044234695",
+        "created_at": "2026-11-06T08:13:46.000Z",
+        "display_text_range": [
+          10,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T09:13:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118617828400206001"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054196065172344832",
+              "start": 0,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118617828400206001",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118279065044234695",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GptRainy 我甚至都怀疑，简中一些思路清奇的反woke狗哨是不是从台湾传过来的，特别是深蓝和深绿里面的老保。\n比如皇汉指责老共是野猪皮死灰复燃的产物，或者以此指责老中对弱势群体太宽容了什么的巴拉巴拉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2118619014884991274",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2309,
+          "following_count": 1055,
+          "like_count": 3992,
+          "listed_count": 0,
+          "media_count": 491,
+          "tweet_count": 2186
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-29T13:29:13.000Z",
+        "description": "│🏳️‍🌈🏳️‍⚧️MtX│🇺🇳🇪🇺🇨🇳🇹🇼🇺🇦🇵🇸🇲🇽🇰🇷🇰🇿│请看置顶│\n有趣的朋友们：@bolckAshley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 46,
+                "username": "bolckAshley"
+              }
+            ]
+          }
+        },
+        "id": "1851254945984741376",
+        "is_identity_verified": false,
+        "location": "伊兹密尔",
+        "most_recent_tweet_id": "2118617828400206001",
+        "name": "束花浅",
+        "pinned_tweet_id": "2105180520615399893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1851254945984741376/1790761000",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105161507776692224/s4RlkNSC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1539,
+          "following_count": 544,
+          "like_count": 25111,
+          "listed_count": 6,
+          "media_count": 1231,
+          "tweet_count": 10915
+        },
+        "url": "",
+        "username": "LastExeX01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

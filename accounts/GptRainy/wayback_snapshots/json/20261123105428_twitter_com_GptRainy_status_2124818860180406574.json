@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124818852534181888"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124558274578030774",
+    "created_at": "2026-11-23T10:54:28.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T11:54:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124818860180406574"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1884745808605818880",
+          "start": 0,
+          "username": "Bunbohue40337"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PhBMGKnZo2",
+          "end": 44,
+          "expanded_url": "https://x.com/GptRainy/status/2124818860180406574/photo/1",
+          "media_key": "3_2124818852534181888",
+          "start": 21,
+          "url": "https://t.co/PhBMGKnZo2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124818860180406574",
+    "in_reply_to_user_id": "1884745808605818880",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124818852534181888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124558274578030774",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Bunbohue40337 给我看笑了 https://t.co/PhBMGKnZo2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2354,
+        "media_key": "3_2124818852534181888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzffRVaYAAWkN8.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124818852534181888"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124558274578030774",
+        "created_at": "2026-11-23T10:54:28.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:54:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124818860180406574"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1884745808605818880",
+              "start": 0,
+              "username": "Bunbohue40337"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PhBMGKnZo2",
+              "end": 44,
+              "expanded_url": "https://x.com/GptRainy/status/2124818860180406574/photo/1",
+              "media_key": "3_2124818852534181888",
+              "start": 21,
+              "url": "https://t.co/PhBMGKnZo2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124818860180406574",
+        "in_reply_to_user_id": "1884745808605818880",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124818852534181888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124558274578030774",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Bunbohue40337 给我看笑了 https://t.co/PhBMGKnZo2"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1884745808605818880",
+        "conversation_id": "2124558274578030774",
+        "created_at": "2026-11-22T17:38:59.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T18:38:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124558274578030774"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Zhongyeli777/s…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/Zhongyeli777/status/2124388473079783832",
+              "start": 18,
+              "url": "https://t.co/luQWx3aW5Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124558274578030774",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 338,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124388473079783832",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "现在网上很多ai蓝v乱说，误导人！ https://t.co/luQWx3aW5Y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124818860180406574",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2640,
+          "following_count": 1184,
+          "like_count": 4870,
+          "listed_count": 3,
+          "media_count": 541,
+          "tweet_count": 2614
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-29T23:30:05.000Z",
+        "description": "she/they",
+        "id": "1884745808605818880",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124748559056593362",
+        "name": "Bún bò Huế 🍥",
+        "pinned_tweet_id": "2109438918429127069",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1884745808605818880/1791764343",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1993755498269581312/BXnTU-n5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 717,
+          "following_count": 785,
+          "like_count": 255730,
+          "listed_count": 5,
+          "media_count": 1961,
+          "tweet_count": 27396
+        },
+        "url": "",
+        "username": "Bunbohue40337",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

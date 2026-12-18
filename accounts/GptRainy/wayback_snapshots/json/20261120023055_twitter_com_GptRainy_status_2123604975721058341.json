@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2123604975721058341",
+    "created_at": "2026-11-20T02:30:55.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T03:30:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123604975721058341"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xiaozhi_0801/s…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/xiaozhi_0801/status/2123579963127587286",
+          "start": 5,
+          "url": "https://t.co/AvC9BDOmRb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123604975721058341",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123579963127587286",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "漂染白领 https://t.co/AvC9BDOmRb"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2123604975721058341",
+        "created_at": "2026-11-20T02:30:55.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T03:30:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123604975721058341"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xiaozhi_0801/s…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/xiaozhi_0801/status/2123579963127587286",
+              "start": 5,
+              "url": "https://t.co/AvC9BDOmRb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123604975721058341",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123579963127587286",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "漂染白领 https://t.co/AvC9BDOmRb"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092680299796905984",
+        "conversation_id": "2123579963127587286",
+        "created_at": "2026-11-20T00:51:32.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T01:51:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123579963127587286"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123579963127587286",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 111,
+          "like_count": 7,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "直率一点叫普瑞巴林，含蓄一点叫字母数字，淫乱一点叫喷入逼里，异域一点叫平壤槟榔，简洁一点叫pr80，绚烂一点叫红普绿普"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2123604975721058341",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2623,
+          "following_count": 1169,
+          "like_count": 4664,
+          "listed_count": 3,
+          "media_count": 533,
+          "tweet_count": 2520
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T18:29:22.000Z",
+        "description": "只是一個善良的人呀。\n互fo互轉請大膽私信…長期開放閑聊模塊\n防炸：@89_ZzzHhhIii_64\ntg：https://t.co/aenFptp7hm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 34,
+                "username": "89_ZzzHhhIii_64"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/xiaozhi_0801",
+                "end": 77,
+                "expanded_url": "https://t.me/xiaozhi_0801",
+                "start": 54,
+                "url": "https://t.co/aenFptp7hm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2118900326619390261/nay35KP8ZI",
+                "start": 0,
+                "url": "https://t.co/kWIQFwPQMR"
+              }
+            ]
+          }
+        },
+        "id": "2092680299796905984",
+        "is_identity_verified": false,
+        "location": "这是我的群组可以聊天➡️",
+        "most_recent_tweet_id": "2123603280077238508",
+        "name": "滯⁶",
+        "pinned_tweet_id": "2118179557354385758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092680299796905984/1787769409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092680953135276032/KdZz1L4l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 284,
+          "like_count": 2400,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 1860
+        },
+        "url": "https://t.co/kWIQFwPQMR",
+        "username": "xiaozhi_0801",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

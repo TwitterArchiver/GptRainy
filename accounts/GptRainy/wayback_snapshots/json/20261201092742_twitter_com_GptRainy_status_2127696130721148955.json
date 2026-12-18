@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2127696130721148955",
+    "created_at": "2026-12-01T09:27:42.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T10:27:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127696130721148955"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/goonthatfairy/…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/goonthatfairy/status/2127449859624243519",
+          "start": 4,
+          "url": "https://t.co/Xx4j19mUSP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127696130721148955",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127449859624243519",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我和谁 https://t.co/Xx4j19mUSP"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2127696130721148955",
+        "created_at": "2026-12-01T09:27:42.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:27:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127696130721148955"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/goonthatfairy/…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/goonthatfairy/status/2127449859624243519",
+              "start": 4,
+              "url": "https://t.co/Xx4j19mUSP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127696130721148955",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127449859624243519",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我和谁 https://t.co/Xx4j19mUSP"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2125384327596761088",
+        "conversation_id": "2127449859624243519",
+        "created_at": "2026-11-30T17:09:07.000Z",
+        "display_text_range": [
+          0,
+          202
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T18:09:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127449859624243519"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127449859624243519",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2335,
+          "impression_count": 200676,
+          "like_count": 16221,
+          "quote_count": 197,
+          "reply_count": 162,
+          "retweet_count": 2172
+        },
+        "reply_settings": "everyone",
+        "text": "No i dont want to be your long term long distance low commitment unlabelled\nlow profile breadcrumbing lovebombing micro obsessive yearning dating internet pseudo situationship. \n\nI want to be your wife."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2127696130721148955",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2780,
+          "following_count": 1226,
+          "like_count": 5361,
+          "listed_count": 4,
+          "media_count": 563,
+          "tweet_count": 2831
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-25T00:23:25.000Z",
+        "description": "irl acc ! i vent and yap\nSchizo, cosplayer and lolita 🐾",
+        "id": "2125384327596761088",
+        "is_identity_verified": false,
+        "location": "+18 | 99 | 5’1",
+        "most_recent_tweet_id": "2127630666984742939",
+        "name": "Mio (^-^)🐾",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125384327596761088/1795999193",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125386131143307264/QZx1AeqI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 880,
+          "following_count": 29,
+          "like_count": 323,
+          "listed_count": 1,
+          "media_count": 5,
+          "tweet_count": 84
+        },
+        "url": "",
+        "username": "goonthatfairy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

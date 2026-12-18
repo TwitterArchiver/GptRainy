@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124807670763004295",
+    "created_at": "2026-11-23T10:10:00.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T11:10:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124807670763004295"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/SnowfairySerin…",
+          "end": 127,
+          "expanded_url": "https://twitter.com/SnowfairySerina/status/2124725204806934699",
+          "start": 104,
+          "url": "https://t.co/eFvkuQFBMj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124807670763004295",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124725204806934699",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "更多的情况是4️⃣了也没人关注……身边至少有三四个这样的例子了，提笔想写纪念的文字投稿给秋叶，但是我作为朋友也对她们的生平也几乎一无所知。她们从哪里来？她们是怎么度过每一天的？我真的不知道呀。哎我脑子好乱。 https://t.co/eFvkuQFBMj"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124807670763004295",
+        "created_at": "2026-11-23T10:10:00.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:10:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124807670763004295"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SnowfairySerin…",
+              "end": 127,
+              "expanded_url": "https://twitter.com/SnowfairySerina/status/2124725204806934699",
+              "start": 104,
+              "url": "https://t.co/eFvkuQFBMj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124807670763004295",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124725204806934699",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "更多的情况是4️⃣了也没人关注……身边至少有三四个这样的例子了，提笔想写纪念的文字投稿给秋叶，但是我作为朋友也对她们的生平也几乎一无所知。她们从哪里来？她们是怎么度过每一天的？我真的不知道呀。哎我脑子好乱。 https://t.co/eFvkuQFBMj"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1869440990970556416",
+        "conversation_id": "2124725204806934699",
+        "created_at": "2026-11-23T04:42:18.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:42:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124725204806934699"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124725204806934699",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 3819,
+          "like_count": 122,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "“我们跨都是编程高手，大厂员工”\n不是的怎么办，死掉吗？死了才有人关注吗？真可怜啊。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124807670763004295",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2640,
+          "following_count": 1184,
+          "like_count": 4855,
+          "listed_count": 3,
+          "media_count": 540,
+          "tweet_count": 2608
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-18T17:54:48.000Z",
+        "description": "请给我一份$1000-1500的远程工作 我不想乞讨 谢谢",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sites.google.com/view/snowfairy…",
+                "end": 23,
+                "expanded_url": "https://sites.google.com/view/snowfairygiftshop1026/",
+                "start": 0,
+                "url": "https://t.co/0pMrgaWnai"
+              }
+            ]
+          }
+        },
+        "id": "1869440990970556416",
+        "is_identity_verified": false,
+        "location": "珠宝盒星系 千载云屏“我想回星空去”",
+        "most_recent_tweet_id": "2124805323823218858",
+        "name": "永不炒作 永不乞讨 永不屈服",
+        "pinned_tweet_id": "2124745666404491411",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1869440990970556416/1789746510",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124541639498620928/qIrhwufh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1336,
+          "following_count": 1346,
+          "like_count": 5235,
+          "listed_count": 7,
+          "media_count": 995,
+          "tweet_count": 7716
+        },
+        "url": "https://t.co/0pMrgaWnai",
+        "username": "SnowfairySerina",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

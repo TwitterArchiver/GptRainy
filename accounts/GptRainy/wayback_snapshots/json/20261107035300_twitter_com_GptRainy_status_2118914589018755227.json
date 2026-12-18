@@ -1,0 +1,189 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118899376714305536"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2118914589018755227",
+    "created_at": "2026-11-07T03:53:00.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T04:53:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118914589018755227"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/cxFHRWX4la",
+          "end": 53,
+          "expanded_url": "https://x.com/GptRainy/status/2118914589018755227/photo/1",
+          "media_key": "3_2118899376714305536",
+          "start": 30,
+          "url": "https://t.co/cxFHRWX4la"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118914589018755227",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118899376714305536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "宝宝你是一个显化吸金磁铁a9大小姐超强体感捏骨万人迷大女主 https://t.co/cxFHRWX4la"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 582,
+        "media_key": "3_2118899376714305536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWfXwbfaUAAGeo4.png",
+        "width": 522
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118899376714305536"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2118914589018755227",
+        "created_at": "2026-11-07T03:53:00.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T04:53:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118914589018755227"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cxFHRWX4la",
+              "end": 53,
+              "expanded_url": "https://x.com/GptRainy/status/2118914589018755227/photo/1",
+              "media_key": "3_2118899376714305536",
+              "start": 30,
+              "url": "https://t.co/cxFHRWX4la"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118914589018755227",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118899376714305536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "宝宝你是一个显化吸金磁铁a9大小姐超强体感捏骨万人迷大女主 https://t.co/cxFHRWX4la"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2118914589018755227",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2378,
+          "following_count": 1046,
+          "like_count": 4049,
+          "listed_count": 0,
+          "media_count": 496,
+          "tweet_count": 2213
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

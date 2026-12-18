@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131306432545046528",
+        "3_2131306457610272768"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2131306498534072591",
+    "created_at": "2026-12-11T08:34:01.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T09:34:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131306498534072591"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/MYf27vBObj",
+          "end": 54,
+          "expanded_url": "https://x.com/GptRainy/status/2131306498534072591/photo/1",
+          "media_key": "3_2131306432545046528",
+          "start": 31,
+          "url": "https://t.co/MYf27vBObj"
+        },
+        {
+          "display_url": "pic.x.com/MYf27vBObj",
+          "end": 54,
+          "expanded_url": "https://x.com/GptRainy/status/2131306498534072591/photo/2",
+          "media_key": "3_2131306457610272768",
+          "start": 31,
+          "url": "https://t.co/MYf27vBObj"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 78,
+          "expanded_url": "https://twitter.com/GptRainy/status/2131064453504627195",
+          "start": 55,
+          "url": "https://t.co/IzyWfkgNo7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131306498534072591",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131306432545046528"
+      },
+      {
+        "media_key": "3_2131306457610272768"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131064453504627195",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Neon。虽然这明显是面对特定任务雕花，但是还真的有用。。。 https://t.co/MYf27vBObj https://t.co/IzyWfkgNo7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1040,
+        "media_key": "3_2131306432545046528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZPr6INaQAACGTn.jpg",
+        "width": 1870
+      },
+      {
+        "height": 482,
+        "media_key": "3_2131306457610272768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZPr7llbQAADbES.jpg",
+        "width": 1764
+      },
+      {
+        "height": 676,
+        "media_key": "3_2131064409137299456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZMPygwbQAAL7Vs.jpg",
+        "width": 1142
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131306432545046528",
+            "3_2131306457610272768"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2131306498534072591",
+        "created_at": "2026-12-11T08:34:01.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T09:34:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131306498534072591"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MYf27vBObj",
+              "end": 54,
+              "expanded_url": "https://x.com/GptRainy/status/2131306498534072591/photo/1",
+              "media_key": "3_2131306432545046528",
+              "start": 31,
+              "url": "https://t.co/MYf27vBObj"
+            },
+            {
+              "display_url": "pic.x.com/MYf27vBObj",
+              "end": 54,
+              "expanded_url": "https://x.com/GptRainy/status/2131306498534072591/photo/2",
+              "media_key": "3_2131306457610272768",
+              "start": 31,
+              "url": "https://t.co/MYf27vBObj"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/GptRainy/status/2131064453504627195",
+              "start": 55,
+              "url": "https://t.co/IzyWfkgNo7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131306498534072591",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131306432545046528"
+          },
+          {
+            "media_key": "3_2131306457610272768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131064453504627195",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Neon。虽然这明显是面对特定任务雕花，但是还真的有用。。。 https://t.co/MYf27vBObj https://t.co/IzyWfkgNo7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131064409137299456"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2131064453504627195",
+        "created_at": "2026-12-10T16:32:13.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T17:32:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131064453504627195"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2NhSpH7Xzo",
+              "end": 42,
+              "expanded_url": "https://x.com/GptRainy/status/2131064453504627195/photo/1",
+              "media_key": "3_2131064409137299456",
+              "start": 19,
+              "url": "https://t.co/2NhSpH7Xzo"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 66,
+              "expanded_url": "https://twitter.com/GptRainy/status/2131029250388156667",
+              "start": 43,
+              "url": "https://t.co/MD8hFTK027"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131064453504627195",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131064409137299456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 634,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131029250388156667",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "没有Neon前我简直是在乱写代码。。 https://t.co/2NhSpH7Xzo https://t.co/MD8hFTK027"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2131306498534072591",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3209,
+          "following_count": 1326,
+          "like_count": 5637,
+          "listed_count": 5,
+          "media_count": 601,
+          "tweet_count": 3027
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

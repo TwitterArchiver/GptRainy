@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2111759428122980608",
+    "created_at": "2026-10-18T10:00:56.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T11:00:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111759428122980608"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1539352781378801667",
+          "start": 3,
+          "username": "bolivyalibaykus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111759428122980608",
+    "lang": "tr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 131
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111491984313503907",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bolivyalibaykus: Bu arada Paris isyan için en zor şehirlerden biri. Şehrin yapısı çember ablukayı inanılmaz kolay kılıyor. Kolluk içerd…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 728,
+        "media_key": "3_2111491972288380928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2GwvpWgAAeMco.jpg",
+        "width": 753
+      },
+      {
+        "height": 586,
+        "media_key": "3_2111491979213225984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2GxJcXQAAT4EP.jpg",
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2111759428122980608",
+        "created_at": "2026-10-18T10:00:56.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:00:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111759428122980608"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1539352781378801667",
+              "start": 3,
+              "username": "bolivyalibaykus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111759428122980608",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 131
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111491984313503907",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bolivyalibaykus: Bu arada Paris isyan için en zor şehirlerden biri. Şehrin yapısı çember ablukayı inanılmaz kolay kılıyor. Kolluk içerd…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111491972288380928",
+            "3_2111491979213225984"
+          ]
+        },
+        "author_id": "1539352781378801667",
+        "conversation_id": "2111491984313503907",
+        "created_at": "2026-10-17T16:18:13.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:18:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111491984313503907"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JSoAIdOtDp",
+              "end": 298,
+              "expanded_url": "https://x.com/bolivyalibaykus/status/2111491984313503907/photo/1",
+              "media_key": "3_2111491972288380928",
+              "start": 275,
+              "url": "https://t.co/JSoAIdOtDp"
+            },
+            {
+              "display_url": "pic.x.com/JSoAIdOtDp",
+              "end": 298,
+              "expanded_url": "https://x.com/bolivyalibaykus/status/2111491984313503907/photo/1",
+              "media_key": "3_2111491979213225984",
+              "start": 275,
+              "url": "https://t.co/JSoAIdOtDp"
+            },
+            {
+              "display_url": "x.com/orkunpomme/sta…",
+              "end": 322,
+              "expanded_url": "https://twitter.com/orkunpomme/status/2111386475841421584",
+              "start": 299,
+              "url": "https://t.co/Ow7UZvS1BF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111491984313503907",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "3_2111491972288380928"
+          },
+          {
+            "media_key": "3_2111491979213225984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 316,
+          "impression_count": 85505,
+          "like_count": 2077,
+          "quote_count": 9,
+          "reply_count": 18,
+          "retweet_count": 131
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111386475841421584",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Bu arada Paris isyan için en zor şehirlerden biri. Şehrin yapısı çember ablukayı inanılmaz kolay kılıyor. Kolluk içerde yaşayan halkı şehri doğal olarak sarmalayan yolların çıkışını tutarak rahatlıkla sıkıştırabilir. Komün deneyiminden sonra bilinçli bir karardı bu planlama https://t.co/JSoAIdOtDp https://t.co/Ow7UZvS1BF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2111759428122980608",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2109512586853232646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1775,
+          "following_count": 916,
+          "like_count": 3240,
+          "listed_count": 0,
+          "media_count": 417,
+          "tweet_count": 1731
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-21T21:01:28.000Z",
+        "description": "sevgilim ve fabrikalar için ölürüm",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "imamogluheryerde.net",
+                "end": 23,
+                "expanded_url": "https://imamogluheryerde.net/",
+                "start": 0,
+                "url": "https://t.co/xkkpefeNTb"
+              }
+            ]
+          }
+        },
+        "id": "1539352781378801667",
+        "is_identity_verified": false,
+        "location": "twin peaks",
+        "most_recent_tweet_id": "2111758399817805893",
+        "name": "Kruger",
+        "pinned_tweet_id": "1955023099662876840",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1539352781378801667/1761474008",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1954144923344572416/_VFaYS24_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 445,
+          "following_count": 182,
+          "like_count": 29709,
+          "listed_count": 0,
+          "media_count": 1030,
+          "tweet_count": 14510
+        },
+        "url": "https://t.co/xkkpefeNTb",
+        "username": "bolivyalibaykus",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

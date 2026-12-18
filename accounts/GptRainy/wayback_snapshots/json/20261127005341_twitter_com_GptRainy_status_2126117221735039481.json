@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2125973101905404355",
+    "created_at": "2026-11-27T00:53:41.000Z",
+    "display_text_range": [
+      24,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T01:53:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126117221735039481"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1688015387663949824",
+          "start": 0,
+          "username": "TOWinZH_CN"
+        },
+        {
+          "end": 23,
+          "id": "2077079693468356608",
+          "start": 12,
+          "username": "Joinback81"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126117221735039481",
+    "in_reply_to_user_id": "1688015387663949824",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126042835162112336",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TOWinZH_CN @Joinback81 阶级吗。你眼中的阶级大概是什么样的。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2125973101905404355",
+        "created_at": "2026-11-27T00:53:41.000Z",
+        "display_text_range": [
+          24,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T01:53:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126117221735039481"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1688015387663949824",
+              "start": 0,
+              "username": "TOWinZH_CN"
+            },
+            {
+              "end": 23,
+              "id": "2077079693468356608",
+              "start": 12,
+              "username": "Joinback81"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126117221735039481",
+        "in_reply_to_user_id": "1688015387663949824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126042835162112336",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TOWinZH_CN @Joinback81 阶级吗。你眼中的阶级大概是什么样的。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1688015387663949824",
+        "conversation_id": "2125973101905404355",
+        "created_at": "2026-11-26T19:58:06.000Z",
+        "display_text_range": [
+          22,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:58:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126042835162112336"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054196065172344832",
+              "start": 0,
+              "username": "GptRainy"
+            },
+            {
+              "end": 21,
+              "id": "2077079693468356608",
+              "start": 10,
+              "username": "Joinback81"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126042835162112336",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126026446850404545",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GptRainy @Joinback81 没那么有钱就是原本的问题，有点钱但是不足以跨越阶级，就几乎没法走优纪主义的路线，那接下来的只有和tyw一样去害人（摊手）要得到注意要么就是黑红也是红，要么就是真有本事，后者我不好说但是前者真的有相当多的实践"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2126117221735039481",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2124477561510265103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2680,
+          "following_count": 1204,
+          "like_count": 5159,
+          "listed_count": 4,
+          "media_count": 551,
+          "tweet_count": 2717
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-06T02:33:34.000Z",
+        "description": "某19INFP/双相情感障碍/休学中/自学各种东西中/日常推~/计算机领域笨蛋大猫咪/不可以鉴证/缺觉但睡不着ing",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.towdesite.top",
+                "end": 23,
+                "expanded_url": "https://blog.towdesite.top/",
+                "start": 0,
+                "url": "https://t.co/8qsI49I7s3"
+              }
+            ]
+          }
+        },
+        "id": "1688015387663949824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126110606205866474",
+        "name": "TOW",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1688015387663949824/1739722285",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1906937186551058432/aIBGuDqU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114,
+          "following_count": 315,
+          "like_count": 3844,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1072
+        },
+        "url": "https://t.co/8qsI49I7s3",
+        "username": "TOWinZH_CN",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T17:18:07.000Z",
+        "description": "",
+        "id": "2077079693468356608",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126113779935334574",
+        "name": "Join back",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077080498401386496/lv9z6STi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 28,
+          "like_count": 124,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 507
+        },
+        "url": "",
+        "username": "Joinback81",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

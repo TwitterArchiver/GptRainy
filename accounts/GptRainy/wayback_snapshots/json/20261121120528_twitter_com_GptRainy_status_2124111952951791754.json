@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124108516160090438",
+    "created_at": "2026-11-21T12:05:28.000Z",
+    "display_text_range": [
+      15,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T13:05:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124111952951791754"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2114973531176112128",
+          "start": 0,
+          "username": "Yuki1161_pcpy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124111952951791754",
+    "in_reply_to_user_id": "2114973531176112128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124108516160090438",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_pcpy 不要用硝苯地平，硝苯地平太容易低血压了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3528,
+        "media_key": "3_2124108502654410752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpZbd0aYAAHLqY.jpg",
+        "width": 3528
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124108516160090438",
+        "created_at": "2026-11-21T12:05:28.000Z",
+        "display_text_range": [
+          15,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:05:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124111952951791754"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2114973531176112128",
+              "start": 0,
+              "username": "Yuki1161_pcpy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124111952951791754",
+        "in_reply_to_user_id": "2114973531176112128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124108516160090438",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_pcpy 不要用硝苯地平，硝苯地平太容易低血压了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124108502654410752"
+          ]
+        },
+        "author_id": "2114973531176112128",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124108516160090438",
+        "created_at": "2026-11-21T11:51:48.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:51:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124108516160090438"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lLGrICfAUI",
+              "end": 38,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2124108516160090438/photo/1",
+              "media_key": "3_2124108502654410752",
+              "start": 15,
+              "url": "https://t.co/lLGrICfAUI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124108516160090438",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124108502654410752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "硝苯地平和普萘洛尔有没有说法 https://t.co/lLGrICfAUI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124111952951791754",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2631,
+          "following_count": 1186,
+          "like_count": 4764,
+          "listed_count": 3,
+          "media_count": 535,
+          "tweet_count": 2563
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n岐哥10世/唯一 @Cecey33\n🐱💊🔪🩸📷/混乱中立/欢迎探讨",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "Cecey33"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/RSnRV8boVj"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2124108516160090438",
+        "name": "岐哥¹⁰#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1794128113",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119461316771688448/0e8ISQeT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 236,
+          "like_count": 60,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 110
+        },
+        "url": "https://t.co/RSnRV8boVj",
+        "username": "Yuki1161_pcpy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

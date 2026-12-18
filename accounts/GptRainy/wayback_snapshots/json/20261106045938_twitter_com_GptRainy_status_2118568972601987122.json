@@ -1,0 +1,717 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "US Governor of Texas, Greg Abbott",
+          "id": "998665458063560704",
+          "name": "Greg Abbott"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1491415810367098880",
+          "name": "Texas gubernatorial election, 2022"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "US Governor of Texas, Greg Abbott",
+          "id": "998665458063560704",
+          "name": "Greg Abbott"
+        }
+      },
+      {
+        "domain": {
+          "description": "",
+          "id": "38",
+          "name": "Political Race"
+        },
+        "entity": {
+          "id": "1491415810367098880",
+          "name": "Texas gubernatorial election, 2022"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "US Governor of Texas, Greg Abbott",
+          "id": "998665458063560704",
+          "name": "Greg Abbott"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1488973753274929152",
+          "name": "Political events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1518940645343125504",
+          "name": "United States political events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1526278121527205889",
+          "name": "2022 United States midterm elections"
+        }
+      },
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "Texas",
+          "id": "855432197297192961",
+          "name": "Texas"
+        }
+      }
+    ],
+    "conversation_id": "2118568972601987122",
+    "created_at": "2026-11-06T04:59:38.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T05:59:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118568972601987122"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/brianeharrison…",
+          "end": 80,
+          "expanded_url": "https://twitter.com/brianeharrison/status/2118030133567357108",
+          "start": 57,
+          "url": "https://t.co/XvoIIwhzZ9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118568972601987122",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118030133567357108",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "“如果不采取行动，希诺霍萨州长将继承独裁者的权力。”\n\n🥹共和党徒的心里话，有个运营账号的实习生要被开除了www https://t.co/XvoIIwhzZ9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1889,
+        "media_key": "3_2118026497428516865",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS94KwXcAEfPmU.jpg",
+        "width": 1449
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Governor of Texas, Greg Abbott",
+              "id": "998665458063560704",
+              "name": "Greg Abbott"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1491415810367098880",
+              "name": "Texas gubernatorial election, 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Governor of Texas, Greg Abbott",
+              "id": "998665458063560704",
+              "name": "Greg Abbott"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "38",
+              "name": "Political Race"
+            },
+            "entity": {
+              "id": "1491415810367098880",
+              "name": "Texas gubernatorial election, 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Governor of Texas, Greg Abbott",
+              "id": "998665458063560704",
+              "name": "Greg Abbott"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1488973753274929152",
+              "name": "Political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518940645343125504",
+              "name": "United States political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1526278121527205889",
+              "name": "2022 United States midterm elections"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2118568972601987122",
+        "created_at": "2026-11-06T04:59:38.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T05:59:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118568972601987122"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/brianeharrison…",
+              "end": 80,
+              "expanded_url": "https://twitter.com/brianeharrison/status/2118030133567357108",
+              "start": 57,
+              "url": "https://t.co/XvoIIwhzZ9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118568972601987122",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118030133567357108",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“如果不采取行动，希诺霍萨州长将继承独裁者的权力。”\n\n🥹共和党徒的心里话，有个运营账号的实习生要被开除了www https://t.co/XvoIIwhzZ9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118026497428516865"
+          ]
+        },
+        "author_id": "62678998",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Governor of Texas, Greg Abbott",
+              "id": "998665458063560704",
+              "name": "Greg Abbott"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1491415810367098880",
+              "name": "Texas gubernatorial election, 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Governor of Texas, Greg Abbott",
+              "id": "998665458063560704",
+              "name": "Greg Abbott"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "38",
+              "name": "Political Race"
+            },
+            "entity": {
+              "id": "1491415810367098880",
+              "name": "Texas gubernatorial election, 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Governor of Texas, Greg Abbott",
+              "id": "998665458063560704",
+              "name": "Greg Abbott"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1488973753274929152",
+              "name": "Political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518940645343125504",
+              "name": "United States political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1526278121527205889",
+              "name": "2022 United States midterm elections"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Texas",
+              "id": "855432197297192961",
+              "name": "Texas"
+            }
+          }
+        ],
+        "conversation_id": "2118030133567357108",
+        "created_at": "2026-11-04T17:18:29.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:18:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118030133567357108"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/T3DINhlLZa",
+              "end": 298,
+              "expanded_url": "https://x.com/brianeharrison/status/2118030133567357108/photo/1",
+              "media_key": "3_2118026497428516865",
+              "start": 275,
+              "url": "https://t.co/T3DINhlLZa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118030133567357108",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118026497428516865"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 2352,
+                "id": "90651198",
+                "start": 2338,
+                "username": "GregAbbott_TX"
+              }
+            ]
+          },
+          "text": "🚨 I call on Gov. Abbott to IMMEDIATELY convene a special session to REIN IN EXECUTIVE EMERGENCY POWERS… before Gina Hinojosa is sworn in!\n\nRepublicans lost last night, but Democrats were not sworn in.\n\nWe still have total power in Texas, and we must act like it by using the remaining ten weeks to restore separation of powers and limit the emergency powers that Governor-Elect Hinojosa is set to inherit, which would allow her to destroy liberty in Texas by executive fiat.\n\nI’ve warned since I was first elected that NO governor, Republican or Democrat, should have unchecked emergency powers!\n\nNow that Texas has elected a Democrat Governor, the urgency is undeniable… and inaction is intolerable.\n\nWithout action, Governor Hinojosa will inherit the powers of a DICTATOR.\n\nDue to the absurd (and almost certainly unconstitutional) Texas emergency powers laws, Gov. Hinojosa will literally have the power to modify laws, ignore laws, or create and enforce laws – including criminal laws – on a whim!\n\nToday is a day for ACTION, and bold leadership.\n\nThe Texas Legislature must immediately pass, and Governor Abbott must sign, legislation like HB911, which I filed in 2022 and warned at the time, that “Never ending emergency powers are antithetical to representative government and render people powerless.  Legislative bodies allowing a single executive branch official to both write and enforce laws is the biggest threat to our constitutional system of divided government and should be opposed irrespective of which political party runs the executive branch.”\n\nMy legislation would protect liberty from executive fiat by, among other things, taking the following actions:\n\n1. Prohibit the Governor from suspending or modifying statutes\n\n2. Sunset emergency orders in 30 days if the legislature does not ratify the order\n\n3. Prohibit the governor from reissuing emergency orders that expired or the legislature rejected\n\n4. Require emergency orders to be narrowly tailored\n\n5. Subject emergency orders to expedited judicial review\n\nWe have TEN WEEKS LEFT to protect Texas from near total Democrat rule.\n\nI encourage every elected Republican in Texas to join my demand for Gov. Abbott to call a special session.\n\nThe future of liberty in America is literally on the line in Texas, and Texans deserve leadership that acts accordingly.\n\n@GregAbbott_TX"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2918,
+          "impression_count": 3835221,
+          "like_count": 23151,
+          "quote_count": 1911,
+          "reply_count": 10949,
+          "retweet_count": 7297
+        },
+        "reply_settings": "everyone",
+        "text": "🚨 I call on Gov. Abbott to IMMEDIATELY convene a special session to REIN IN EXECUTIVE EMERGENCY POWERS… before Gina Hinojosa is sworn in!\n\nRepublicans lost last night, but Democrats were not sworn in.\n\nWe still have total power in Texas, and we must act like it by using the https://t.co/T3DINhlLZa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2118568972601987122",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2304,
+          "following_count": 1054,
+          "like_count": 3984,
+          "listed_count": 0,
+          "media_count": 490,
+          "tweet_count": 2183
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-08-04T01:23:40.000Z",
+        "description": "Texas State Rep (#HD10). Native Texan. Aggie. Husband. Father of 4. Former small biz owner, HHS Chief of Staff. Trump and Bush Admins. Believer in freedom.",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 22,
+                "start": 17,
+                "tag": "HD10"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "secure.anedot.com/texans-for-bri…",
+                "end": 23,
+                "expanded_url": "https://secure.anedot.com/texans-for-brian-harrison/donatetoday",
+                "start": 0,
+                "url": "https://t.co/XWsXavd2cn"
+              }
+            ]
+          }
+        },
+        "id": "62678998",
+        "is_identity_verified": false,
+        "location": "Ellis County, TX",
+        "most_recent_tweet_id": "2118568459797934237",
+        "name": "Brian Harrison",
+        "pinned_tweet_id": "2118337766140395525",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/62678998/1763403720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1688026723198062592/VQT8__JU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 95798,
+          "following_count": 1151,
+          "like_count": 44225,
+          "listed_count": 390,
+          "media_count": 3655,
+          "tweet_count": 32358
+        },
+        "url": "https://t.co/XWsXavd2cn",
+        "username": "brianeharrison",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

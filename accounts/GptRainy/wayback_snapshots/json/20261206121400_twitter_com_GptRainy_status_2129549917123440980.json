@@ -1,0 +1,609 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "card_uri": "https://t.co/Sqev9CSFiV",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1139229087682068480",
+          "name": "Tether cryptocurrency"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cryptocurrency",
+          "id": "913142676819648512",
+          "name": "Cryptocurrencies"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1139229087682068480",
+          "name": "Tether cryptocurrency"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1484181943616884743",
+          "name": "Cryptocoins"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cryptocurrency",
+          "id": "1492162686204854274",
+          "name": "Digital assets & cryptocurrency"
+        }
+      }
+    ],
+    "conversation_id": "2129549917123440980",
+    "created_at": "2026-12-06T12:14:00.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T13:14:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129549917123440980"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1577362467419611137",
+          "start": 3,
+          "username": "Retepa8964"
+        },
+        {
+          "end": 31,
+          "id": "2089043278486450176",
+          "start": 19,
+          "username": "evilcat1738"
+        }
+      ],
+      "urls": [
+        {
+          "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+          "display_url": "x.com/i/chat/group_j…",
+          "end": 100,
+          "expanded_url": "https://x.com/i/chat/group_join/g2121225875308138940/7D4Tr0aPta",
+          "images": [
+            {
+              "height": 1260,
+              "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=orig",
+              "width": 2400
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 77,
+          "status": 200,
+          "title": "X. It’s what’s happening",
+          "unwound_url": "https://x.com/",
+          "url": "https://t.co/Sqev9CSFiV"
+        },
+        {
+          "display_url": "x.com/i/status/21279…",
+          "end": 124,
+          "expanded_url": "https://twitter.com/i/status/2127952980045599117",
+          "start": 101,
+          "url": "https://t.co/OuGfbE9M1J"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129549917123440980",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127952980045599117",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "开奖：@Retepa8964 2t🌵 @evilcat1738 2t🌵\n\n🥰没有抽中的宝宝也不要灰心哦，可以私信我或点击下面链接加入群组获取平价iso\n\nhttps://t.co/Sqev9CSFiV https://t.co/OuGfbE9M1J"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "card_uri": "https://t.co/Sqev9CSFiV",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1139229087682068480",
+              "name": "Tether cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1139229087682068480",
+              "name": "Tether cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1484181943616884743",
+              "name": "Cryptocoins"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "1492162686204854274",
+              "name": "Digital assets & cryptocurrency"
+            }
+          }
+        ],
+        "conversation_id": "2129549917123440980",
+        "created_at": "2026-12-06T12:14:00.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T13:14:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129549917123440980"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1577362467419611137",
+              "start": 3,
+              "username": "Retepa8964"
+            },
+            {
+              "end": 31,
+              "id": "2089043278486450176",
+              "start": 19,
+              "username": "evilcat1738"
+            }
+          ],
+          "urls": [
+            {
+              "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+              "display_url": "x.com/i/chat/group_j…",
+              "end": 100,
+              "expanded_url": "https://x.com/i/chat/group_join/g2121225875308138940/7D4Tr0aPta",
+              "images": [
+                {
+                  "height": 1260,
+                  "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=orig",
+                  "width": 2400
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 77,
+              "status": 200,
+              "title": "X. It’s what’s happening",
+              "unwound_url": "https://x.com/",
+              "url": "https://t.co/Sqev9CSFiV"
+            },
+            {
+              "display_url": "x.com/i/status/21279…",
+              "end": 124,
+              "expanded_url": "https://twitter.com/i/status/2127952980045599117",
+              "start": 101,
+              "url": "https://t.co/OuGfbE9M1J"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129549917123440980",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127952980045599117",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "开奖：@Retepa8964 2t🌵 @evilcat1738 2t🌵\n\n🥰没有抽中的宝宝也不要灰心哦，可以私信我或点击下面链接加入群组获取平价iso\n\nhttps://t.co/Sqev9CSFiV https://t.co/OuGfbE9M1J"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "card_uri": "https://t.co/Sqev9CSFiV",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1139229087682068480",
+              "name": "Tether cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1139229087682068480",
+              "name": "Tether cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1484181943616884743",
+              "name": "Cryptocoins"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "1492162686204854274",
+              "name": "Digital assets & cryptocurrency"
+            }
+          }
+        ],
+        "conversation_id": "2127952980045599117",
+        "created_at": "2026-12-02T02:28:20.000Z",
+        "display_text_range": [
+          0,
+          183
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T03:22:09.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127951423661109747",
+          "2127952980045599117"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+              "display_url": "x.com/i/chat/group_j…",
+              "end": 183,
+              "expanded_url": "https://x.com/i/chat/group_join/g2121225875308138940/7D4Tr0aPta",
+              "images": [
+                {
+                  "height": 1260,
+                  "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=orig",
+                  "width": 2400
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 160,
+              "status": 200,
+              "title": "X. It’s what’s happening",
+              "unwound_url": "https://x.com/",
+              "url": "https://t.co/Sqev9CSFiV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127952980045599117",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 13200,
+          "like_count": 147,
+          "quote_count": 8,
+          "reply_count": 83,
+          "retweet_count": 155
+        },
+        "reply_settings": "everyone",
+        "text": "🎁转发抽4t🌵，12/7开奖哦\n\nisoproscaline（即通称仙人掌🌵）大降价（12.2日）！\n每t为60mg，55r/8u（USDT）/2t，28r/4u/1t！有u的，优先用usdt付款呀。需要的直接在群里发自己需要多少或者私信我\n\n（1161和普瑞不再售卖，未来也不会再补货，目前只有iso，求转发……🥺\n\nhttps://t.co/Sqev9CSFiV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2129549917123440980",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3074,
+          "following_count": 1311,
+          "like_count": 5557,
+          "listed_count": 5,
+          "media_count": 579,
+          "tweet_count": 2954
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-04T18:18:25.000Z",
+        "description": "＝阿瓜｜pc街机😻/都市传说/文史哲艺爱好者/生理女友好一切/后现代/神必学游客/oder/精分/数字游民?/查成分互fo 等待戈多@1212s1212bs1242\n👁你們怎麼辦，只有天知道。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 66,
+                "username": "1212s1212bs1242"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+6qXKXLmztmUwZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+6qXKXLmztmUwZTVl",
+                "start": 0,
+                "url": "https://t.co/5HTUylHRvt"
+              }
+            ]
+          }
+        },
+        "id": "1577362467419611137",
+        "is_identity_verified": false,
+        "location": "众神死亡的荒原",
+        "most_recent_tweet_id": "2129538008424894542",
+        "name": "無機質水樂",
+        "pinned_tweet_id": "2008084757700395499",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1577362467419611137/1756231334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101293744683425792/WHovGnkv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1038,
+          "following_count": 1249,
+          "like_count": 36438,
+          "listed_count": 1,
+          "media_count": 304,
+          "tweet_count": 3637
+        },
+        "url": "https://t.co/5HTUylHRvt",
+        "username": "Retepa8964",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T17:36:35.000Z",
+        "description": "#泛性恋#od蛆💊#外烟售卖#一个啥子#电子烟售卖💊物购买可找我#尼古丁重度依赖🚬#穷逼#双相#欢迎fo\n（喜欢玉米片和pr）\n哪天不说话就是号封了要不然是被抓回精神病院了或者死了\n❗️❗️❗️电子烟48小时之内发❗️❗️❗️\n 无价之宝👉黏黏👈千金不换",
+        "id": "2089043278486450176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128890947106963842",
+        "name": "ʚᜊ✞ Devilcat ✞ᜊɞ ⁺",
+        "pinned_tweet_id": "2117152257678639237",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089043278486450176/1793283363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712980916457472/E3Pk0Wm7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 288,
+          "following_count": 267,
+          "like_count": 1033,
+          "listed_count": 3,
+          "media_count": 86,
+          "tweet_count": 569
+        },
+        "url": "",
+        "username": "evilcat1738",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

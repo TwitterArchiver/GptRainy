@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2114565133011960141",
+    "created_at": "2026-10-26T03:49:49.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T04:49:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114565133011960141"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fcknghost_/sta…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/fcknghost_/status/2114522352696578177",
+          "start": 14,
+          "url": "https://t.co/e9OT2KqWd7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114565133011960141",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114522352696578177",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "巴西网友的幽默感我是佩服的 https://t.co/e9OT2KqWd7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 360,
+        "media_key": "3_2114522341241733121",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhK3btXQAEImr6.jpg",
+        "width": 359
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2114565133011960141",
+        "created_at": "2026-10-26T03:49:49.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T04:49:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114565133011960141"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fcknghost_/sta…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/fcknghost_/status/2114522352696578177",
+              "start": 14,
+              "url": "https://t.co/e9OT2KqWd7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114565133011960141",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114522352696578177",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "巴西网友的幽默感我是佩服的 https://t.co/e9OT2KqWd7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114522341241733121"
+          ]
+        },
+        "author_id": "55415386",
+        "conversation_id": "2114510338972439014",
+        "created_at": "2026-10-26T00:59:49.000Z",
+        "display_text_range": [
+          10,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T01:59:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114522352696578177"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1256352543082516481",
+              "start": 0,
+              "username": "joaosenzi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XcrRZ1KGyg",
+              "end": 34,
+              "expanded_url": "https://x.com/fcknghost_/status/2114522352696578177/photo/1",
+              "media_key": "3_2114522341241733121",
+              "start": 11,
+              "url": "https://t.co/XcrRZ1KGyg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114522352696578177",
+        "in_reply_to_user_id": "1256352543082516481",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2114522341241733121"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 79417,
+          "like_count": 1468,
+          "quote_count": 12,
+          "reply_count": 12,
+          "retweet_count": 135
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114510338972439014",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@joaosenzi https://t.co/XcrRZ1KGyg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2114565133011960141",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2069,
+          "following_count": 980,
+          "like_count": 3548,
+          "listed_count": 0,
+          "media_count": 440,
+          "tweet_count": 1897
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-07-10T00:35:57.000Z",
+        "description": "90’s pop punk emo kid, torcedora da vivo keyd stars 💜 || casada com a @drohga_samantha, que é low profile || ♿️ 🏳️‍🌈 |-/",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 70,
+                "username": "drohga_samantha"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/_gabsvicente",
+                "end": 23,
+                "expanded_url": "http://instagram.com/_gabsvicente",
+                "start": 0,
+                "url": "https://t.co/N6eAHW7Bea"
+              }
+            ]
+          }
+        },
+        "id": "55415386",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114526641619878365",
+        "name": "VKS bibs 🌟 • |-/",
+        "pinned_tweet_id": "1115592315634982913",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/55415386/1782251551",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101474176619933696/hl9DgHzJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 793,
+          "following_count": 615,
+          "like_count": 67707,
+          "listed_count": 8,
+          "media_count": 4438,
+          "tweet_count": 133356
+        },
+        "url": "https://t.co/N6eAHW7Bea",
+        "username": "fcknghost_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-01T22:39:32.000Z",
+        "description": "Advogado de Influenciadores, Streamers e Youtubers - Direito Digital e Proteção de Dados - Ex-secretário geral de comissão LGBT da OAB/CE\n\n日本語の学生です。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/joaosenzi",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/joaosenzi",
+                "start": 0,
+                "url": "https://t.co/1IHBEKObz5"
+              }
+            ]
+          }
+        },
+        "id": "1256352543082516481",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2114555570522845452",
+        "name": "João de Senzi",
+        "pinned_tweet_id": "2012593634948833341",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1256352543082516481/1703902196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1703479637014155264/XXtMC9Iz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 68567,
+          "following_count": 1995,
+          "like_count": 11035,
+          "listed_count": 35,
+          "media_count": 1282,
+          "tweet_count": 11515
+        },
+        "url": "https://t.co/1IHBEKObz5",
+        "username": "joaosenzi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

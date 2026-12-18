@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2129046767085998439",
+    "created_at": "2026-12-05T02:54:39.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T03:54:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129046767085998439"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Sayuki_Inoue/s…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/Sayuki_Inoue/status/2129027278579650793",
+          "start": 11,
+          "url": "https://t.co/MUpUTZxj2P"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129046767085998439",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129027278579650793",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "什么跨圈自己的巴菲特 https://t.co/MUpUTZxj2P"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2129046767085998439",
+        "created_at": "2026-12-05T02:54:39.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T03:54:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129046767085998439"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Sayuki_Inoue/s…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/Sayuki_Inoue/status/2129027278579650793",
+              "start": 11,
+              "url": "https://t.co/MUpUTZxj2P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129046767085998439",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129027278579650793",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "什么跨圈自己的巴菲特 https://t.co/MUpUTZxj2P"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1940622242381262848",
+        "conversation_id": "2129027278579650793",
+        "created_at": "2026-12-05T01:37:13.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T02:37:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129027278579650793"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129027278579650793",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 404,
+          "like_count": 5,
+          "quote_count": 3,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "等一下，我突然意识到一件事，如果唐飞虎（小岛）给潘佳彤（寒涟漪）捐款5000，潘佳彤购买价值约四千三百块的苹果全家桶送给唐飞虎，这不叫唐飞虎事实上只捐了几百块还要潘佳彤仅退款五千块，这叫潘佳彤挪用了成千上万级别的救助经费来维护私人社交关系。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2129046767085998439",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3057,
+          "following_count": 1305,
+          "like_count": 5505,
+          "listed_count": 5,
+          "media_count": 576,
+          "tweet_count": 2924
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-03T04:03:08.000Z",
+        "description": "为什么有很多中产阶层明明那么普通却那么有自信？|可爱的妹妹蘑菇@loveforeversfy @Simone_Luxem @SS7D_0015|王豪豪同志 @tapeIXUS1979 永垂不朽",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 31,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 60,
+                "start": 47,
+                "username": "Simone_Luxem"
+              },
+              {
+                "end": 71,
+                "start": 61,
+                "username": "SS7D_0015"
+              },
+              {
+                "end": 91,
+                "start": 78,
+                "username": "tapeIXUS1979"
+              }
+            ]
+          }
+        },
+        "id": "1940622242381262848",
+        "is_identity_verified": false,
+        "location": "Shenzhen, China",
+        "most_recent_tweet_id": "2129046003986874819",
+        "name": "井上 彩結樹 Inoue Sayuki",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102307912102432768/mZG2qdSI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 264,
+          "following_count": 198,
+          "like_count": 148,
+          "listed_count": 1,
+          "media_count": 93,
+          "tweet_count": 2833
+        },
+        "url": "",
+        "username": "Sayuki_Inoue",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

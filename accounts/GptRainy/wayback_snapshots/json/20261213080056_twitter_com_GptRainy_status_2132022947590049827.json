@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Anime/Game ",
+          "id": "1138508942156345344",
+          "name": "Anime & game music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      }
+    ],
+    "conversation_id": "2132022947590049827",
+    "created_at": "2026-12-13T08:00:56.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T09:00:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132022947590049827"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 163,
+          "expanded_url": "https://twitter.com/GptRainy/status/2131803641153740920",
+          "start": 140,
+          "url": "https://t.co/HqegnpMct2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132022947590049827",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "提示词：  \n\n1.\n为《INTERNET YAMERO》制作一个直接在控制台内完整播放的PV。完整理解歌曲的歌词、节奏、结构与情绪。真实理解音频。 追求泛 VOCALOID / 日本独立音乐 PV / PC98美学 那种高度自由的文字演出与意象演出。整体围绕《INTERNET YAMERO》所处的日本网络亚文化与数字文化彻底释放想象力：电波系，地雷系，致敬镜头，2chan，匿名版等。 自行选择最适合作品的渲染方案，并尽可能扩大它的视觉可能性。Unicode 的巨大字符空间、日文与各种文字系统、特殊字形、字体、全角/半角、颜文字、Shift-JIS/ASCII Art、Braille、Block/Box Drawing、ANSI TrueColor、字符栅格、光标与缓冲区控制、像素/半像素式绘制、终端图形协议、win98，webcore，2chan，日本生活元素，伪图形、UI、窗口、插画式字符绘制、粒子、几何、排版动画、伪 3D、3D，demoscene、软件界面模拟乃至其他能够在控制台中实现或近似实现的视觉技术都可以使用。这些只是可能性提示，不是规定的效果列表；主动寻找和发明更多表现方式。 追求极高的视觉丰富度与视觉机制多样性，尤其是对每一句设计和每一个语义段。可以可爱、俗艳、梦幻、狂气、神圣、廉价、怀旧、孤独、信息过载；包含各种2020s数字元素。 避免退化成固定的 ASCII 动画、频谱、波形等刻板事物。此外这是一件艺术作品。审美、想象力、歌词表现、节奏、文化密度、视觉冲击、狂气、细节和惊喜感优先，不考虑兼容性、无障碍、跨平台、通用性、可维护性及常规 CLI/UI/UX 规范。提示词列出的所有元素都只是起点，不要实现完这些例子就停止想象。 纯代码渲染，不要使用AI图像或视频生成工具。本机已经有许多免费可商用中日文字体和FFmpeg FFprobe Pillow NumPy SciPy\n\n2.\n不错。把它的精细程度提高10x。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131803641153740920",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "提示词：  \n\n1.\n为《INTERNET YAMERO》制作一个直接在控制台内完整播放的PV。完整理解歌曲的歌词、节奏、结构与情绪。真实理解音频。 追求泛 VOCALOID / 日本独立音乐 PV / PC98美学 那种高度自由的文字演出与意象演出。整体围绕《INTERNET https://t.co/HqegnpMct2"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 241834,
+        "height": 720,
+        "media_key": "13_2131796792530608128",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131796792530608128/img/dXNNw3ySFxLTQ4Rx.jpg",
+        "public_metrics": {
+          "view_count": 523
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131796792530608128/vid/avc1/480x270/5ZRDqfBlCRMle3o9.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131796792530608128/vid/avc1/640x360/YpYNuNldLniYDx04.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131796792530608128/vid/avc1/1280x720/qX_xksX3r3EOe4hA.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131796792530608128/pl/Pnc6WsthPvpZtG3m.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Anime/Game ",
+              "id": "1138508942156345344",
+              "name": "Anime & game music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2132022947590049827",
+        "created_at": "2026-12-13T08:00:56.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T09:00:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132022947590049827"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 163,
+              "expanded_url": "https://twitter.com/GptRainy/status/2131803641153740920",
+              "start": 140,
+              "url": "https://t.co/HqegnpMct2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132022947590049827",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "提示词：  \n\n1.\n为《INTERNET YAMERO》制作一个直接在控制台内完整播放的PV。完整理解歌曲的歌词、节奏、结构与情绪。真实理解音频。 追求泛 VOCALOID / 日本独立音乐 PV / PC98美学 那种高度自由的文字演出与意象演出。整体围绕《INTERNET YAMERO》所处的日本网络亚文化与数字文化彻底释放想象力：电波系，地雷系，致敬镜头，2chan，匿名版等。 自行选择最适合作品的渲染方案，并尽可能扩大它的视觉可能性。Unicode 的巨大字符空间、日文与各种文字系统、特殊字形、字体、全角/半角、颜文字、Shift-JIS/ASCII Art、Braille、Block/Box Drawing、ANSI TrueColor、字符栅格、光标与缓冲区控制、像素/半像素式绘制、终端图形协议、win98，webcore，2chan，日本生活元素，伪图形、UI、窗口、插画式字符绘制、粒子、几何、排版动画、伪 3D、3D，demoscene、软件界面模拟乃至其他能够在控制台中实现或近似实现的视觉技术都可以使用。这些只是可能性提示，不是规定的效果列表；主动寻找和发明更多表现方式。 追求极高的视觉丰富度与视觉机制多样性，尤其是对每一句设计和每一个语义段。可以可爱、俗艳、梦幻、狂气、神圣、廉价、怀旧、孤独、信息过载；包含各种2020s数字元素。 避免退化成固定的 ASCII 动画、频谱、波形等刻板事物。此外这是一件艺术作品。审美、想象力、歌词表现、节奏、文化密度、视觉冲击、狂气、细节和惊喜感优先，不考虑兼容性、无障碍、跨平台、通用性、可维护性及常规 CLI/UI/UX 规范。提示词列出的所有元素都只是起点，不要实现完这些例子就停止想象。 纯代码渲染，不要使用AI图像或视频生成工具。本机已经有许多免费可商用中日文字体和FFmpeg FFprobe Pillow NumPy SciPy\n\n2.\n不错。把它的精细程度提高10x。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131803641153740920",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "提示词：  \n\n1.\n为《INTERNET YAMERO》制作一个直接在控制台内完整播放的PV。完整理解歌曲的歌词、节奏、结构与情绪。真实理解音频。 追求泛 VOCALOID / 日本独立音乐 PV / PC98美学 那种高度自由的文字演出与意象演出。整体围绕《INTERNET https://t.co/HqegnpMct2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131796792530608128"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2131803641153740920",
+        "created_at": "2026-12-12T17:29:29.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T18:29:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131803641153740920"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UCNInjok9H",
+              "end": 96,
+              "expanded_url": "https://x.com/GptRainy/status/2131803641153740920/video/1",
+              "media_key": "13_2131796792530608128",
+              "start": 73,
+              "url": "https://t.co/UCNInjok9H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131803641153740920",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2131796792530608128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1268,
+          "like_count": 40,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "GPT-6.3 Astra xhigh 两轮提示词，一个半小时生成的纯程序《INTERNET YAMERO》PV♥️ 真的震惊到我了这个审美…… https://t.co/UCNInjok9H"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬🐈｜VOCALOID｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964 门槛28r好友位88r",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2132022947590049827",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3237,
+          "following_count": 1313,
+          "like_count": 5684,
+          "listed_count": 6,
+          "media_count": 608,
+          "tweet_count": 3061
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

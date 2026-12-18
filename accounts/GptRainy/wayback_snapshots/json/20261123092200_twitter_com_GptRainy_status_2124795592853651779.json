@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124795592853651779",
+    "created_at": "2026-11-23T09:22:00.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T10:22:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124795592853651779"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/q1anzhuo/statu…",
+          "end": 84,
+          "expanded_url": "https://twitter.com/q1anzhuo/status/2124145609452216775",
+          "start": 61,
+          "url": "https://t.co/qhVeG5X0fX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124795592853651779",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124145609452216775",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "给我恶心吐了🤢如果说大肥鱼ai评论是人类地板那这个就是人类下水道，，连和LLM聊天想着都是让ta怀孕，什么叫中国人啊，， https://t.co/qhVeG5X0fX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 802,
+        "media_key": "3_2124145591248945152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp7KTmbAAAMJSV.jpg",
+        "width": 434
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124795592853651779",
+        "created_at": "2026-11-23T09:22:00.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T10:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124795592853651779"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/q1anzhuo/statu…",
+              "end": 84,
+              "expanded_url": "https://twitter.com/q1anzhuo/status/2124145609452216775",
+              "start": 61,
+              "url": "https://t.co/qhVeG5X0fX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124795592853651779",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124145609452216775",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "给我恶心吐了🤢如果说大肥鱼ai评论是人类地板那这个就是人类下水道，，连和LLM聊天想着都是让ta怀孕，什么叫中国人啊，， https://t.co/qhVeG5X0fX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124145591248945152"
+          ]
+        },
+        "author_id": "1978428582100938752",
+        "conversation_id": "2124145609452216775",
+        "created_at": "2026-11-21T14:19:12.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T15:19:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124145609452216775"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NgNae1yl7r",
+              "end": 29,
+              "expanded_url": "https://x.com/q1anzhuo/status/2124145609452216775/photo/1",
+              "media_key": "3_2124145591248945152",
+              "start": 6,
+              "url": "https://t.co/NgNae1yl7r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124145609452216775",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124145591248945152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3614,
+          "like_count": 53,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "人类完蛋了 https://t.co/NgNae1yl7r"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124795592853651779",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2640,
+          "following_count": 1184,
+          "like_count": 4849,
+          "listed_count": 3,
+          "media_count": 540,
+          "tweet_count": 2606
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-15T11:52:30.000Z",
+        "description": "人人彼此相连却不再对话",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/q%E2%80%861%E2…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/q%E2%80%861%E2%80%86an%E2%80%86zhuo",
+                "start": 0,
+                "url": "https://t.co/dS4XF1rvHR"
+              }
+            ]
+          }
+        },
+        "id": "1978428582100938752",
+        "is_identity_verified": false,
+        "location": "连线世界",
+        "most_recent_tweet_id": "2124790466608791788",
+        "name": "翻越比利牛斯山 习近平8964",
+        "pinned_tweet_id": "2123487067586142595",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978428582100938752/1785985961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114602578537582592/D6jFRiMm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 613,
+          "following_count": 1007,
+          "like_count": 15214,
+          "listed_count": 0,
+          "media_count": 187,
+          "tweet_count": 2196
+        },
+        "url": "https://t.co/dS4XF1rvHR",
+        "username": "q1anzhuo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

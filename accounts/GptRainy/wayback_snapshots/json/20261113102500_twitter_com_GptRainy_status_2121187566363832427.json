@@ -1,0 +1,431 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2121187566363832427",
+    "created_at": "2026-11-13T10:25:00.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T11:25:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121187566363832427"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Reuters/status…",
+          "end": 76,
+          "expanded_url": "https://twitter.com/Reuters/status/2121017723459096670",
+          "start": 53,
+          "url": "https://t.co/VkE1iIkS3b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121187566363832427",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121017723459096670",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "“哎呀，我们搞错了，不小心用一个完全没有证据的方式炒作了舆论，让黄仁勋离任顺带搞出了股票大跌，对不起😊” https://t.co/VkE1iIkS3b"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2121187566363832427",
+        "created_at": "2026-11-13T10:25:00.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:25:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121187566363832427"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Reuters/status…",
+              "end": 76,
+              "expanded_url": "https://twitter.com/Reuters/status/2121017723459096670",
+              "start": 53,
+              "url": "https://t.co/VkE1iIkS3b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121187566363832427",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121017723459096670",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“哎呀，我们搞错了，不小心用一个完全没有证据的方式炒作了舆论，让黄仁勋离任顺带搞出了股票大跌，对不起😊” https://t.co/VkE1iIkS3b"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1652541",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Reuters",
+              "id": "10047963346",
+              "name": "Reuters"
+            }
+          },
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "id": "1292841451814965248",
+              "name": "China national news"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Reuters",
+              "id": "10047963346",
+              "name": "Reuters"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196447117297905665",
+              "name": "News outlets"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1292841451814965248",
+              "name": "China national news"
+            }
+          },
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "id": "1292841451814965248",
+              "name": "China national news"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1292841451814965248",
+              "name": "China national news"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "US President Joe Biden and his Chinese counterpart Xi Jinping will hold a virtual summit before the year-end, Reuters reported, citing a US official. The agreement comes after US national security adviser Jake Sullivan held talks with China's top diplomat Yang Jiechi in Switzerland on Wednesday. The White House said Sullivan raised concerns about contentious issues such as China's actions in the South China Sea, Xinjiang and Taiwan, Reuters reported. ",
+              "id": "1445617044116758528",
+              "name": "US and Chinese presidents agree to hold their first virtual summit"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1451358585376575499",
+              "name": "NZ roadmap"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "President Joe Biden spoke with his Chinese counterpart Xi Jinping on Friday about issues including the war in Ukraine, the White House said. On Thursday, Secretary of State Antony Blinken said the US is concerned that China is \"considering directly assisting Russia with military equipment to use in Ukraine,\" adding that Biden will make clear to Xi that \"China will bear responsibility for any actions it takes to support Russia’s aggression.\"",
+              "id": "1504649041140805633",
+              "name": "Biden spoke with China's Xi about Russia-Ukraine war"
+            }
+          }
+        ],
+        "conversation_id": "2121017723459096670",
+        "created_at": "2026-11-12T23:10:06.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T00:10:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121017723459096670"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "US Attorney General ​Todd Blanche said ‌on Thursday that the Justice ​Department has ​not yet reached a ⁠conclusion on ​whether Alice Huang, ​the Chinese businesswoman who had an affair ​with former ​Nvidia CEO Jensen Huang, ‌was ⁠a Chinese spy.",
+              "display_url": "reut.rs/4zdZ3HV",
+              "end": 105,
+              "expanded_url": "https://reut.rs/4zdZ3HV",
+              "images": [
+                {
+                  "height": 1005,
+                  "url": "https://pbs.twimg.com/news_img/2121017725451411456/aWE3lMhc?format=jpg&name=orig",
+                  "width": 1920
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2121017725451411456/aWE3lMhc?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 82,
+              "status": 200,
+              "title": "US Justice Department has not concluded Alice Huang was Chinese spy, Blanche says",
+              "unwound_url": "https://www.reuters.com/world/china/us-justice-department-has-not-concluded-alice-huang-was-chinese-spy-blanche-says-2026-11-12/?taid=6af6474ec6e5210001cd4bfe&utm_campaign=trueAnthem:+Trending+Content&utm_medium=trueAnthem&utm_source=twitter",
+              "url": "https://t.co/zDUfZ9hVkt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121017723459096670",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 321,
+          "impression_count": 443857,
+          "like_count": 2122,
+          "quote_count": 209,
+          "reply_count": 232,
+          "retweet_count": 423
+        },
+        "reply_settings": "everyone",
+        "text": "US Justice Department has not concluded Alice Huang was Chinese spy, Blanche says https://t.co/zDUfZ9hVkt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2121187566363832427",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2490,
+          "following_count": 1101,
+          "like_count": 4333,
+          "listed_count": 2,
+          "media_count": 513,
+          "tweet_count": 2356
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2007-03-20T17:46:05.000Z",
+        "description": "Top and breaking news, pictures and videos from Reuters. For breaking business news, follow @ReutersBiz. Our daily podcast is here: https://t.co/KO0QFy0d3a",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 92,
+                "username": "ReutersBiz"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "rwn.app.link/social",
+                "end": 155,
+                "expanded_url": "http://rwn.app.link/social",
+                "start": 132,
+                "url": "https://t.co/KO0QFy0d3a"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "reuters.com",
+                "end": 23,
+                "expanded_url": "http://www.reuters.com",
+                "start": 0,
+                "url": "https://t.co/U9AvHD5r3e"
+              }
+            ]
+          }
+        },
+        "id": "1652541",
+        "is_identity_verified": false,
+        "location": "Around the world",
+        "most_recent_tweet_id": "2121186338246377920",
+        "name": "Reuters",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1652541/1573687397",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1874154135869616128/nJDmubGJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26449101,
+          "following_count": 1197,
+          "like_count": 669,
+          "listed_count": 138253,
+          "media_count": 1016785,
+          "tweet_count": 1409153
+        },
+        "url": "https://t.co/U9AvHD5r3e",
+        "username": "Reuters",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

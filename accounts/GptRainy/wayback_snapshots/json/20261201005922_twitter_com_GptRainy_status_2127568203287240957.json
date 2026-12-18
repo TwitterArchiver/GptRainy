@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2127568203287240957",
+    "created_at": "2026-12-01T00:59:22.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T01:59:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127568203287240957"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Algernon_Hana/…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/Algernon_Hana/status/2127443515231920423",
+          "start": 22,
+          "url": "https://t.co/AMG1ElxOGq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127568203287240957",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127443515231920423",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "再次重复：除了空气，不要鼻吸任何物质。。。 https://t.co/AMG1ElxOGq"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2127568203287240957",
+        "created_at": "2026-12-01T00:59:22.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T01:59:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127568203287240957"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Algernon_Hana/…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/Algernon_Hana/status/2127443515231920423",
+              "start": 22,
+              "url": "https://t.co/AMG1ElxOGq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127568203287240957",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127443515231920423",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "再次重复：除了空气，不要鼻吸任何物质。。。 https://t.co/AMG1ElxOGq"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1796886855050571776",
+        "conversation_id": "2127361037200670858",
+        "created_at": "2026-11-30T16:43:54.000Z",
+        "display_text_range": [
+          15,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:43:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127443515231920423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1052806035147083778",
+              "start": 0,
+              "username": "ny_Roselialab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127443515231920423",
+        "in_reply_to_user_id": "1052806035147083778",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 416,
+          "like_count": 8,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127361037200670858",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ny_Roselialab 到底是谁一直在炒作鼻吸的啊……之前还有个烂炒鼻吸安非他酮的。无论如何鼻吸都会损伤鼻粘膜，而且有的药物吸收率本来就很高，根本就没有必要为了药效鼻吸，除非是紧急情况或者是口服吸收率很低，不然我不会推荐任何一个人鼻吸服药。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2127568203287240957",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2757,
+          "following_count": 1225,
+          "like_count": 5354,
+          "listed_count": 4,
+          "media_count": 563,
+          "tweet_count": 2823
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-01T12:50:08.000Z",
+        "description": "⭐抽烟喝酒od……喜欢一切可爱的美好的温柔的事物，或许我们都需要一点缺失的温柔⭐\n医学爱好者，自学多年，有药物相关问题欢迎私信，回答只代表个人意见，仅供参考‖\n‖\n\n有可爱的肖冒照片视频请发我，修勾也可以\n\n如果觉得我的回答有帮助的话，请留下一个fo吧\n‖任何群体友好（除了涉政）",
+        "id": "1796886855050571776",
+        "is_identity_verified": false,
+        "location": "距你0.01km",
+        "most_recent_tweet_id": "2127453381853917615",
+        "name": "阿尔吉侬与花",
+        "pinned_tweet_id": "2048252865651888475",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1796886855050571776/1777094466",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122360844336205824/FLYgodiX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76,
+          "following_count": 136,
+          "like_count": 1857,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 455
+        },
+        "url": "",
+        "username": "Algernon_Hana",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-18T06:18:13.000Z",
+        "description": "主人@yujie258🚪50，喜欢吃凤梨",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "yujie258"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+elO9Ap7ad5Y5N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+elO9Ap7ad5Y5NzQx",
+                "start": 0,
+                "url": "https://t.co/k9yizovn31"
+              }
+            ]
+          }
+        },
+        "id": "1052806035147083778",
+        "is_identity_verified": false,
+        "location": "不老山",
+        "most_recent_tweet_id": "2127458669843611913",
+        "name": "宁宇（半颗凤梨）",
+        "pinned_tweet_id": "2119086074127630603",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125482842146902016/d4nk9Vf3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 300,
+          "following_count": 120,
+          "like_count": 252,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 147
+        },
+        "url": "https://t.co/k9yizovn31",
+        "username": "ny_Roselialab",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

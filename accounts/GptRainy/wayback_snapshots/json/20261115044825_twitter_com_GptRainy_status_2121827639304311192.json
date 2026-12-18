@@ -1,0 +1,591 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "US Representative Ro Khanna (CA-17)",
+          "id": "940714433050918913",
+          "name": "Ro Khanna"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "US Representative Ro Khanna (CA-17)",
+          "id": "940714433050918913",
+          "name": "Ro Khanna"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "US Representative Ro Khanna (CA-17)",
+          "id": "940714433050918913",
+          "name": "Ro Khanna"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2121740558536479100",
+    "created_at": "2026-11-15T04:48:25.000Z",
+    "display_text_range": [
+      19,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T05:48:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121827639304311192"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "771152516",
+          "start": 0,
+          "username": "RoKhanna"
+        },
+        {
+          "end": 18,
+          "id": "1317993263677276161",
+          "start": 10,
+          "username": "ostonox"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121827639304311192",
+    "in_reply_to_user_id": "771152516",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121826996162265097",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RoKhanna @ostonox ❤️❤️my congressman"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Representative Ro Khanna (CA-17)",
+              "id": "940714433050918913",
+              "name": "Ro Khanna"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Representative Ro Khanna (CA-17)",
+              "id": "940714433050918913",
+              "name": "Ro Khanna"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Representative Ro Khanna (CA-17)",
+              "id": "940714433050918913",
+              "name": "Ro Khanna"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2121740558536479100",
+        "created_at": "2026-11-15T04:48:25.000Z",
+        "display_text_range": [
+          19,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T05:48:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121827639304311192"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "771152516",
+              "start": 0,
+              "username": "RoKhanna"
+            },
+            {
+              "end": 18,
+              "id": "1317993263677276161",
+              "start": 10,
+              "username": "ostonox"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121827639304311192",
+        "in_reply_to_user_id": "771152516",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121826996162265097",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RoKhanna @ostonox ❤️❤️my congressman"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "771152516",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Representative Ro Khanna (CA-17)",
+              "id": "940714433050918913",
+              "name": "Ro Khanna"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Representative Ro Khanna (CA-17)",
+              "id": "940714433050918913",
+              "name": "Ro Khanna"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Conversation about US Healthcare",
+              "id": "848989123461365760",
+              "name": "United States Healthcare System"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political issues",
+              "id": "900740740468191232",
+              "name": "Political issues"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Representative Ro Khanna (CA-17)",
+              "id": "940714433050918913",
+              "name": "Ro Khanna"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2121740558536479100",
+        "created_at": "2026-11-15T04:45:52.000Z",
+        "display_text_range": [
+          9,
+          185
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T05:45:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121826996162265097"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1317993263677276161",
+              "start": 0,
+              "username": "ostonox"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121826996162265097",
+        "in_reply_to_user_id": "1317993263677276161",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 137,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121740558536479100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ostonox We are pushing and fighting for getting zero aid to israel, repeal of 219, and zero finding for Iran war with leadership. Plus a vote on Medicare for All. Much respect for you."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2121827639304311192",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2504,
+          "following_count": 1104,
+          "like_count": 4382,
+          "listed_count": 2,
+          "media_count": 516,
+          "tweet_count": 2388
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-08-21T09:10:20.000Z",
+        "description": "Economic Patriotism: America's Next New Deal. Medicare for All. Tax Billionaires. No Foreign Wars. Good Jobs, Hometown Wealth. 650 999 9610",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "rokhannausa.substack.com",
+                "end": 23,
+                "expanded_url": "https://rokhannausa.substack.com/",
+                "start": 0,
+                "url": "https://t.co/oy53wUYJP4"
+              }
+            ]
+          }
+        },
+        "id": "771152516",
+        "is_identity_verified": false,
+        "location": "Silicon Valley, CA",
+        "most_recent_tweet_id": "2121826996162265097",
+        "name": "Ro Khanna",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/771152516/1600360253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1370100950086615041/CDHmaPbH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 483622,
+          "following_count": 3206,
+          "like_count": 12239,
+          "listed_count": 3866,
+          "media_count": 4393,
+          "tweet_count": 34612
+        },
+        "url": "https://t.co/oy53wUYJP4",
+        "username": "RoKhanna",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-19T00:57:46.000Z",
+        "description": "motion designer, editor, vegan - @hasanthehun's editor",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 33,
+                "username": "hasanthehun"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ostonox.com",
+                "end": 23,
+                "expanded_url": "https://ostonox.com/",
+                "start": 0,
+                "url": "https://t.co/isujlHANAZ"
+              }
+            ]
+          }
+        },
+        "id": "1317993263677276161",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121814707359424837",
+        "name": "ostonox",
+        "pinned_tweet_id": "1722328242483265622",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1317993263677276161/1701379765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1742635908883521536/SL2rdyxS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 104774,
+          "following_count": 2157,
+          "like_count": 151124,
+          "listed_count": 207,
+          "media_count": 2389,
+          "tweet_count": 14608
+        },
+        "url": "https://t.co/isujlHANAZ",
+        "username": "ostonox",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

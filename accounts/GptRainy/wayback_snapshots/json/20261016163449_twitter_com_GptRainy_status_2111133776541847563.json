@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2111133776541847563",
+    "created_at": "2026-10-16T16:34:49.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T17:34:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111133776541847563"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 60,
+          "start": 43,
+          "tag": "时与势都站在打破成年人霸权这一边"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2065814331250651136",
+          "start": 3,
+          "username": "RenChanXoX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111133776541847563",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107011452309848193",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RenChanXoX: 14岁不可以都来了 大家长最后培养出来的只能是废物😅\n#时与势都站在打破成年人霸权这一边"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2111133776541847563",
+        "created_at": "2026-10-16T16:34:49.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T17:34:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111133776541847563"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 60,
+              "start": 43,
+              "tag": "时与势都站在打破成年人霸权这一边"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2065814331250651136",
+              "start": 3,
+              "username": "RenChanXoX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111133776541847563",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107011452309848193",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RenChanXoX: 14岁不可以都来了 大家长最后培养出来的只能是废物😅\n#时与势都站在打破成年人霸权这一边"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065814331250651136",
+        "conversation_id": "2107011452309848193",
+        "created_at": "2026-10-05T07:34:11.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T08:34:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107011452309848193"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 44,
+              "start": 27,
+              "tag": "时与势都站在打破成年人霸权这一边"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/welt28xt/statu…",
+              "end": 68,
+              "expanded_url": "https://twitter.com/welt28xt/status/2106553904427381203",
+              "start": 45,
+              "url": "https://t.co/X4pQOL9Oro"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107011452309848193",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2487,
+          "like_count": 64,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106553904427381203",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "14岁不可以都来了 大家长最后培养出来的只能是废物😅\n#时与势都站在打破成年人霸权这一边 https://t.co/X4pQOL9Oro"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2111133776541847563",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2109512586853232646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1766,
+          "following_count": 907,
+          "like_count": 3184,
+          "listed_count": 0,
+          "media_count": 413,
+          "tweet_count": 1704
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T15:12:55.000Z",
+        "description": "Chinese🇨🇳🇹🇼/14y./SocDem🌹/#StandWithUkraine🇺🇦💪/LGBTQIA+🏳️‍🌈🏳️‍⚧️\n@RenChanT_T ⬅️💗follow me\nFXXK U Elon Musk🤮👎",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 42,
+                "start": 25,
+                "tag": "StandWithUkraine"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "RenChanT_T"
+              }
+            ]
+          }
+        },
+        "id": "2065814331250651136",
+        "is_identity_verified": false,
+        "location": "China🇨🇳",
+        "most_recent_tweet_id": "2111132811570946391",
+        "name": "汪洋ノ蓮華🌹🏳️‍🌈",
+        "pinned_tweet_id": "2108702638791627174",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065814331250651136/1787919873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104469909090746368/ta9XXRx1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 732,
+          "following_count": 435,
+          "like_count": 9184,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 1210
+        },
+        "url": "",
+        "username": "RenChanXoX",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2112058559429271781",
+    "created_at": "2026-10-19T05:49:35.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T06:49:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112058559429271781"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lemonhxmoe/sta…",
+          "end": 60,
+          "expanded_url": "https://twitter.com/lemonhxmoe/status/2111887145636077706",
+          "start": 37,
+          "url": "https://t.co/1VEXJW74tt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112058559429271781",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111887145636077706",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "是这样的很多ai design的UX哲学停留在地方政府数智大屏层面，，， https://t.co/1VEXJW74tt"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2112058559429271781",
+        "created_at": "2026-10-19T05:49:35.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T06:49:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112058559429271781"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lemonhxmoe/sta…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/lemonhxmoe/status/2111887145636077706",
+              "start": 37,
+              "url": "https://t.co/1VEXJW74tt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112058559429271781",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111887145636077706",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "是这样的很多ai design的UX哲学停留在地方政府数智大屏层面，，， https://t.co/1VEXJW74tt"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1881844712988090368",
+        "conversation_id": "2111887145636077706",
+        "created_at": "2026-10-18T18:28:27.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T19:28:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111887145636077706"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/slashui/status…",
+              "end": 127,
+              "expanded_url": "https://twitter.com/slashui/status/2111804005504422276",
+              "start": 104,
+              "url": "https://t.co/ug3E5Mu8R7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111887145636077706",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1230,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111804005504422276",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我正在践行的design是 anti pattern\n这种所谓的有美感的dashboard现在有ai之后到处都是，但是真正的“可视化”应该是在最有限的空间里塞满最有用的细节，我们不是“智能大屏”和触摸屏用户 https://t.co/ug3E5Mu8R7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2112058559429271781",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1781,
+          "following_count": 930,
+          "like_count": 3293,
+          "listed_count": 0,
+          "media_count": 417,
+          "tweet_count": 1753
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-21T23:22:02.000Z",
+        "description": "Founder, NoHumanInfra, Inc.\nBuilding: ArtisDex\nPreviously: Founder Limit-LAB (YC China S23) & Co-founder UniSudo.\n\ngit: https://t.co/feTh4Gxm0U",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/lemonhx",
+                "end": 143,
+                "expanded_url": "https://github.com/lemonhx",
+                "start": 120,
+                "url": "https://t.co/feTh4Gxm0U"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lemonhx.moe",
+                "end": 23,
+                "expanded_url": "http://lemonhx.moe",
+                "start": 0,
+                "url": "https://t.co/jSbCxgl2JJ"
+              }
+            ]
+          }
+        },
+        "id": "1881844712988090368",
+        "is_identity_verified": false,
+        "location": "Barcelona",
+        "most_recent_tweet_id": "2111888378459525594",
+        "name": "LemonHX",
+        "pinned_tweet_id": "2084564201545384399",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881844712988090368/1785838834",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1881844895071047680/BVAj71bx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1401,
+          "following_count": 291,
+          "like_count": 769,
+          "listed_count": 3,
+          "media_count": 79,
+          "tweet_count": 573
+        },
+        "url": "https://t.co/jSbCxgl2JJ",
+        "username": "lemonhxmoe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

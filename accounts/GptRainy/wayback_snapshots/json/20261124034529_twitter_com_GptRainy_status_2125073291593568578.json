@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124720198343405921",
+    "created_at": "2026-11-24T03:45:29.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T04:45:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125073291593568578"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1100332829232095234",
+          "start": 0,
+          "username": "Tamakifox4444"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125073291593568578",
+    "in_reply_to_user_id": "1100332829232095234",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124720198343405921",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Tamakifox4444 我呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124720198343405921",
+        "created_at": "2026-11-24T03:45:29.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T04:45:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125073291593568578"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1100332829232095234",
+              "start": 0,
+              "username": "Tamakifox4444"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125073291593568578",
+        "in_reply_to_user_id": "1100332829232095234",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124720198343405921",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Tamakifox4444 我呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1100332829232095234",
+        "conversation_id": "2124720198343405921",
+        "created_at": "2026-11-23T04:22:25.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:22:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124720198343405921"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "mtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124720198343405921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1719,
+          "like_count": 69,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "#mtf\n想交点相对正常的mtf朋友。\n我指的是\n或许偶尔心情不好，但可以自己调整过来，能控制自己正常起居生活。\n只是单纯的想换种性别或者想换种方式体验生活的。\n即便在经历变化也能好好面对人生的。\n想聊点具体变化的内容，比如新生活新社交新视野新体验。\n而不是太过虚无急需一些标签来定位自己的人。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2125073291593568578",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2640,
+          "following_count": 1187,
+          "like_count": 4925,
+          "listed_count": 3,
+          "media_count": 542,
+          "tweet_count": 2626
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-26T09:52:44.000Z",
+        "description": "生活就是呕吐",
+        "id": "1100332829232095234",
+        "is_identity_verified": false,
+        "location": "東京 渋谷区",
+        "most_recent_tweet_id": "2125073235771621801",
+        "name": "鬼狐子🏳️‍⚧️",
+        "pinned_tweet_id": "1857937539933549010",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1100332829232095234/1794650858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123718534484426752/fOIG4cVA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 168,
+          "following_count": 1782,
+          "like_count": 5331,
+          "listed_count": 2,
+          "media_count": 157,
+          "tweet_count": 1040
+        },
+        "url": "",
+        "username": "Tamakifox4444",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2132047683431120896"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2132047812359750015",
+    "created_at": "2026-12-13T09:39:44.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T10:39:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132047812359750015"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/h6XSl17JOt",
+          "end": 63,
+          "expanded_url": "https://x.com/GptRainy/status/2132047812359750015/video/1",
+          "media_key": "13_2132047683431120896",
+          "start": 40,
+          "url": "https://t.co/h6XSl17JOt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132047812359750015",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2132047683431120896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 1,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "GPT-6.3 Astra制作的Hi-tech Psytrance。我瘫坐眩晕 https://t.co/h6XSl17JOt"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 315168,
+        "height": 512,
+        "media_key": "13_2132047683431120896",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132047683431120896/img/UFTHJTTRE0UeZFMY.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132047683431120896/vid/avc1/320x320/83vmS0LqOLDgxa6Z.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132047683431120896/vid/avc1/512x512/LZ3Ghsnf7N17IG1j.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132047683431120896/pl/SMIYIA2-jZ847weG.m3u8"
+          }
+        ],
+        "width": 512
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132047683431120896"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2132047812359750015",
+        "created_at": "2026-12-13T09:39:44.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T10:39:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132047812359750015"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/h6XSl17JOt",
+              "end": 63,
+              "expanded_url": "https://x.com/GptRainy/status/2132047812359750015/video/1",
+              "media_key": "13_2132047683431120896",
+              "start": 40,
+              "url": "https://t.co/h6XSl17JOt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132047812359750015",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2132047683431120896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "GPT-6.3 Astra制作的Hi-tech Psytrance。我瘫坐眩晕 https://t.co/h6XSl17JOt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬🐈｜VOCALOID｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964 门槛28r好友位88r",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2132047815283183926",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3242,
+          "following_count": 1313,
+          "like_count": 5684,
+          "listed_count": 6,
+          "media_count": 611,
+          "tweet_count": 3066
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

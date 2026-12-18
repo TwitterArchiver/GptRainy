@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2127211510099501219",
+    "created_at": "2026-11-30T12:57:16.000Z",
+    "display_text_range": [
+      13,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T13:57:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127386478837973238"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1874838241855352832",
+          "start": 0,
+          "username": "biliboardcn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127386478837973238",
+    "in_reply_to_user_id": "1874838241855352832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127211510099501219",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@biliboardcn 我求你别用ai写推了行不行"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2127211510099501219",
+        "created_at": "2026-11-30T12:57:16.000Z",
+        "display_text_range": [
+          13,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:57:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127386478837973238"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1874838241855352832",
+              "start": 0,
+              "username": "biliboardcn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127386478837973238",
+        "in_reply_to_user_id": "1874838241855352832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127211510099501219",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@biliboardcn 我求你别用ai写推了行不行"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874838241855352832",
+        "conversation_id": "2127211510099501219",
+        "created_at": "2026-11-30T01:22:00.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T02:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127211510099501219"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127211510099501219",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "普瑞巴林本来是治癫痫和神经痛的 加巴喷丁类\n机理说穿了也不复杂 贴在电压门控钙通道的α2δ亚基上 让兴奋性递质少放一点\n神经安静了 人也跟着安静 安静得像被谁按了静音\n\n可静音不是关机啊\n\nod之后并没有想象中那种东西 只剩晕 走路踩着棉花 眼睛慢半拍跟不上手\n照镜子觉得自己被调低了帧率\n\n耐受来得比想象中快 今天的量明天就不够了 于是往上加\n加到某天发现 那点安静是借来的 要还 还带利息\n\n说明书上写镇静 头晕 共济失调 依赖性\n翻译成人话就是 变笨 变晃 变得需要它\n真正危险是混着别的往下压 呼吸一旦压下去就压不回来了\n\n把神经递质按下去 就能把日子也按下去吗\n\n随便想想 别当真 水还是要喝的"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 2368,
+          "like_count": 40,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "普瑞巴林本来是治癫痫和神经痛的 加巴喷丁类\n机理说穿了也不复杂 贴在电压门控钙通道的α2δ亚基上 让兴奋性递质少放一点\n神经安静了 人也跟着安静 安静得像被谁按了静音\n\n可静音不是关机啊\n\nod之后并没有想象中那种东西 只剩晕 走路踩着棉花 眼睛慢半拍跟不上手\n照镜子觉得自己被调低了帧率"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2127386478837973238",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2742,
+          "following_count": 1220,
+          "like_count": 5325,
+          "listed_count": 4,
+          "media_count": 561,
+          "tweet_count": 2810
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-02T15:21:07.000Z",
+        "description": "hrt/oder/knief\n化学极乐百科编辑\n无证含糖/已炸柜/精神病/码农/账号运营/B站8w粉丝小up/术力口重度依赖/瓦罗兰特\n09在校高三生，欢迎互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jile.bid",
+                "end": 23,
+                "expanded_url": "http://jile.bid",
+                "start": 0,
+                "url": "https://t.co/xope0M3Gaj"
+              }
+            ]
+          }
+        },
+        "id": "1874838241855352832",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2127385429142122789",
+        "name": "零落",
+        "pinned_tweet_id": "2124878099024384120",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874838241855352832/1794048281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117186348893519872/594g_I7__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1287,
+          "following_count": 1075,
+          "like_count": 2547,
+          "listed_count": 1,
+          "media_count": 82,
+          "tweet_count": 1394
+        },
+        "url": "https://t.co/xope0M3Gaj",
+        "username": "biliboardcn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

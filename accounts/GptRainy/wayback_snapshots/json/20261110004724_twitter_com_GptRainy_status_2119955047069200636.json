@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2119955047069200636",
+    "created_at": "2026-11-10T00:47:24.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T01:47:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119955047069200636"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nsqnesneb/stat…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/nsqnesneb/status/2119630212916809808",
+          "start": 13,
+          "url": "https://t.co/tVPlMJnprf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119955047069200636",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119630212916809808",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "where's mine https://t.co/tVPlMJnprf"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2119955047069200636",
+        "created_at": "2026-11-10T00:47:24.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T01:47:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119955047069200636"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nsqnesneb/stat…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/nsqnesneb/status/2119630212916809808",
+              "start": 13,
+              "url": "https://t.co/tVPlMJnprf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119955047069200636",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119630212916809808",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "where's mine https://t.co/tVPlMJnprf"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068624042920177664",
+        "conversation_id": "2119630212916809808",
+        "created_at": "2026-11-09T03:16:38.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T04:16:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119630212916809808"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119630212916809808",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 41,
+          "impression_count": 23972,
+          "like_count": 1812,
+          "quote_count": 17,
+          "reply_count": 31,
+          "retweet_count": 211
+        },
+        "reply_settings": "everyone",
+        "text": "Te regalan la droga y cuando eres adicto te la venden"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2119955047069200636",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2452,
+          "following_count": 1078,
+          "like_count": 4169,
+          "listed_count": 0,
+          "media_count": 501,
+          "tweet_count": 2281
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-21T09:17:34.000Z",
+        "description": "Ɨ𝗁Ꭵꮪ ᨡ𝖼ƗᎥ𝗈𝗇 ѡᎥ𝗅𝗅 𝗁ᨡ𝗏ᧉ 𝖼𝗈𝗇ꮪᧉգᴜᧉ𝗇𝖼ᧉꮪ. . .",
+        "id": "2068624042920177664",
+        "is_identity_verified": false,
+        "location": "#drugtwt",
+        "most_recent_tweet_id": "2119703399310487946",
+        "name": "꒰͡ ͜ Ï ͜ ͡꒱",
+        "pinned_tweet_id": "2115989436685038040",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068624042920177664/1789414786",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099583834526199808/bkrZGBQs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 530,
+          "following_count": 5,
+          "like_count": 717,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 343
+        },
+        "url": "",
+        "username": "nsqnesneb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

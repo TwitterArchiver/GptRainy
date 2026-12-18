@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103498419436400640"
+      ],
+      "media_source_tweet_id": [
+        "2103499052822540568"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2122882508622819800",
+    "created_at": "2026-11-18T02:40:05.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T03:40:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122882508622819800"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/dRYXlshBO5",
+          "end": 34,
+          "expanded_url": "https://x.com/bddd777/status/2103499052822540568/photo/1",
+          "media_key": "3_2103498419436400640",
+          "start": 11,
+          "url": "https://t.co/dRYXlshBO5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122882508622819800",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2103498419436400640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "me and who https://t.co/dRYXlshBO5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3301,
+        "media_key": "3_2103498419436400640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTEgquwaMAAYoNd.jpg",
+        "width": 2593
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103498419436400640"
+          ],
+          "media_source_tweet_id": [
+            "2103499052822540568"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2122882508622819800",
+        "created_at": "2026-11-18T02:40:05.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T03:40:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122882508622819800"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dRYXlshBO5",
+              "end": 34,
+              "expanded_url": "https://x.com/bddd777/status/2103499052822540568/photo/1",
+              "media_key": "3_2103498419436400640",
+              "start": 11,
+              "url": "https://t.co/dRYXlshBO5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122882508622819800",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2103498419436400640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "me and who https://t.co/dRYXlshBO5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103498419436400640"
+          ]
+        },
+        "author_id": "1236981120379441152",
+        "conversation_id": "2103499052822540568",
+        "created_at": "2026-09-25T14:57:09.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T15:57:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103499052822540568"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 0,
+              "tag": "宮城志緒理生誕祭2026"
+            },
+            {
+              "end": 20,
+              "start": 16,
+              "tag": "週クラ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qBmAgjDSOK",
+              "end": 58,
+              "expanded_url": "https://x.com/bddd777/status/2103499052822540568/photo/1",
+              "media_key": "3_2103498419436400640",
+              "start": 35,
+              "url": "https://t.co/qBmAgjDSOK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103499052822540568",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2103498419436400640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2079,
+          "impression_count": 156858,
+          "like_count": 17744,
+          "quote_count": 49,
+          "reply_count": 33,
+          "retweet_count": 2305
+        },
+        "reply_settings": "everyone",
+        "text": "#宮城志緒理生誕祭2026   #週クラ  お誕生日おめでとう😋🎂🎂 https://t.co/qBmAgjDSOK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2122882508622819800",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2593,
+          "following_count": 1144,
+          "like_count": 4539,
+          "listed_count": 3,
+          "media_count": 526,
+          "tweet_count": 2475
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

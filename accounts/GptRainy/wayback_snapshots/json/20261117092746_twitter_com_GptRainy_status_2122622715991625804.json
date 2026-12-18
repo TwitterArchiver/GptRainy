@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2122622715991625804",
+    "created_at": "2026-11-17T09:27:46.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T10:27:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122622715991625804"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ahodewanai/sta…",
+          "end": 42,
+          "expanded_url": "https://twitter.com/ahodewanai/status/2122512376721191224",
+          "start": 19,
+          "url": "https://t.co/z7GjtgcPQG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122622715991625804",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122512376721191224",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "当三好问我为什么不开证时，我的回答： https://t.co/z7GjtgcPQG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1212,
+        "media_key": "3_2122512359067406336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXStvrmW0AA3uKB.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1532,
+        "media_key": "3_2122512359092568065",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXStvrsWwAE2qxL.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2122622715991625804",
+        "created_at": "2026-11-17T09:27:46.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T10:27:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122622715991625804"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ahodewanai/sta…",
+              "end": 42,
+              "expanded_url": "https://twitter.com/ahodewanai/status/2122512376721191224",
+              "start": 19,
+              "url": "https://t.co/z7GjtgcPQG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122622715991625804",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122512376721191224",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "当三好问我为什么不开证时，我的回答： https://t.co/z7GjtgcPQG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122512359067406336",
+            "3_2122512359092568065"
+          ]
+        },
+        "author_id": "1248118040803209216",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122512376721191224",
+        "created_at": "2026-11-17T02:09:19.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T03:09:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122512376721191224"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iwP653kJqG",
+              "end": 106,
+              "expanded_url": "https://x.com/ahodewanai/status/2122512376721191224/photo/1",
+              "media_key": "3_2122512359067406336",
+              "start": 83,
+              "url": "https://t.co/iwP653kJqG"
+            },
+            {
+              "display_url": "pic.x.com/iwP653kJqG",
+              "end": 106,
+              "expanded_url": "https://x.com/ahodewanai/status/2122512376721191224/photo/2",
+              "media_key": "3_2122512359092568065",
+              "start": 83,
+              "url": "https://t.co/iwP653kJqG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122512376721191224",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122512359067406336"
+          },
+          {
+            "media_key": "3_2122512359092568065"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 9314,
+          "like_count": 185,
+          "quote_count": 4,
+          "reply_count": 12,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "实测，香港大学深圳医院，无法持证 HRT，医生表示未开展此项目。\n\n真的不能怪 MTF 私下买药，我已经持证了，跑遍深圳所有大医院全部无法 HRT，这个社会不该这样 https://t.co/iwP653kJqG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2122622715991625804",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2552,
+          "following_count": 1135,
+          "like_count": 4518,
+          "listed_count": 3,
+          "media_count": 523,
+          "tweet_count": 2457
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-09T05:20:39.000Z",
+        "description": "MtF/2020.6.1吃糖/2026.11.13持证\n期望回 fo 可直接评论或者私信我☺️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.hongdou.dev",
+                "end": 23,
+                "expanded_url": "https://blog.hongdou.dev/",
+                "start": 0,
+                "url": "https://t.co/VO1EQWwtfp"
+              }
+            ]
+          }
+        },
+        "id": "1248118040803209216",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122595166393696440",
+        "name": "关爱自闭儿童红豆豆❤🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1248118040803209216/1632791310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1442657426293997572/2M9q6bdf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3830,
+          "following_count": 519,
+          "like_count": 4282,
+          "listed_count": 16,
+          "media_count": 306,
+          "tweet_count": 882
+        },
+        "url": "https://t.co/VO1EQWwtfp",
+        "username": "ahodewanai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

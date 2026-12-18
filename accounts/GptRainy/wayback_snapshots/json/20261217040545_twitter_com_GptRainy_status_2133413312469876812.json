@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2133413312469876812",
+    "created_at": "2026-12-17T04:05:45.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T05:05:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133413312469876812"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/C8H17NO2_love/…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/C8H17NO2_love/status/2132997207213359261",
+          "start": 6,
+          "url": "https://t.co/fyF2tg9TKb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133413312469876812",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132997207213359261",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "奇异，，， https://t.co/fyF2tg9TKb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 613,
+        "media_key": "3_2132997176913690624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZntoZzaAAAP0MA.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2133413312469876812",
+        "created_at": "2026-12-17T04:05:45.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T05:05:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133413312469876812"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/C8H17NO2_love/…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/C8H17NO2_love/status/2132997207213359261",
+              "start": 6,
+              "url": "https://t.co/fyF2tg9TKb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133413312469876812",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132997207213359261",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "奇异，，， https://t.co/fyF2tg9TKb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132997176913690624"
+          ]
+        },
+        "author_id": "2128122782797975552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132997207213359261",
+        "created_at": "2026-12-16T00:32:18.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T01:32:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132997207213359261"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bSPluo5Lxp",
+              "end": 23,
+              "expanded_url": "https://x.com/C8H17NO2_love/status/2132997207213359261/photo/1",
+              "media_key": "3_2132997176913690624",
+              "start": 0,
+              "url": "https://t.co/bSPluo5Lxp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132997207213359261",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2132997176913690624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1697,
+          "like_count": 39,
+          "quote_count": 3,
+          "reply_count": 5,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/bSPluo5Lxp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandonges🇨🇳｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬🐈｜VOCALOID｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964 门槛28r好友位88r",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 129,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyeZj"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2133413312469876812",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3368,
+          "following_count": 1309,
+          "like_count": 5723,
+          "listed_count": 6,
+          "media_count": 613,
+          "tweet_count": 3098
+        },
+        "url": "https://t.co/LS2oOiyeZj",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-02T13:45:54.000Z",
+        "description": "10丨♀丨AuDHD\n姐姐@Nemuri_0717",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 13,
+                "username": "Nemuri_0717"
+              }
+            ]
+          }
+        },
+        "id": "2128122782797975552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133382065580396965",
+        "name": "Lyrica_8964",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2128122782797975552/1796232286",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128124493356802048/i7W5neCu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424,
+          "following_count": 85,
+          "like_count": 130,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 128
+        },
+        "url": "",
+        "username": "C8H17NO2_love",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2121084417825521789",
+    "created_at": "2026-11-13T03:35:07.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T04:35:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121084417825521789"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Dexerto/status…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/Dexerto/status/2120607577813705142",
+          "start": 13,
+          "url": "https://t.co/iwfUAqBb00"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121084417825521789",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120607577813705142",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "快进到一滴血原则鉴ai😹 https://t.co/iwfUAqBb00"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1400,
+        "media_key": "3_2120607574542151681",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3pWoSWcAE3FW9.jpg",
+        "width": 1400
+      },
+      {
+        "height": 1400,
+        "media_key": "3_2120607574525345792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3pWoOWAAAxQju.jpg",
+        "width": 1400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2121084417825521789",
+        "created_at": "2026-11-13T03:35:07.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T04:35:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121084417825521789"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Dexerto/status…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/Dexerto/status/2120607577813705142",
+              "start": 13,
+              "url": "https://t.co/iwfUAqBb00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121084417825521789",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120607577813705142",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "快进到一滴血原则鉴ai😹 https://t.co/iwfUAqBb00"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120607574542151681",
+            "3_2120607574525345792"
+          ]
+        },
+        "author_id": "76766018",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1112769073455095813",
+              "name": "Dexerto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1112769073455095813",
+              "name": "Dexerto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1492293504529166341",
+              "name": "Games media"
+            }
+          }
+        ],
+        "conversation_id": "2120607577813705142",
+        "created_at": "2026-11-11T20:00:20.000Z",
+        "display_text_range": [
+          0,
+          225
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T21:00:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120607577813705142"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M8UhbFaFDU",
+              "end": 249,
+              "expanded_url": "https://x.com/Dexerto/status/2120607577813705142/photo/1",
+              "media_key": "3_2120607574542151681",
+              "start": 226,
+              "url": "https://t.co/M8UhbFaFDU"
+            },
+            {
+              "display_url": "pic.x.com/M8UhbFaFDU",
+              "end": 249,
+              "expanded_url": "https://x.com/Dexerto/status/2120607577813705142/photo/2",
+              "media_key": "3_2120607574525345792",
+              "start": 226,
+              "url": "https://t.co/M8UhbFaFDU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120607577813705142",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2120607574542151681"
+          },
+          {
+            "media_key": "3_2120607574525345792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3312,
+          "impression_count": 4276672,
+          "like_count": 31708,
+          "quote_count": 1236,
+          "reply_count": 991,
+          "retweet_count": 614
+        },
+        "reply_settings": "everyone",
+        "text": "Big Walk is being review bombed after House House revealed AI was used on “well under 0.1%” of its code\n\nThe studio says a chatbot helped fix a Unity bug, with the final solution using around 10 lines of heavily modified code https://t.co/M8UhbFaFDU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2121084417825521789",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2490,
+          "following_count": 1100,
+          "like_count": 4319,
+          "listed_count": 2,
+          "media_count": 512,
+          "tweet_count": 2347
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-09-23T21:44:53.000Z",
+        "description": "The leading source for influencer, streamer, gaming, and viral content",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dexerto.com",
+                "end": 23,
+                "expanded_url": "https://www.dexerto.com/",
+                "start": 0,
+                "url": "https://t.co/2So9UX8reR"
+              }
+            ]
+          }
+        },
+        "id": "76766018",
+        "is_identity_verified": false,
+        "location": "press[at]dexerto.com",
+        "most_recent_tweet_id": "2121075697934291069",
+        "name": "Dexerto",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/76766018/1697548530",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1714301666445402112/5U5myYFv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1456420,
+          "following_count": 961,
+          "like_count": 6937,
+          "listed_count": 3933,
+          "media_count": 65092,
+          "tweet_count": 146196
+        },
+        "url": "https://t.co/2So9UX8reR",
+        "username": "Dexerto",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

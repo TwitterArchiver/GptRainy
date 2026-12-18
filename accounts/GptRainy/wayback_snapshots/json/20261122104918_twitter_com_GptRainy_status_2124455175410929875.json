@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124455175410929875",
+    "created_at": "2026-11-22T10:49:18.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T11:49:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124455175410929875"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1770098227179892736",
+          "start": 3,
+          "username": "fancyyyy202"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124455175410929875",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124431830313308657",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fancyyyy202: 重新码一个置顶！\n\n=凡西\n09|IP北京|是女生|infp|coser|精神疾病|负能|🔪|💊|🍺\n偶尔会有一些阿斯代伦/强尼银手的梦向相关 nirvana全肯定 我爱柯本\n大部分时间就是想到什么发什么的碎碎念\n我脾气很好可以随时找我玩，基本…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1210,
+        "media_key": "3_2124431772486410240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt_cPybIAAc2KI.jpg",
+        "width": 1210
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2124431786021437440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt_dCNbQAAvYVG.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2124431809475915776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt_eZlaMAAT768.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124455175410929875",
+        "created_at": "2026-11-22T10:49:18.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T11:49:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124455175410929875"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1770098227179892736",
+              "start": 3,
+              "username": "fancyyyy202"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124455175410929875",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124431830313308657",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fancyyyy202: 重新码一个置顶！\n\n=凡西\n09|IP北京|是女生|infp|coser|精神疾病|负能|🔪|💊|🍺\n偶尔会有一些阿斯代伦/强尼银手的梦向相关 nirvana全肯定 我爱柯本\n大部分时间就是想到什么发什么的碎碎念\n我脾气很好可以随时找我玩，基本…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124431772486410240",
+            "3_2124431786021437440",
+            "3_2124431809475915776"
+          ]
+        },
+        "author_id": "1770098227179892736",
+        "conversation_id": "2124431830313308657",
+        "created_at": "2026-11-22T09:16:33.000Z",
+        "display_text_range": [
+          0,
+          164
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T10:16:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124431830313308657"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SAs2HObpPO",
+              "end": 188,
+              "expanded_url": "https://x.com/fancyyyy202/status/2124431830313308657/photo/1",
+              "media_key": "3_2124431772486410240",
+              "start": 165,
+              "url": "https://t.co/SAs2HObpPO"
+            },
+            {
+              "display_url": "pic.x.com/SAs2HObpPO",
+              "end": 188,
+              "expanded_url": "https://x.com/fancyyyy202/status/2124431830313308657/photo/2",
+              "media_key": "3_2124431786021437440",
+              "start": 165,
+              "url": "https://t.co/SAs2HObpPO"
+            },
+            {
+              "display_url": "pic.x.com/SAs2HObpPO",
+              "end": 188,
+              "expanded_url": "https://x.com/fancyyyy202/status/2124431830313308657/photo/3",
+              "media_key": "3_2124431809475915776",
+              "start": 165,
+              "url": "https://t.co/SAs2HObpPO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124431830313308657",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124431772486410240"
+          },
+          {
+            "media_key": "3_2124431786021437440"
+          },
+          {
+            "media_key": "3_2124431809475915776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 408,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "重新码一个置顶！\n\n=凡西\n09|IP北京|是女生|infp|coser|精神疾病|负能|🔪|💊|🍺\n偶尔会有一些阿斯代伦/强尼银手的梦向相关 nirvana全肯定 我爱柯本\n大部分时间就是想到什么发什么的碎碎念\n我脾气很好可以随时找我玩，基本上看到都会回\n想和大家互fo互转交朋友呀\n\n🚪68 纯绿日常聊天\n\np2皮下p3皮上 https://t.co/SAs2HObpPO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124455175410929875",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2631,
+          "following_count": 1172,
+          "like_count": 4802,
+          "listed_count": 3,
+          "media_count": 539,
+          "tweet_count": 2591
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-19T14:41:28.000Z",
+        "description": "欢迎找我互fo互转哦\n可以管我叫凡西¯꒳¯|09|♀|精神疾病|负能|💊|🔪|🍺|\n飞升线阿斯代伦梦女|强尼银手梦原etj|涅槃乐队全肯定|\n我很温良🥹欢迎随时来找我玩\n🚪68 纯绿日常聊天",
+        "id": "1770098227179892736",
+        "is_identity_verified": false,
+        "location": "博德之门",
+        "most_recent_tweet_id": "2124439670347932058",
+        "name": "fancyyyy🌊",
+        "pinned_tweet_id": "2124431830313308657",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1770098227179892736/1794763323",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1770099862228627456/pJT9Omsa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 401,
+          "following_count": 525,
+          "like_count": 2399,
+          "listed_count": 1,
+          "media_count": 13,
+          "tweet_count": 168
+        },
+        "url": "",
+        "username": "fancyyyy202",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

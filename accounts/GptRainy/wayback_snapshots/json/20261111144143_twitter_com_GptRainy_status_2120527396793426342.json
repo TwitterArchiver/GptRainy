@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2120366292641431800",
+    "created_at": "2026-11-11T14:41:43.000Z",
+    "display_text_range": [
+      12,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T15:41:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120527396793426342"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1558098506505539589",
+          "start": 0,
+          "username": "Frostwu260"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120527396793426342",
+    "in_reply_to_user_id": "1558098506505539589",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120526799478153272",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Frostwu260 但是隐含了它，山东一样很低啊🤔"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2120366292641431800",
+        "created_at": "2026-11-11T14:41:43.000Z",
+        "display_text_range": [
+          12,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T15:41:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120527396793426342"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1558098506505539589",
+              "start": 0,
+              "username": "Frostwu260"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120527396793426342",
+        "in_reply_to_user_id": "1558098506505539589",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120526799478153272",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Frostwu260 但是隐含了它，山东一样很低啊🤔"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1558098506505539589",
+        "conversation_id": "2120366292641431800",
+        "created_at": "2026-11-11T14:39:21.000Z",
+        "display_text_range": [
+          10,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T15:39:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120526799478153272"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054196065172344832",
+              "start": 0,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120526799478153272",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120366292641431800",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GptRainy 呃。。。问卷调查中有个概念叫社会赞许性偏差  括号内容为复制（是指在问卷调查、实验测量或自我评价中，个体倾向于夸大符合社会期望的“好行为”或隐瞒负面行为，以获得他人的认可或避免批评，而非反映真实想法或行为。典型表现包括：在敏感话题上，如性行为、收入、腐败行为等，受访者更容易出现偏差）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120527396793426342",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2469,
+          "following_count": 1090,
+          "like_count": 4247,
+          "listed_count": 1,
+          "media_count": 510,
+          "tweet_count": 2326
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-12T14:30:20.000Z",
+        "description": "伪人😇/探索世界中|厌男|厌女|厌蠢|厌人类|\n精神病|抽象|疯癫|毒舌|中立邪恶👿|乐子人👻|\n我挺想在这写点不为人知的日记的 可惜一直没搞定账号认证",
+        "id": "1558098506505539589",
+        "is_identity_verified": false,
+        "location": "南京",
+        "most_recent_tweet_id": "2120526799478153272",
+        "name": "半死梧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1558098506505539589/1788038912",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093813073287041024/RSDBNvqJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 40,
+          "like_count": 2560,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 535
+        },
+        "url": "",
+        "username": "Frostwu260",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

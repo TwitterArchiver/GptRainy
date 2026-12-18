@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2117667790291448113",
+    "created_at": "2026-11-03T17:18:40.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T18:18:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117667790291448113"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2885028194",
+          "start": 3,
+          "username": "MizukawaYui"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117667790291448113",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117656140305862737",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MizukawaYui: 看到有关于英雄联盟比赛的二创视频，似乎一些AI视频的情节是，哪位选手输了，他就以女性形象出现，而赢家则是原本的男性形象\n\n“被插入、被得到、成为性的客体，这些说法的另一种表达，就是‘被女性化’（feminize）。男人最恐惧的，就是‘被女性化’…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 886,
+        "media_key": "3_2117656125235675136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNtBq0aQAA7CJC.jpg",
+        "width": 896
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2117667790291448113",
+        "created_at": "2026-11-03T17:18:40.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T18:18:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117667790291448113"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2885028194",
+              "start": 3,
+              "username": "MizukawaYui"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117667790291448113",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117656140305862737",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MizukawaYui: 看到有关于英雄联盟比赛的二创视频，似乎一些AI视频的情节是，哪位选手输了，他就以女性形象出现，而赢家则是原本的男性形象\n\n“被插入、被得到、成为性的客体，这些说法的另一种表达，就是‘被女性化’（feminize）。男人最恐惧的，就是‘被女性化’…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117656125235675136"
+          ]
+        },
+        "author_id": "2885028194",
+        "conversation_id": "2117656140305862737",
+        "created_at": "2026-11-03T16:32:22.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T17:32:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117656140305862737"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yI6x135jHU",
+              "end": 174,
+              "expanded_url": "https://x.com/MizukawaYui/status/2117656140305862737/photo/1",
+              "media_key": "3_2117656125235675136",
+              "start": 151,
+              "url": "https://t.co/yI6x135jHU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117656140305862737",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117656125235675136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 69,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "看到有关于英雄联盟比赛的二创视频，似乎一些AI视频的情节是，哪位选手输了，他就以女性形象出现，而赢家则是原本的男性形象\n\n“被插入、被得到、成为性的客体，这些说法的另一种表达，就是‘被女性化’（feminize）。男人最恐惧的，就是‘被女性化’，即性的主体地位的失落。”￼\n《厌女》\n\n厌女就这么普遍 https://t.co/yI6x135jHU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2117667790291448113",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2257,
+          "following_count": 1012,
+          "like_count": 3820,
+          "listed_count": 0,
+          "media_count": 475,
+          "tweet_count": 2093
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-10-31T12:37:59.000Z",
+        "description": "Transfem🏳️‍⚧️/She,Her/INFP-T/♏️/HRTing/Depression/Vegetarian/Feminist/#ProtectTransKids #AnimalRights #AbortionRightsAreHumanRights CP:@EN__Ien",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 87,
+                "start": 70,
+                "tag": "ProtectTransKids"
+              },
+              {
+                "end": 101,
+                "start": 88,
+                "tag": "AnimalRights"
+              },
+              {
+                "end": 131,
+                "start": 102,
+                "tag": "AbortionRightsAreHumanRights"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 143,
+                "start": 135,
+                "username": "EN__Ien"
+              }
+            ]
+          }
+        },
+        "id": "2885028194",
+        "is_identity_verified": false,
+        "location": "光启市精神卫生中心",
+        "most_recent_tweet_id": "2117657403525349606",
+        "name": "水川ゆい/🤏🏻#AbortionRightsAreHumanRights",
+        "pinned_tweet_id": "1434361967280488448",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2885028194/1646294436",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1948950324213059584/0TLSHqMK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4967,
+          "following_count": 931,
+          "like_count": 25594,
+          "listed_count": 15,
+          "media_count": 6700,
+          "tweet_count": 30430
+        },
+        "url": "",
+        "username": "MizukawaYui",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

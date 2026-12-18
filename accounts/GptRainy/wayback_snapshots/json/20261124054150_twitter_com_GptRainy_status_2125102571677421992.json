@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2125102571677421992",
+    "created_at": "2026-11-24T05:41:50.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T06:41:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125102571677421992"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qaq_anan/statu…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/qaq_anan/status/2124496907871694865",
+          "start": 5,
+          "url": "https://t.co/jHbQM2zUAC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125102571677421992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124496907871694865",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "添加评论 https://t.co/jHbQM2zUAC"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2125102571677421992",
+        "created_at": "2026-11-24T05:41:50.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T06:41:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125102571677421992"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qaq_anan/statu…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/qaq_anan/status/2124496907871694865",
+              "start": 5,
+              "url": "https://t.co/jHbQM2zUAC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125102571677421992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124496907871694865",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "添加评论 https://t.co/jHbQM2zUAC"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2073835944248221696",
+        "conversation_id": "2124496907871694865",
+        "created_at": "2026-11-22T13:35:08.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:35:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124496907871694865"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124496907871694865",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 130,
+          "impression_count": 193298,
+          "like_count": 3439,
+          "quote_count": 36,
+          "reply_count": 163,
+          "retweet_count": 207
+        },
+        "reply_settings": "everyone",
+        "text": "其实还挺羡慕🐢头的，不想面对这个世界了把自己缩进包皮里就好了，对世界感到好奇了再伸出头看看，还挺自在的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2125102571677421992",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2642,
+          "following_count": 1193,
+          "like_count": 4953,
+          "listed_count": 3,
+          "media_count": 542,
+          "tweet_count": 2628
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-05T18:34:29.000Z",
+        "description": "真人。随便发的 不要偷我文案\n给我帖子转到墙内的人你们真贱\n只关注黄推 私信心情好会回",
+        "id": "2073835944248221696",
+        "is_identity_verified": false,
+        "location": "📭https://ngl.link/qaq_anan",
+        "most_recent_tweet_id": "2125068453413564740",
+        "name": "干嘛。",
+        "pinned_tweet_id": "2116502038926541141",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2073835944248221696/1793169474",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116765214117109761/c8qX8Bch_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 498,
+          "following_count": 65,
+          "like_count": 4697,
+          "listed_count": 0,
+          "media_count": 167,
+          "tweet_count": 1119
+        },
+        "url": "",
+        "username": "qaq_anan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

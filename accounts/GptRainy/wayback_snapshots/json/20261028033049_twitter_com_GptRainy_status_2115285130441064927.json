@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115271000850038784"
+      ],
+      "media_source_tweet_id": [
+        "2115271323849232528"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2115285130441064927",
+    "created_at": "2026-10-28T03:30:49.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T04:30:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115285130441064927"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2052760341411708928",
+          "start": 3,
+          "username": "Amechan1_alter"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9APuF2iOq6",
+          "end": 97,
+          "expanded_url": "https://x.com/Amechan1_alter/status/2115271323849232528/photo/1",
+          "media_key": "3_2115271000850038784",
+          "start": 74,
+          "url": "https://t.co/9APuF2iOq6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115285130441064927",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115271000850038784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115271323849232528",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Amechan1_alter: 旧图新发（仅供学习使用，不构成任何药物滥用引导或者自残引导，个人持有合法合规处方。内容为ai生成仅供参考） https://t.co/9APuF2iOq6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 900,
+        "media_key": "3_2115271000850038784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVrzxKFaAAA66dT.png",
+        "width": 886
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115271000850038784"
+          ],
+          "media_source_tweet_id": [
+            "2115271323849232528"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2115285130441064927",
+        "created_at": "2026-10-28T03:30:49.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T04:30:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115285130441064927"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2052760341411708928",
+              "start": 3,
+              "username": "Amechan1_alter"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9APuF2iOq6",
+              "end": 97,
+              "expanded_url": "https://x.com/Amechan1_alter/status/2115271323849232528/photo/1",
+              "media_key": "3_2115271000850038784",
+              "start": 74,
+              "url": "https://t.co/9APuF2iOq6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115285130441064927",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115271000850038784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115271323849232528",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Amechan1_alter: 旧图新发（仅供学习使用，不构成任何药物滥用引导或者自残引导，个人持有合法合规处方。内容为ai生成仅供参考） https://t.co/9APuF2iOq6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115271000850038784"
+          ]
+        },
+        "author_id": "2052760341411708928",
+        "conversation_id": "2115271323849232528",
+        "created_at": "2026-10-28T02:35:58.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T03:35:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115271323849232528"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9APuF2iOq6",
+              "end": 77,
+              "expanded_url": "https://x.com/Amechan1_alter/status/2115271323849232528/photo/1",
+              "media_key": "3_2115271000850038784",
+              "start": 54,
+              "url": "https://t.co/9APuF2iOq6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115271323849232528",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115271000850038784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 70,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "旧图新发（仅供学习使用，不构成任何药物滥用引导或者自残引导，个人持有合法合规处方。内容为ai生成仅供参考） https://t.co/9APuF2iOq6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2115285130441064927",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2090,
+          "following_count": 984,
+          "like_count": 3643,
+          "listed_count": 0,
+          "media_count": 444,
+          "tweet_count": 1938
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-08T14:39:47.000Z",
+        "description": "💊🔪🩸I  ADHD重焦中抑 |  虚无主义 | 顺女女同 | 同类互fo|恐游像素RPG跟任系游戏爱好者| 友全部 |  言切 衛拓 黑红 狛日拒拆逆、生化里昂右向；all昴全肯定 all雷古全肯定    尤昴莱昴奥昴⬆️艾昴蕾昴❤️/绫主  all3 | 骂我者死全家永生永世不得超生",
+        "id": "2052760341411708928",
+        "is_identity_verified": false,
+        "location": "New Zealand  Auckland",
+        "most_recent_tweet_id": "2115281644039073844",
+        "name": "雨鈴2.0互关寻回（账号又被冻结了😭）",
+        "pinned_tweet_id": "2109817348115062944",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052760341411708928/1789291905",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096042663938273280/B8d49Wio_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 489,
+          "following_count": 575,
+          "like_count": 12843,
+          "listed_count": 0,
+          "media_count": 198,
+          "tweet_count": 2883
+        },
+        "url": "",
+        "username": "Amechan1_alter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

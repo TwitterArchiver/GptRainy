@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2121140154886922619",
+    "created_at": "2026-11-13T09:21:22.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T10:21:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121171551777333355"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "248151058",
+          "start": 0,
+          "username": "Tracy_Wen_Liu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121171551777333355",
+    "in_reply_to_user_id": "248151058",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121140154886922619",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Tracy_Wen_Liu 唉"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2121140154886922619",
+        "created_at": "2026-11-13T09:21:22.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:21:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121171551777333355"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "248151058",
+              "start": 0,
+              "username": "Tracy_Wen_Liu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121171551777333355",
+        "in_reply_to_user_id": "248151058",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121140154886922619",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Tracy_Wen_Liu 唉"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "248151058",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2121140154886922619",
+        "created_at": "2026-11-13T07:16:36.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:16:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121140154886922619"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121140154886922619",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 4986,
+          "like_count": 93,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "我因为Chinese spy的刻板印象吃过大亏。\n有一次采访被中国拘禁的一位美国人的MAGA母亲，劳心劳力，但报道一出来就被她告到很高层的人那里说我是Chinese spy.\n美国之音属于政府，所以我在政府部门走了很复杂一段合规流程，身心俱疲，还好我保留了邮件和采访录音。\n她告发我只是因为我名字是中国名字。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2121171551777333355",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2490,
+          "following_count": 1101,
+          "like_count": 4325,
+          "listed_count": 2,
+          "media_count": 513,
+          "tweet_count": 2349
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-02-06T10:57:57.000Z",
+        "description": "Founder of Oat Day. Past: @voanews, @nytimes, @pwc. A regular contributor to @ForeignPolicy, @WIRED, @ChinaFile, @SCMPNews, @initiumnews, @dw_chinese,etc",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 26,
+                "username": "voanews"
+              },
+              {
+                "end": 44,
+                "start": 36,
+                "username": "nytimes"
+              },
+              {
+                "end": 50,
+                "start": 46,
+                "username": "pwc"
+              },
+              {
+                "end": 91,
+                "start": 77,
+                "username": "ForeignPolicy"
+              },
+              {
+                "end": 99,
+                "start": 93,
+                "username": "WIRED"
+              },
+              {
+                "end": 111,
+                "start": 101,
+                "username": "ChinaFile"
+              },
+              {
+                "end": 122,
+                "start": 113,
+                "username": "SCMPNews"
+              },
+              {
+                "end": 136,
+                "start": 124,
+                "username": "initiumnews"
+              },
+              {
+                "end": 149,
+                "start": 138,
+                "username": "dw_chinese"
+              }
+            ]
+          }
+        },
+        "id": "248151058",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2121161035755258214",
+        "name": "Tracy Wen Liu",
+        "pinned_tweet_id": "1832983678424686842",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/248151058/1761094503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1954432531232616449/eE7wT1QL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23824,
+          "following_count": 1031,
+          "like_count": 12727,
+          "listed_count": 159,
+          "media_count": 265,
+          "tweet_count": 6300
+        },
+        "url": "",
+        "username": "Tracy_Wen_Liu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

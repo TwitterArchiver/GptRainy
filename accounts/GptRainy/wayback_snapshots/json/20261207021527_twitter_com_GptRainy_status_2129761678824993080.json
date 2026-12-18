@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2129751602148041023",
+    "created_at": "2026-12-07T02:15:27.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T03:15:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129761678824993080"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1874838241855352832",
+          "start": 0,
+          "username": "biliboardcn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129761678824993080",
+    "in_reply_to_user_id": "1874838241855352832",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129751602148041023",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@biliboardcn 何意味"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2129751602148041023",
+        "created_at": "2026-12-07T02:15:27.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T03:15:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129761678824993080"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1874838241855352832",
+              "start": 0,
+              "username": "biliboardcn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129761678824993080",
+        "in_reply_to_user_id": "1874838241855352832",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129751602148041023",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@biliboardcn 何意味"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874838241855352832",
+        "conversation_id": "2129751602148041023",
+        "created_at": "2026-12-07T01:35:25.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T02:35:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129751602148041023"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "DOWNLOAD APK → VER 1.0 (1) SIZE 174 KB OS ANDROID 8.0+ BUILD 2026-12-07 Install outside of any store. Allow unknown sources when prompted. Registration is open. It may close without",
+              "display_url": "die.aidnet.cn",
+              "end": 23,
+              "expanded_url": "https://die.aidnet.cn",
+              "start": 0,
+              "status": 200,
+              "title": "THE COUNTDOWN",
+              "unwound_url": "https://die.aidnet.cn",
+              "url": "https://t.co/eaascyK2E4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129751602148041023",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 111,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/eaascyK2E4\n自制的APP，不是病毒，昨天的是我演戏而已\n倒计时内容纯娱乐，不要当真"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2129761678824993080",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3088,
+          "following_count": 1310,
+          "like_count": 5566,
+          "listed_count": 5,
+          "media_count": 581,
+          "tweet_count": 2961
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-02T15:21:07.000Z",
+        "description": "hrt/oder/knief\n化学极乐百科编辑/原革牛逼\n无证含糖/已炸柜/精神病/码农/账号运营/B站8w粉丝小up/术力口重度依赖/瓦罗兰特\n09在校高三生，欢迎互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jile.bid",
+                "end": 23,
+                "expanded_url": "http://jile.bid",
+                "start": 0,
+                "url": "https://t.co/xope0M3Gaj"
+              }
+            ]
+          }
+        },
+        "id": "1874838241855352832",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2129758507146850524",
+        "name": "零落",
+        "pinned_tweet_id": "2124878099024384120",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874838241855352832/1794048281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117186348893519872/594g_I7__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1595,
+          "following_count": 1109,
+          "like_count": 2947,
+          "listed_count": 1,
+          "media_count": 92,
+          "tweet_count": 1575
+        },
+        "url": "https://t.co/xope0M3Gaj",
+        "username": "biliboardcn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2120410696475415017",
+    "created_at": "2026-11-11T06:58:00.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T07:58:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120410696475415017"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hellojoonbaek/…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/hellojoonbaek/status/2120025997584248931",
+          "start": 17,
+          "url": "https://t.co/xXQ3HBOWhX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120410696475415017",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120025997584248931",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "鸡巴抽烟这四个字给我躯体化笑没了 https://t.co/xXQ3HBOWhX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1393,
+        "media_key": "3_2120025964101201920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvYYcjbcAATMsx.jpg",
+        "width": 1057
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2120410696475415017",
+        "created_at": "2026-11-11T06:58:00.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T07:58:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120410696475415017"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hellojoonbaek/…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/hellojoonbaek/status/2120025997584248931",
+              "start": 17,
+              "url": "https://t.co/xXQ3HBOWhX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120410696475415017",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120025997584248931",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "鸡巴抽烟这四个字给我躯体化笑没了 https://t.co/xXQ3HBOWhX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120025964101201920"
+          ]
+        },
+        "author_id": "1532546233486970880",
+        "conversation_id": "2120025997584248931",
+        "created_at": "2026-11-10T05:29:20.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T06:29:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120025997584248931"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9buBy332l5",
+              "end": 33,
+              "expanded_url": "https://x.com/hellojoonbaek/status/2120025997584248931/photo/1",
+              "media_key": "3_2120025964101201920",
+              "start": 10,
+              "url": "https://t.co/9buBy332l5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120025997584248931",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120025964101201920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 207,
+          "impression_count": 376811,
+          "like_count": 4157,
+          "quote_count": 34,
+          "reply_count": 624,
+          "retweet_count": 105
+        },
+        "reply_settings": "everyone",
+        "text": "我已到达推特最深处 https://t.co/9buBy332l5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120410696475415017",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2465,
+          "following_count": 1091,
+          "like_count": 4226,
+          "listed_count": 1,
+          "media_count": 510,
+          "tweet_count": 2316
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-03T02:14:37.000Z",
+        "description": "谢谢你们对我的恶意 我还是会做一个刻薄又萌萌的小女孩( ^ω^ )\n\n图片号@easa_almannaei",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 38,
+                "username": "easa_almannaei"
+              }
+            ]
+          }
+        },
+        "id": "1532546233486970880",
+        "is_identity_verified": false,
+        "location": "🚪",
+        "most_recent_tweet_id": "2120269177105809797",
+        "name": "脆脆生",
+        "pinned_tweet_id": "2118008199559426121",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115569711194996736/MwpJXKTp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3891,
+          "following_count": 15,
+          "like_count": 188,
+          "listed_count": 7,
+          "media_count": 27,
+          "tweet_count": 409
+        },
+        "url": "",
+        "username": "hellojoonbaek",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

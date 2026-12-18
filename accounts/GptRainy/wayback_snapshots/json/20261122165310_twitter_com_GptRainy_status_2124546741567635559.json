@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124546741567635559",
+    "created_at": "2026-11-22T16:53:10.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T17:49:14.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124545752366231721",
+      "2124546741567635559"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/LinerFunction/…",
+          "end": 74,
+          "expanded_url": "https://twitter.com/LinerFunction/status/2124290359970664782",
+          "start": 51,
+          "url": "https://t.co/MFxJp0c7wq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124546741567635559",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124290359970664782",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "看了这个我真的感觉好虚无，我好没有用，做什么事都没有动力，我也没有为社群做任何事，我真的好没用。。。 https://t.co/MFxJp0c7wq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 900,
+        "media_key": "3_2124289943778336768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXr-curXoAADzfz.jpg",
+        "width": 682
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124545752366231721",
+        "created_at": "2026-11-22T16:49:14.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:49:14.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124545752366231721",
+          "2124546741567635559"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/LinerFunction/…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/LinerFunction/status/2124290359970664782",
+              "start": 37,
+              "url": "https://t.co/MFxJp0c7wq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124545752366231721",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124290359970664782",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "看了这个我真的感觉好虚无，我好没有用，做什么事都没有动力，求大家夸夸我😔 https://t.co/MFxJp0c7wq"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124546741567635559",
+        "created_at": "2026-11-22T16:53:10.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:49:14.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124545752366231721",
+          "2124546741567635559"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/LinerFunction/…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/LinerFunction/status/2124290359970664782",
+              "start": 51,
+              "url": "https://t.co/MFxJp0c7wq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124546741567635559",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124290359970664782",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "看了这个我真的感觉好虚无，我好没有用，做什么事都没有动力，我也没有为社群做任何事，我真的好没用。。。 https://t.co/MFxJp0c7wq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124289943778336768"
+          ]
+        },
+        "author_id": "1747704021341683712",
+        "conversation_id": "2124290359970664782",
+        "created_at": "2026-11-21T23:54:23.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T00:54:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124290359970664782"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "inline-function.github.io/Overdose-Wiki/",
+              "end": 125,
+              "expanded_url": "https://inline-function.github.io/Overdose-Wiki/",
+              "start": 102,
+              "status": 200,
+              "title": "ODW // Overdose Wiki",
+              "unwound_url": "https://inline-function.github.io/Overdose-Wiki/",
+              "url": "https://t.co/OUzV6H6YVz"
+            },
+            {
+              "display_url": "pic.x.com/RtcguB73nF",
+              "end": 149,
+              "expanded_url": "https://x.com/LinerFunction/status/2124290359970664782/photo/1",
+              "media_key": "3_2124289943778336768",
+              "start": 126,
+              "url": "https://t.co/RtcguB73nF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124290359970664782",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124289943778336768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 671,
+          "like_count": 15,
+          "quote_count": 3,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "demo v0.1 ok!\nDLC、番外、战斗、细化玩法没做。做游戏真烧token啊（）\n剧情方面出于表达考虑，与现实有一定出入：苏糖酸镁并不是NMDA激动剂；后藤自嘎时也不是第一次od。\n神秘小链接：\nhttps://t.co/OUzV6H6YVz https://t.co/RtcguB73nF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124546741567635559",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2638,
+          "following_count": 1176,
+          "like_count": 4824,
+          "listed_count": 3,
+          "media_count": 540,
+          "tweet_count": 2594
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-17T19:34:55.000Z",
+        "description": "生产日期09.10.29🎂可以叫我函子/芳沈☕170cm50kg✨研究药理学以指导他人减害与恢复🍀只承认精神障碍基于生理基础且仅带来躯体症状🎀没有政治立场🍻自杀三次耐杀王💊性压抑走开🎉创伤后应激障碍|伴精神病性症状的重度抑郁症|广泛性焦虑障碍|囤积障碍|惊恐障碍|解离性失忆障碍|回避性厌食障碍|嗜睡障碍",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/inline-functio…",
+                "end": 23,
+                "expanded_url": "https://github.com/inline-function/Sublimation",
+                "start": 0,
+                "url": "https://t.co/h25ZLKfAn3"
+              }
+            ]
+          }
+        },
+        "id": "1747704021341683712",
+        "is_identity_verified": false,
+        "location": "昨天 今天 明天",
+        "most_recent_tweet_id": "2124475443801620530",
+        "name": "☕琳妮儿芳沈🍀LinearFunction",
+        "pinned_tweet_id": "2107852039086850390",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747704021341683712/1770232017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111273421946404864/mL-dxeoE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 205,
+          "following_count": 83,
+          "like_count": 116,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 666
+        },
+        "url": "https://t.co/h25ZLKfAn3",
+        "username": "LinerFunction",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

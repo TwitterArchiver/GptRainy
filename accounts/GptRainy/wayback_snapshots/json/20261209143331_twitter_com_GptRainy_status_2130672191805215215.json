@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130672136323031040"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2130672191805215215",
+    "created_at": "2026-12-09T14:33:31.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T15:33:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130672191805215215"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/PdSxdYQOZI",
+          "end": 45,
+          "expanded_url": "https://x.com/GptRainy/status/2130672191805215215/photo/1",
+          "media_key": "3_2130672136323031040",
+          "start": 22,
+          "url": "https://t.co/PdSxdYQOZI"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 69,
+          "expanded_url": "https://twitter.com/GptRainy/status/2130641975175221530",
+          "start": 46,
+          "url": "https://t.co/RjEOtwcfFT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130672191805215215",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130672136323031040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130641975175221530",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "喜报：已成为赛博印度人，明天我将吃咖喱庆祝 https://t.co/PdSxdYQOZI https://t.co/RjEOtwcfFT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 572,
+        "media_key": "3_2130672136323031040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGrBOpbYAAiGOz.jpg",
+        "width": 1286
+      },
+      {
+        "height": 1088,
+        "media_key": "3_2130641964806852608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGPlA_aUAAXGcV.jpg",
+        "width": 1879
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130672136323031040"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2130672191805215215",
+        "created_at": "2026-12-09T14:33:31.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T15:33:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130672191805215215"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PdSxdYQOZI",
+              "end": 45,
+              "expanded_url": "https://x.com/GptRainy/status/2130672191805215215/photo/1",
+              "media_key": "3_2130672136323031040",
+              "start": 22,
+              "url": "https://t.co/PdSxdYQOZI"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 69,
+              "expanded_url": "https://twitter.com/GptRainy/status/2130641975175221530",
+              "start": 46,
+              "url": "https://t.co/RjEOtwcfFT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130672191805215215",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130672136323031040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130641975175221530",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "喜报：已成为赛博印度人，明天我将吃咖喱庆祝 https://t.co/PdSxdYQOZI https://t.co/RjEOtwcfFT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130641964806852608"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2130641975175221530",
+        "created_at": "2026-12-09T12:33:26.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T13:33:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130641975175221530"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UMoJmEaeFK",
+              "end": 83,
+              "expanded_url": "https://x.com/GptRainy/status/2130641975175221530/photo/1",
+              "media_key": "3_2130641964806852608",
+              "start": 60,
+              "url": "https://t.co/UMoJmEaeFK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130641975175221530",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130641964806852608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 560,
+          "like_count": 17,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有人知道怎么订印区gemini ultra吗？play账号是印度，出口节点也是印度，付款资料也是印度，但是还是弹出这个 https://t.co/UMoJmEaeFK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2130672191805215215",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2129876612430938261",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3197,
+          "following_count": 1320,
+          "like_count": 5619,
+          "listed_count": 5,
+          "media_count": 595,
+          "tweet_count": 2999
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

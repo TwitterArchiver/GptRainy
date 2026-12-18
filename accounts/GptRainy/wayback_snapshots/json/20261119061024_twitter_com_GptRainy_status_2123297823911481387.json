@@ -1,0 +1,465 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123228393206620160",
+        "3_2123228392682311680",
+        "3_2123228392548147200"
+      ],
+      "media_source_tweet_id": [
+        "2123228395861619013",
+        "2123228395861619013",
+        "2123228395861619013"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123297823911481387",
+    "created_at": "2026-11-19T06:10:24.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T07:10:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123297823911481387"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1657175394267848704",
+          "start": 3,
+          "username": "Zh40Le1ZOOB"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UUKOjIu0yt",
+          "end": 105,
+          "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/1",
+          "media_key": "3_2123228393206620160",
+          "start": 82,
+          "url": "https://t.co/UUKOjIu0yt"
+        },
+        {
+          "display_url": "pic.x.com/UUKOjIu0yt",
+          "end": 105,
+          "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/2",
+          "media_key": "3_2123228392682311680",
+          "start": 82,
+          "url": "https://t.co/UUKOjIu0yt"
+        },
+        {
+          "display_url": "pic.x.com/UUKOjIu0yt",
+          "end": 105,
+          "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/3",
+          "media_key": "3_2123228392548147200",
+          "start": 82,
+          "url": "https://t.co/UUKOjIu0yt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123297823911481387",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123228393206620160"
+      },
+      {
+        "media_key": "3_2123228392682311680"
+      },
+      {
+        "media_key": "3_2123228392548147200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 27
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123228395861619013",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Zh40Le1ZOOB: 小逼崽子自己在我这买了多少低价日雌自己心里没点逼数？还跟我俩咋咋呼呼装上精英了，连个海关申报都不会搞得有多废物？\n以下为基础信息 https://t.co/UUKOjIu0yt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123228393206620160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXc4-WoaoAArDmn.jpg",
+        "width": 878
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123228392682311680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXc4-UraUAAguaZ.jpg",
+        "width": 878
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123228392548147200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXc4-ULbIAAolQy.jpg",
+        "width": 878
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123228393206620160",
+            "3_2123228392682311680",
+            "3_2123228392548147200"
+          ],
+          "media_source_tweet_id": [
+            "2123228395861619013",
+            "2123228395861619013",
+            "2123228395861619013"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123297823911481387",
+        "created_at": "2026-11-19T06:10:24.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T07:10:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123297823911481387"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1657175394267848704",
+              "start": 3,
+              "username": "Zh40Le1ZOOB"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UUKOjIu0yt",
+              "end": 105,
+              "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/1",
+              "media_key": "3_2123228393206620160",
+              "start": 82,
+              "url": "https://t.co/UUKOjIu0yt"
+            },
+            {
+              "display_url": "pic.x.com/UUKOjIu0yt",
+              "end": 105,
+              "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/2",
+              "media_key": "3_2123228392682311680",
+              "start": 82,
+              "url": "https://t.co/UUKOjIu0yt"
+            },
+            {
+              "display_url": "pic.x.com/UUKOjIu0yt",
+              "end": 105,
+              "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/3",
+              "media_key": "3_2123228392548147200",
+              "start": 82,
+              "url": "https://t.co/UUKOjIu0yt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123297823911481387",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123228393206620160"
+          },
+          {
+            "media_key": "3_2123228392682311680"
+          },
+          {
+            "media_key": "3_2123228392548147200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 27
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123228395861619013",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Zh40Le1ZOOB: 小逼崽子自己在我这买了多少低价日雌自己心里没点逼数？还跟我俩咋咋呼呼装上精英了，连个海关申报都不会搞得有多废物？\n以下为基础信息 https://t.co/UUKOjIu0yt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123228393206620160",
+            "3_2123228392682311680",
+            "3_2123228392548147200"
+          ]
+        },
+        "author_id": "1657175394267848704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123228395861619013",
+        "created_at": "2026-11-19T01:34:31.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:34:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123228395861619013"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UUKOjIu0yt",
+              "end": 88,
+              "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/1",
+              "media_key": "3_2123228393206620160",
+              "start": 65,
+              "url": "https://t.co/UUKOjIu0yt"
+            },
+            {
+              "display_url": "pic.x.com/UUKOjIu0yt",
+              "end": 88,
+              "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/2",
+              "media_key": "3_2123228392682311680",
+              "start": 65,
+              "url": "https://t.co/UUKOjIu0yt"
+            },
+            {
+              "display_url": "pic.x.com/UUKOjIu0yt",
+              "end": 88,
+              "expanded_url": "https://x.com/Zh40Le1ZOOB/status/2123228395861619013/photo/3",
+              "media_key": "3_2123228392548147200",
+              "start": 65,
+              "url": "https://t.co/UUKOjIu0yt"
+            },
+            {
+              "display_url": "x.com/Sorcerer1311/s…",
+              "end": 112,
+              "expanded_url": "https://twitter.com/Sorcerer1311/status/2123091011069215056",
+              "start": 89,
+              "url": "https://t.co/SitVbg9EUf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123228395861619013",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123228393206620160"
+          },
+          {
+            "media_key": "3_2123228392682311680"
+          },
+          {
+            "media_key": "3_2123228392548147200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 6837,
+          "like_count": 147,
+          "quote_count": 8,
+          "reply_count": 7,
+          "retweet_count": 27
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123091011069215056",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "小逼崽子自己在我这买了多少低价日雌自己心里没点逼数？还跟我俩咋咋呼呼装上精英了，连个海关申报都不会搞得有多废物？\n以下为基础信息 https://t.co/UUKOjIu0yt https://t.co/SitVbg9EUf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2123297823911481387",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2610,
+          "following_count": 1156,
+          "like_count": 4606,
+          "listed_count": 3,
+          "media_count": 530,
+          "tweet_count": 2497
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-13T00:10:35.000Z",
+        "description": "Do not go gentle into that good night.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "Zh40Le1ZOOB.t.me",
+                "end": 23,
+                "expanded_url": "https://Zh40Le1ZOOB.t.me",
+                "start": 0,
+                "url": "https://t.co/pbaTs1VNGb"
+              }
+            ]
+          }
+        },
+        "id": "1657175394267848704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123296494468108489",
+        "name": "nixpkgs#command_block",
+        "pinned_tweet_id": "2041170735167848697",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832140593918570497/E8NOkWid_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1027,
+          "following_count": 853,
+          "like_count": 9607,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 8265
+        },
+        "url": "https://t.co/pbaTs1VNGb",
+        "username": "Zh40Le1ZOOB",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

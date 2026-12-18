@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2118073993660178674",
+    "created_at": "2026-11-05T05:56:30.000Z",
+    "display_text_range": [
+      30,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T06:56:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118220893684191245"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1788839920569872384",
+          "start": 0,
+          "username": "gxioyn276752"
+        },
+        {
+          "end": 29,
+          "id": "2052760341411708928",
+          "start": 14,
+          "username": "Amechan1_alter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118220893684191245",
+    "in_reply_to_user_id": "1788839920569872384",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118109992951992731",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gxioyn276752 @Amechan1_alter 你好（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2118073993660178674",
+        "created_at": "2026-11-05T05:56:30.000Z",
+        "display_text_range": [
+          30,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T06:56:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118220893684191245"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1788839920569872384",
+              "start": 0,
+              "username": "gxioyn276752"
+            },
+            {
+              "end": 29,
+              "id": "2052760341411708928",
+              "start": 14,
+              "username": "Amechan1_alter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118220893684191245",
+        "in_reply_to_user_id": "1788839920569872384",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118109992951992731",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gxioyn276752 @Amechan1_alter 你好（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1788839920569872384",
+        "conversation_id": "2118073993660178674",
+        "created_at": "2026-11-04T22:35:49.000Z",
+        "display_text_range": [
+          16,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T23:35:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118109992951992731"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2052760341411708928",
+              "start": 0,
+              "username": "Amechan1_alter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118109992951992731",
+        "in_reply_to_user_id": "2052760341411708928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 106,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118073993660178674",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Amechan1_alter 呜呜呜所以在哪有靠谱药商啊😭😭😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2118220893684191245",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2290,
+          "following_count": 1043,
+          "like_count": 3925,
+          "listed_count": 0,
+          "media_count": 484,
+          "tweet_count": 2144
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-10T07:54:23.000Z",
+        "description": "“但是哪怕是这样子还是想要被有心的人看见我身边人不为人知的细腻的另一面啊”                      \n\n                    男，非🍥，infp，q2977344354，八字，命理师卦师，塔罗🔮星盘～，欢迎骚扰喵QvQ",
+        "id": "1788839920569872384",
+        "is_identity_verified": false,
+        "location": "无锡",
+        "most_recent_tweet_id": "2118170759629832395",
+        "name": "祢霖洛拉～（人类观察ing）",
+        "pinned_tweet_id": "2005425812129083428",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079624391651176448/4GMisXwg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 331,
+          "following_count": 195,
+          "like_count": 598,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 844
+        },
+        "url": "",
+        "username": "gxioyn276752",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-08T14:39:47.000Z",
+        "description": "割o餐券I  ADHD重焦中抑 |  虚无主义 | 顺女女同 | 同类互fo| istp 5w6 | 友全部 |  言切 衛拓 黑红 狛日拒拆逆、生化里昂右向；all昴全肯定 all雷古全肯定    尤昴莱昴奥昴⬆️艾昴蕾昴❤️/绫主  all3 | 骂我者死全家永生永世不得超生",
+        "id": "2052760341411708928",
+        "is_identity_verified": false,
+        "location": "New Zealand  Auckland",
+        "most_recent_tweet_id": "2118220045478510792",
+        "name": "雨鈴2.0互关寻回（账号又被冻结了😭）",
+        "pinned_tweet_id": "2109817348115062944",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052760341411708928/1789291905",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096042663938273280/B8d49Wio_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 623,
+          "like_count": 14844,
+          "listed_count": 0,
+          "media_count": 245,
+          "tweet_count": 3318
+        },
+        "url": "",
+        "username": "Amechan1_alter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2120335941810409751",
+    "created_at": "2026-11-11T13:51:08.000Z",
+    "display_text_range": [
+      11,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T14:51:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120514666095153342"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1451928811965227008",
+          "start": 0,
+          "username": "JohnKrumm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120514666095153342",
+    "in_reply_to_user_id": "1451928811965227008",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120335941810409751",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JohnKrumm 🌹"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2120335941810409751",
+        "created_at": "2026-11-11T13:51:08.000Z",
+        "display_text_range": [
+          11,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:51:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120514666095153342"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1451928811965227008",
+              "start": 0,
+              "username": "JohnKrumm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120514666095153342",
+        "in_reply_to_user_id": "1451928811965227008",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120335941810409751",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JohnKrumm 🌹"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1451928811965227008",
+        "conversation_id": "2120335941810409751",
+        "created_at": "2026-11-11T02:00:57.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T03:00:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120335941810409751"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120335941810409751",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 5703,
+          "like_count": 286,
+          "quote_count": 2,
+          "reply_count": 11,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "Our DSA chapter based in Duluth, MN of a little over 300 has 2 city councilors, two county commissioners, a state house rep, and a state senator. Next year we have 5 openings on the city council so should be able to grab one or two. And the mayor is up then too, so who knows..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120514666095153342",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2468,
+          "following_count": 1089,
+          "like_count": 4247,
+          "listed_count": 1,
+          "media_count": 510,
+          "tweet_count": 2325
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-23T15:10:15.000Z",
+        "description": "Socialist, Marxist, motorcyclist, looking for universal programs. Twin Ports DSA member. With friends and family in Duluth, MN. https://t.co/wysHak9gHb",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "dsausa.org/join",
+                "end": 151,
+                "expanded_url": "http://dsausa.org/join",
+                "start": 128,
+                "url": "https://t.co/wysHak9gHb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "hereinduluth.com",
+                "end": 23,
+                "expanded_url": "https://www.hereinduluth.com/",
+                "start": 0,
+                "url": "https://t.co/WWgG5SHZEK"
+              }
+            ]
+          }
+        },
+        "id": "1451928811965227008",
+        "is_identity_verified": false,
+        "location": "Duluth, MN",
+        "most_recent_tweet_id": "2120349599512576129",
+        "name": "John Krumm 🌹🏍️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1451928811965227008/1698687473",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1941929775481634816/PTlTLFeJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 405,
+          "following_count": 1006,
+          "like_count": 2291,
+          "listed_count": 3,
+          "media_count": 101,
+          "tweet_count": 3369
+        },
+        "url": "https://t.co/WWgG5SHZEK",
+        "username": "JohnKrumm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

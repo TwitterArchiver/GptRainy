@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2114628966602645520",
+    "created_at": "2026-10-26T08:03:28.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T09:03:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114628966602645520"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/syyann2026/sta…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/syyann2026/status/2114590176483938615",
+          "start": 7,
+          "url": "https://t.co/scxBP8C6ef"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114628966602645520",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114590176483938615",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "msk死了！ https://t.co/scxBP8C6ef"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1814,
+        "media_key": "3_2114589490597830656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViH8CjboAAs5Rb.jpg",
+        "width": 3104
+      },
+      {
+        "height": 664,
+        "media_key": "3_2114589991674523649",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViIZNNbMAE3jpL.jpg",
+        "width": 1180
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2114628966602645520",
+        "created_at": "2026-10-26T08:03:28.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T09:03:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114628966602645520"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/syyann2026/sta…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/syyann2026/status/2114590176483938615",
+              "start": 7,
+              "url": "https://t.co/scxBP8C6ef"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114628966602645520",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114590176483938615",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "msk死了！ https://t.co/scxBP8C6ef"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114589490597830656",
+            "3_2114589991674523649"
+          ]
+        },
+        "author_id": "2038105340974092289",
+        "conversation_id": "2114590176483938615",
+        "created_at": "2026-10-26T05:29:19.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T06:29:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114590176483938615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1763577841588056064",
+              "start": 0,
+              "username": "yxrchina"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QJScGWXa9b",
+              "end": 59,
+              "expanded_url": "https://x.com/syyann2026/status/2114590176483938615/photo/1",
+              "media_key": "3_2114589490597830656",
+              "start": 36,
+              "url": "https://t.co/QJScGWXa9b"
+            },
+            {
+              "display_url": "pic.x.com/QJScGWXa9b",
+              "end": 59,
+              "expanded_url": "https://x.com/syyann2026/status/2114590176483938615/photo/1",
+              "media_key": "3_2114589991674523649",
+              "start": 36,
+              "url": "https://t.co/QJScGWXa9b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114590176483938615",
+        "in_reply_to_user_id": "1763577841588056064",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114589490597830656"
+          },
+          {
+            "media_key": "3_2114589991674523649"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 954,
+          "like_count": 13,
+          "quote_count": 11,
+          "reply_count": 2,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "@yxrchina \n我的大号被🐜🐉炸飞了\n🫠…\n还有人会关注我吗🥺… https://t.co/QJScGWXa9b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2114628966602645520",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2072,
+          "following_count": 980,
+          "like_count": 3563,
+          "listed_count": 0,
+          "media_count": 440,
+          "tweet_count": 1904
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-29T04:06:06.000Z",
+        "description": "Show Thinking… (@yxrchina)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 16,
+                "username": "yxrchina"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "20110815.xyz",
+                "end": 23,
+                "expanded_url": "http://20110815.xyz",
+                "start": 0,
+                "url": "https://t.co/9YVAFtfH7F"
+              }
+            ]
+          }
+        },
+        "id": "2038105340974092289",
+        "is_identity_verified": false,
+        "location": "Seoul",
+        "most_recent_tweet_id": "2114590354548949022",
+        "name": "uuɐ⅄ ʎS",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038105340974092289/1788014695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114591644586774528/ehyO6pip_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 92,
+          "following_count": 43,
+          "like_count": 33,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 53
+        },
+        "url": "https://t.co/9YVAFtfH7F",
+        "username": "syyann2026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

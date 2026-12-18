@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128468916632690688",
+        "3_2128468929878319104"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2128468938917126260",
+    "created_at": "2026-12-03T12:38:34.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T13:38:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128468938917126260"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 5,
+          "start": 0,
+          "tag": "虎门抽烟"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 37,
+          "id": "2089043278486450176",
+          "start": 25,
+          "username": "evilcat1738"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nq3KBY2Gon",
+          "end": 98,
+          "expanded_url": "https://x.com/GptRainy/status/2128468938917126260/photo/1",
+          "media_key": "3_2128468916632690688",
+          "start": 75,
+          "url": "https://t.co/nq3KBY2Gon"
+        },
+        {
+          "display_url": "pic.x.com/nq3KBY2Gon",
+          "end": 98,
+          "expanded_url": "https://x.com/GptRainy/status/2128468938917126260/photo/2",
+          "media_key": "3_2128468929878319104",
+          "start": 75,
+          "url": "https://t.co/nq3KBY2Gon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128468938917126260",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128468916632690688"
+      },
+      {
+        "media_key": "3_2128468929878319104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "#虎门抽烟 \n\n阿里山细支可乐青柠爆🚬\nfrom @evilcat1738 \n\n感觉阿里山的烟劲都蛮大的和同为细支的爱喜相比\n爆珠味也很足！我吸嘻嘻 https://t.co/nq3KBY2Gon"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2128468916632690688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYnXM9taIAA4V8l.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2128468929878319104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYnXNvDaYAAa5aG.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128468916632690688",
+            "3_2128468929878319104"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2128468938917126260",
+        "created_at": "2026-12-03T12:38:34.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T13:38:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128468938917126260"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "虎门抽烟"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 37,
+              "id": "2089043278486450176",
+              "start": 25,
+              "username": "evilcat1738"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nq3KBY2Gon",
+              "end": 98,
+              "expanded_url": "https://x.com/GptRainy/status/2128468938917126260/photo/1",
+              "media_key": "3_2128468916632690688",
+              "start": 75,
+              "url": "https://t.co/nq3KBY2Gon"
+            },
+            {
+              "display_url": "pic.x.com/nq3KBY2Gon",
+              "end": 98,
+              "expanded_url": "https://x.com/GptRainy/status/2128468938917126260/photo/2",
+              "media_key": "3_2128468929878319104",
+              "start": 75,
+              "url": "https://t.co/nq3KBY2Gon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128468938917126260",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128468916632690688"
+          },
+          {
+            "media_key": "3_2128468929878319104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "#虎门抽烟 \n\n阿里山细支可乐青柠爆🚬\nfrom @evilcat1738 \n\n感觉阿里山的烟劲都蛮大的和同为细支的爱喜相比\n爆珠味也很足！我吸嘻嘻 https://t.co/nq3KBY2Gon"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2128468938917126260",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3040,
+          "following_count": 1302,
+          "like_count": 5432,
+          "listed_count": 5,
+          "media_count": 574,
+          "tweet_count": 2894
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T17:36:35.000Z",
+        "description": "#泛性恋#od蛆💊#外烟售卖#一个啥子#电子烟售卖💊物购买可找我#尼古丁重度依赖🚬#穷逼#双相#欢迎fo\n（喜欢玉米片和pr）\n哪天不说话就是号封了要不然是被抓回精神病院了或者死了\n❗️❗️❗️电子烟48小时之内发❗️❗️❗️\n 无价之宝👉黏黏👈千金不换",
+        "id": "2089043278486450176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128464966114234396",
+        "name": "ʚᜊ✞ Devilcat ✞ᜊɞ ⁺",
+        "pinned_tweet_id": "2117152257678639237",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089043278486450176/1793283363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712980916457472/E3Pk0Wm7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 274,
+          "following_count": 253,
+          "like_count": 1011,
+          "listed_count": 3,
+          "media_count": 85,
+          "tweet_count": 559
+        },
+        "url": "",
+        "username": "evilcat1738",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

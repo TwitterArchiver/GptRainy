@@ -1,0 +1,406 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "San Francisco",
+          "id": "908354585005146113",
+          "name": "San Francisco"
+        }
+      },
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "California",
+          "id": "856860158428798977",
+          "name": "California"
+        }
+      }
+    ],
+    "conversation_id": "2130235854518112756",
+    "created_at": "2026-12-08T09:39:40.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T10:39:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130235854518112756"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/chromaem/statu…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/chromaem/status/2130036234257121389",
+          "start": 11,
+          "url": "https://t.co/n6EanbIaGy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130235854518112756",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130036234257121389",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的生活belike https://t.co/n6EanbIaGy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 570,
+        "media_key": "3_2130036230691913728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9oqpkagAANUFo.jpg",
+        "width": 570
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2130036230700351488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9oqpmbQAApkbo.jpg",
+        "width": 1600
+      },
+      {
+        "height": 684,
+        "media_key": "3_2130036230725500928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9oqpsbAAAgpIc.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "San Francisco",
+              "id": "908354585005146113",
+              "name": "San Francisco"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "California",
+              "id": "856860158428798977",
+              "name": "California"
+            }
+          }
+        ],
+        "conversation_id": "2130235854518112756",
+        "created_at": "2026-12-08T09:39:40.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T10:39:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130235854518112756"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/chromaem/statu…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/chromaem/status/2130036234257121389",
+              "start": 11,
+              "url": "https://t.co/n6EanbIaGy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130235854518112756",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130036234257121389",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的生活belike https://t.co/n6EanbIaGy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130036230691913728",
+            "3_2130036230700351488",
+            "3_2130036230725500928"
+          ]
+        },
+        "author_id": "1879031258745131008",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "San Francisco",
+              "id": "908354585005146113",
+              "name": "San Francisco"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "California",
+              "id": "856860158428798977",
+              "name": "California"
+            }
+          }
+        ],
+        "conversation_id": "2130036234257121389",
+        "created_at": "2026-12-07T20:26:27.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T21:26:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130036234257121389"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CIN5LL79pK",
+              "end": 176,
+              "expanded_url": "https://x.com/chromaem/status/2130036234257121389/photo/1",
+              "media_key": "3_2130036230691913728",
+              "start": 153,
+              "url": "https://t.co/CIN5LL79pK"
+            },
+            {
+              "display_url": "pic.x.com/CIN5LL79pK",
+              "end": 176,
+              "expanded_url": "https://x.com/chromaem/status/2130036234257121389/photo/2",
+              "media_key": "3_2130036230700351488",
+              "start": 153,
+              "url": "https://t.co/CIN5LL79pK"
+            },
+            {
+              "display_url": "pic.x.com/CIN5LL79pK",
+              "end": 176,
+              "expanded_url": "https://x.com/chromaem/status/2130036234257121389/photo/3",
+              "media_key": "3_2130036230725500928",
+              "start": 153,
+              "url": "https://t.co/CIN5LL79pK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130036234257121389",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130036230691913728"
+          },
+          {
+            "media_key": "3_2130036230700351488"
+          },
+          {
+            "media_key": "3_2130036230725500928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1607,
+          "impression_count": 312637,
+          "like_count": 10035,
+          "quote_count": 300,
+          "reply_count": 122,
+          "retweet_count": 843
+        },
+        "reply_settings": "everyone",
+        "text": "Qwen4-35B-A3B pill spotted in San Francisco, California. The pill contained 20mg of Heroin and 6mg of Estradiol Enanthate. (FTIR and HPLC results below) https://t.co/CIN5LL79pK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2130235854518112756",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2129876612430938261",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3165,
+          "following_count": 1315,
+          "like_count": 5582,
+          "listed_count": 5,
+          "media_count": 586,
+          "tweet_count": 2974
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-14T05:02:23.000Z",
+        "description": "analytical chemist having fun with expensive equipment",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "em.computer",
+                "end": 23,
+                "expanded_url": "http://em.computer",
+                "start": 0,
+                "url": "https://t.co/xp7v0oAQX4"
+              }
+            ]
+          }
+        },
+        "id": "1879031258745131008",
+        "is_identity_verified": false,
+        "location": "sf",
+        "most_recent_tweet_id": "2130202452226126267",
+        "name": "em",
+        "pinned_tweet_id": "2103943816613072978",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1879031258745131008/1793924944",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073985253149155328/xicQI5AN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1812,
+          "following_count": 568,
+          "like_count": 10064,
+          "listed_count": 2,
+          "media_count": 179,
+          "tweet_count": 2258
+        },
+        "url": "https://t.co/xp7v0oAQX4",
+        "username": "chromaem",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

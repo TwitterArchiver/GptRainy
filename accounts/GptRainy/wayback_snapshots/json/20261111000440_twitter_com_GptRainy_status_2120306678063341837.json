@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120306648636071936"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2120306678063341837",
+    "created_at": "2026-11-11T00:04:40.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T01:04:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120306678063341837"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/5wcdbUUrVz",
+          "end": 27,
+          "expanded_url": "https://x.com/GptRainy/status/2120306678063341837/photo/1",
+          "media_key": "3_2120306648636071936",
+          "start": 4,
+          "url": "https://t.co/5wcdbUUrVz"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/GptRainy/status/2120072019232657739",
+          "start": 28,
+          "url": "https://t.co/yMmUI2096E"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120306678063341837",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120306648636071936"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120072019232657739",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我吃饭 https://t.co/5wcdbUUrVz https://t.co/yMmUI2096E"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2120306648636071936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWzXqb7aIAABVFh.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1302,
+        "media_key": "3_2120071946058756096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwCM8sacAAzSvG.jpg",
+        "width": 1668
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120306648636071936"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2120306678063341837",
+        "created_at": "2026-11-11T00:04:40.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T01:04:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120306678063341837"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5wcdbUUrVz",
+              "end": 27,
+              "expanded_url": "https://x.com/GptRainy/status/2120306678063341837/photo/1",
+              "media_key": "3_2120306648636071936",
+              "start": 4,
+              "url": "https://t.co/5wcdbUUrVz"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/GptRainy/status/2120072019232657739",
+              "start": 28,
+              "url": "https://t.co/yMmUI2096E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120306678063341837",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120306648636071936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120072019232657739",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我吃饭 https://t.co/5wcdbUUrVz https://t.co/yMmUI2096E"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120071946058756096"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2120072019232657739",
+        "created_at": "2026-11-10T08:32:13.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:32:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120072019232657739"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c7tlMRkGMq",
+              "end": 28,
+              "expanded_url": "https://x.com/GptRainy/status/2120072019232657739/photo/1",
+              "media_key": "3_2120071946058756096",
+              "start": 5,
+              "url": "https://t.co/c7tlMRkGMq"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/GptRainy/status/2120071433917444383",
+              "start": 29,
+              "url": "https://t.co/3UH21KJJXD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120072019232657739",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120071946058756096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1023,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120071433917444383",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我不行了 https://t.co/c7tlMRkGMq https://t.co/3UH21KJJXD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120306678063341837",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2464,
+          "following_count": 1083,
+          "like_count": 4205,
+          "listed_count": 1,
+          "media_count": 508,
+          "tweet_count": 2304
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130291243162976256",
+        "3_2130291257666875392"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2130291269276704831",
+    "created_at": "2026-12-08T13:19:52.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T14:19:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130291269276704831"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/TLRO3fj1hv",
+          "end": 34,
+          "expanded_url": "https://x.com/GptRainy/status/2130291269276704831/photo/1",
+          "media_key": "3_2130291243162976256",
+          "start": 11,
+          "url": "https://t.co/TLRO3fj1hv"
+        },
+        {
+          "display_url": "pic.x.com/TLRO3fj1hv",
+          "end": 34,
+          "expanded_url": "https://x.com/GptRainy/status/2130291269276704831/photo/2",
+          "media_key": "3_2130291257666875392",
+          "start": 11,
+          "url": "https://t.co/TLRO3fj1hv"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/GptRainy/status/2130278307954598001",
+          "start": 35,
+          "url": "https://t.co/o38tR8Ymds"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130291269276704831",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130291243162976256"
+      },
+      {
+        "media_key": "3_2130291257666875392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130278307954598001",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "云南酸汤米线～我吃吃 https://t.co/TLRO3fj1hv https://t.co/o38tR8Ymds"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2130291243162976256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBQmVDawAAIl_I.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2130291257666875392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBQnLFasAAi3Uz.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2130278294369243136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBE0nCakAAi9zX.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130291243162976256",
+            "3_2130291257666875392"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2130291269276704831",
+        "created_at": "2026-12-08T13:19:52.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T14:19:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130291269276704831"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TLRO3fj1hv",
+              "end": 34,
+              "expanded_url": "https://x.com/GptRainy/status/2130291269276704831/photo/1",
+              "media_key": "3_2130291243162976256",
+              "start": 11,
+              "url": "https://t.co/TLRO3fj1hv"
+            },
+            {
+              "display_url": "pic.x.com/TLRO3fj1hv",
+              "end": 34,
+              "expanded_url": "https://x.com/GptRainy/status/2130291269276704831/photo/2",
+              "media_key": "3_2130291257666875392",
+              "start": 11,
+              "url": "https://t.co/TLRO3fj1hv"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/GptRainy/status/2130278307954598001",
+              "start": 35,
+              "url": "https://t.co/o38tR8Ymds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130291269276704831",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130291243162976256"
+          },
+          {
+            "media_key": "3_2130291257666875392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130278307954598001",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "云南酸汤米线～我吃吃 https://t.co/TLRO3fj1hv https://t.co/o38tR8Ymds"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130278294369243136"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2130278307954598001",
+        "created_at": "2026-12-08T12:28:21.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T13:28:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130278307954598001"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 42,
+              "id": "1802704441961017344",
+              "start": 29,
+              "username": "misumikaede3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oagaWonEVK",
+              "end": 69,
+              "expanded_url": "https://x.com/GptRainy/status/2130278307954598001/photo/1",
+              "media_key": "3_2130278294369243136",
+              "start": 46,
+              "url": "https://t.co/oagaWonEVK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130278307954598001",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130278294369243136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 393,
+          "like_count": 22,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大do特do完当然要逛街啦！😈图片上部是我！\n\nwith @misumikaede3 ❤️ https://t.co/oagaWonEVK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2130291269276704831",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2129876612430938261",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3174,
+          "following_count": 1315,
+          "like_count": 5583,
+          "listed_count": 5,
+          "media_count": 589,
+          "tweet_count": 2978
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

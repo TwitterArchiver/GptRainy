@@ -1,0 +1,452 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2132403018952057006",
+    "created_at": "2026-12-14T09:11:12.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T10:11:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132403018952057006"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1577362467419611137",
+          "start": 0,
+          "username": "Retepa8964"
+        },
+        {
+          "end": 29,
+          "id": "1907414826101669888",
+          "start": 13,
+          "username": "JamFarewellSong"
+        },
+        {
+          "end": 44,
+          "id": "1802704441961017344",
+          "start": 31,
+          "username": "misumikaede3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/rozydaze/statu…",
+          "end": 79,
+          "expanded_url": "https://twitter.com/rozydaze/status/2132330796426162326",
+          "start": 56,
+          "url": "https://t.co/qntTBHgNvh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132403018952057006",
+    "in_reply_to_user_id": "1577362467419611137",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132330796426162326",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Retepa8964  @JamFarewellSong  @misumikaede3 me and you https://t.co/qntTBHgNvh"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2233,
+        "height": 720,
+        "media_key": "13_2132330768592748544",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132330768592748544/img/aZbdo_TxFSLy64zw.jpg",
+        "public_metrics": {
+          "view_count": 48051
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132330768592748544/vid/avc1/410x270/fAE5fRO9QOIluNBD.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132330768592748544/vid/avc1/546x360/Naaq3uZ-QHAOMXwd.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132330768592748544/vid/avc1/1094x720/MJmtIlS5lOkxjNPA.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132330768592748544/pl/aQVE0waDoESv7Aif.m3u8"
+          }
+        ],
+        "width": 1094
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2132403018952057006",
+        "created_at": "2026-12-14T09:11:12.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T10:11:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132403018952057006"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1577362467419611137",
+              "start": 0,
+              "username": "Retepa8964"
+            },
+            {
+              "end": 29,
+              "id": "1907414826101669888",
+              "start": 13,
+              "username": "JamFarewellSong"
+            },
+            {
+              "end": 44,
+              "id": "1802704441961017344",
+              "start": 31,
+              "username": "misumikaede3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/rozydaze/statu…",
+              "end": 79,
+              "expanded_url": "https://twitter.com/rozydaze/status/2132330796426162326",
+              "start": 56,
+              "url": "https://t.co/qntTBHgNvh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132403018952057006",
+        "in_reply_to_user_id": "1577362467419611137",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132330796426162326",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Retepa8964  @JamFarewellSong  @misumikaede3 me and you https://t.co/qntTBHgNvh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132330768592748544"
+          ]
+        },
+        "author_id": "1824383084067782656",
+        "conversation_id": "2132330796426162326",
+        "created_at": "2026-12-14T04:24:13.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T05:24:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132330796426162326"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wFy0PtHihw",
+              "end": 34,
+              "expanded_url": "https://x.com/rozydaze/status/2132330796426162326/video/1",
+              "media_key": "13_2132330768592748544",
+              "start": 11,
+              "url": "https://t.co/wFy0PtHihw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132330796426162326",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2132330768592748544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 801,
+          "impression_count": 194807,
+          "like_count": 10531,
+          "quote_count": 193,
+          "reply_count": 52,
+          "retweet_count": 1367
+        },
+        "reply_settings": "everyone",
+        "text": "Me and you https://t.co/wFy0PtHihw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬🐈｜VOCALOID｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964 门槛28r好友位88r",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2132403018952057006",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈🇨🇳",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3328,
+          "following_count": 1309,
+          "like_count": 5697,
+          "listed_count": 6,
+          "media_count": 611,
+          "tweet_count": 3079
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-04T18:18:25.000Z",
+        "description": "＝阿瓜｜pc街机😻/都市传说/文史哲艺爱好者/生理女友好一切/后现代/神必学游客/oder/精分/数字游民?/查成分互fo 等待戈多@1212s1212bs1242\n👁你們怎麼辦，只有天知道。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 66,
+                "username": "1212s1212bs1242"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+6qXKXLmztmUwZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+6qXKXLmztmUwZTVl",
+                "start": 0,
+                "url": "https://t.co/5HTUylHRvt"
+              }
+            ]
+          }
+        },
+        "id": "1577362467419611137",
+        "is_identity_verified": false,
+        "location": "众神死亡的荒原",
+        "most_recent_tweet_id": "2132309580248138188",
+        "name": "無機質水樂",
+        "pinned_tweet_id": "2008084757700395499",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1577362467419611137/1756231334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101293744683425792/WHovGnkv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1069,
+          "following_count": 1260,
+          "like_count": 37010,
+          "listed_count": 1,
+          "media_count": 308,
+          "tweet_count": 3740
+        },
+        "url": "https://t.co/5HTUylHRvt",
+        "username": "Retepa8964",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-16T09:50:10.000Z",
+        "description": "Cats || Moon || Flowers",
+        "id": "1824383084067782656",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2132397116366704781",
+        "name": "𝙕",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824383084067782656/1794654334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121559871820795905/ofrb9Jom_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1102,
+          "following_count": 30,
+          "like_count": 6434,
+          "listed_count": 1,
+          "media_count": 99,
+          "tweet_count": 3355
+        },
+        "url": "",
+        "username": "rozydaze",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-02T12:48:43.000Z",
+        "description": "the Bone Gatherer；电波系中央空调；MtX（含糖中）&泛性恋&ASD&BPD&CPTSD，性别/身材焦虑；od&自伤；文娱杂食党，Gore爱好者；心目中主观排行第一的乐队：“神聖かまってちゃん”，其次是“未來電波基地”；“如果海洋注定要决堤，就让所有的苦水都注入我心中”\n期待大家来互fo😇有fo必回",
+        "id": "1907414826101669888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132095733264433334",
+        "name": "果酱离歌🏳️‍⚧️",
+        "pinned_tweet_id": "2130208477855572078",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907414826101669888/1775085260",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039485605093298176/XoZ5NfRP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 686,
+          "following_count": 1876,
+          "like_count": 7525,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 2036
+        },
+        "url": "",
+        "username": "JamFarewellSong",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-17T14:06:56.000Z",
+        "description": "20+ AuDHD BPD🌪️ enby 🍥 2025.11.14 oder💊\n精神状态奇异 政治倾向奇特 想成为不走极端的人\n🐱：@bolckAshley @RenChanXoX @kurokisama_TvT @whw8964001 @Science_010",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 66,
+                "username": "bolckAshley"
+              },
+              {
+                "end": 90,
+                "start": 79,
+                "username": "RenChanXoX"
+              },
+              {
+                "end": 106,
+                "start": 91,
+                "username": "kurokisama_TvT"
+              },
+              {
+                "end": 118,
+                "start": 107,
+                "username": "whw8964001"
+              },
+              {
+                "end": 131,
+                "start": 119,
+                "username": "Science_010"
+              }
+            ]
+          }
+        },
+        "id": "1802704441961017344",
+        "is_identity_verified": false,
+        "location": "燃素与以太之地",
+        "most_recent_tweet_id": "2132364255341273308",
+        "name": "三角枫🏳️‍⚧️#井宿三",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1802704441961017344/1780659040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128861710715174912/u9J4lV7V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2137,
+          "following_count": 1487,
+          "like_count": 48773,
+          "listed_count": 6,
+          "media_count": 501,
+          "tweet_count": 16485
+        },
+        "url": "",
+        "username": "misumikaede3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

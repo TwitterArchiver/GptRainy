@@ -1,0 +1,408 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123400856720814080",
+        "3_2123400867345039360"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123400874907341057",
+    "created_at": "2026-11-19T12:59:54.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T13:59:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123400874907341057"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/0HUGzbmOZj",
+          "end": 108,
+          "expanded_url": "https://x.com/GptRainy/status/2123400874907341057/photo/1",
+          "media_key": "3_2123400856720814080",
+          "start": 85,
+          "url": "https://t.co/0HUGzbmOZj"
+        },
+        {
+          "display_url": "pic.x.com/0HUGzbmOZj",
+          "end": 108,
+          "expanded_url": "https://x.com/GptRainy/status/2123400874907341057/photo/2",
+          "media_key": "3_2123400867345039360",
+          "start": 85,
+          "url": "https://t.co/0HUGzbmOZj"
+        },
+        {
+          "display_url": "x.com/nakasekonanaho…",
+          "end": 132,
+          "expanded_url": "https://twitter.com/nakasekonanaho/status/2121178488833294634",
+          "start": 109,
+          "url": "https://t.co/jWQArM7PHr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123400874907341057",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123400856720814080"
+      },
+      {
+        "media_key": "3_2123400867345039360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121178488833294634",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "济南的一位跨性别女性因为疾病导致的严重高血压（高压230/低压156）不得不住院治疗，但是出不起住院费以及房租。且面临花呗即将逾期的风险。请大家扩散一下❗这是她的收款码 https://t.co/0HUGzbmOZj https://t.co/jWQArM7PHr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3424,
+        "media_key": "3_2123400856720814080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfV1DSasAAUjXn.jpg",
+        "width": 2187
+      },
+      {
+        "height": 1498,
+        "media_key": "3_2123400867345039360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfV1q3bgAA22BZ.jpg",
+        "width": 1879
+      },
+      {
+        "height": 1524,
+        "media_key": "3_2121178473276575744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_wlTzbEAAI3vm.jpg",
+        "width": 1118
+      },
+      {
+        "height": 1680,
+        "media_key": "3_2121178481837084672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_wlzsaEAAs8mF.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123400856720814080",
+            "3_2123400867345039360"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123400874907341057",
+        "created_at": "2026-11-19T12:59:54.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:59:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123400874907341057"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0HUGzbmOZj",
+              "end": 108,
+              "expanded_url": "https://x.com/GptRainy/status/2123400874907341057/photo/1",
+              "media_key": "3_2123400856720814080",
+              "start": 85,
+              "url": "https://t.co/0HUGzbmOZj"
+            },
+            {
+              "display_url": "pic.x.com/0HUGzbmOZj",
+              "end": 108,
+              "expanded_url": "https://x.com/GptRainy/status/2123400874907341057/photo/2",
+              "media_key": "3_2123400867345039360",
+              "start": 85,
+              "url": "https://t.co/0HUGzbmOZj"
+            },
+            {
+              "display_url": "x.com/nakasekonanaho…",
+              "end": 132,
+              "expanded_url": "https://twitter.com/nakasekonanaho/status/2121178488833294634",
+              "start": 109,
+              "url": "https://t.co/jWQArM7PHr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123400874907341057",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123400856720814080"
+          },
+          {
+            "media_key": "3_2123400867345039360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121178488833294634",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "济南的一位跨性别女性因为疾病导致的严重高血压（高压230/低压156）不得不住院治疗，但是出不起住院费以及房租。且面临花呗即将逾期的风险。请大家扩散一下❗这是她的收款码 https://t.co/0HUGzbmOZj https://t.co/jWQArM7PHr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121178473276575744",
+            "3_2121178481837084672"
+          ]
+        },
+        "author_id": "1480515596844343297",
+        "conversation_id": "2121178488833294634",
+        "created_at": "2026-11-13T09:48:55.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:48:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121178488833294634"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Jrc2YBW0nm",
+              "end": 58,
+              "expanded_url": "https://x.com/nakasekonanaho/status/2121178488833294634/photo/1",
+              "media_key": "3_2121178473276575744",
+              "start": 35,
+              "url": "https://t.co/Jrc2YBW0nm"
+            },
+            {
+              "display_url": "pic.x.com/Jrc2YBW0nm",
+              "end": 58,
+              "expanded_url": "https://x.com/nakasekonanaho/status/2121178488833294634/photo/2",
+              "media_key": "3_2121178481837084672",
+              "start": 35,
+              "url": "https://t.co/Jrc2YBW0nm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121178488833294634",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121178473276575744"
+          },
+          {
+            "media_key": "3_2121178481837084672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2734,
+          "like_count": 21,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "收款碼，緊急狀態，如果有能力的，希望在能力範圍內多給一點支持，謝謝。 https://t.co/Jrc2YBW0nm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2123400874907341057",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2620,
+          "following_count": 1160,
+          "like_count": 4632,
+          "listed_count": 3,
+          "media_count": 533,
+          "tweet_count": 2507
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-10T12:23:50.000Z",
+        "description": "妻:@lil_tea_cpp",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 2,
+                "username": "lil_tea_cpp"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/minnakawaharuki",
+                "end": 23,
+                "expanded_url": "http://t.me/minnakawaharuki",
+                "start": 0,
+                "url": "https://t.co/8QfvaudDdF"
+              }
+            ]
+          }
+        },
+        "id": "1480515596844343297",
+        "is_identity_verified": false,
+        "location": "Westland, Nederland",
+        "most_recent_tweet_id": "2123276544244380159",
+        "name": "中世古ななほ🏳️‍⚧️",
+        "pinned_tweet_id": "2121178488833294634",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1480515596844343297/1676238005",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1997271827970977793/v0RW855P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 223,
+          "following_count": 59,
+          "like_count": 150,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 263
+        },
+        "url": "https://t.co/8QfvaudDdF",
+        "username": "nakasekonanaho",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2128283174824517951",
+    "created_at": "2026-12-03T00:20:25.000Z",
+    "display_text_range": [
+      0,
+      159
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T01:20:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128283174824517951"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 183,
+          "expanded_url": "https://twitter.com/GptRainy/status/2128178284945125503",
+          "start": 160,
+          "url": "https://t.co/thAqsCqm1o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128283174824517951",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128178284945125503",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "具体是昨晚19:30左右吃了1.5mg氯硝计划早些睡觉，22点多先后口服了20mg 1161然后鼻吸了8mg 1161。23点多感受到呼吸抑制以及瞳孔缩小……\n很不巧家里的纳洛酮在当时吃完了，还好外卖很快送到，先后舌下含服了4t纳洛酮，在1:00左右明显缓解了。在当时应该是开了语音把大家吓了一跳🥹🥹小雨对不起大家…… https://t.co/thAqsCqm1o"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2128283174824517951",
+        "created_at": "2026-12-03T00:20:25.000Z",
+        "display_text_range": [
+          0,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T01:20:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128283174824517951"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 183,
+              "expanded_url": "https://twitter.com/GptRainy/status/2128178284945125503",
+              "start": 160,
+              "url": "https://t.co/thAqsCqm1o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128283174824517951",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128178284945125503",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "具体是昨晚19:30左右吃了1.5mg氯硝计划早些睡觉，22点多先后口服了20mg 1161然后鼻吸了8mg 1161。23点多感受到呼吸抑制以及瞳孔缩小……\n很不巧家里的纳洛酮在当时吃完了，还好外卖很快送到，先后舌下含服了4t纳洛酮，在1:00左右明显缓解了。在当时应该是开了语音把大家吓了一跳🥹🥹小雨对不起大家…… https://t.co/thAqsCqm1o"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2128178284945125503",
+        "created_at": "2026-12-02T17:23:37.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T18:23:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128178284945125503"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128178284945125503",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 696,
+          "like_count": 26,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "唉，用1161+bzd差点cos爱德华，明早起来细说吧，现在是平安了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2128283174824517951",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3018,
+          "following_count": 1299,
+          "like_count": 5411,
+          "listed_count": 4,
+          "media_count": 572,
+          "tweet_count": 2885
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

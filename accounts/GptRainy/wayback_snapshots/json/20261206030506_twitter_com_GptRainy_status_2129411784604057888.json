@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129411776764915712"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2129411784604057888",
+    "created_at": "2026-12-06T03:05:06.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T04:05:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129411784604057888"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/T59avrW10Z",
+          "end": 43,
+          "expanded_url": "https://x.com/GptRainy/status/2129411784604057888/photo/1",
+          "media_key": "3_2129411776764915712",
+          "start": 20,
+          "url": "https://t.co/T59avrW10Z"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 67,
+          "expanded_url": "https://twitter.com/GptRainy/status/2129202263852036438",
+          "start": 44,
+          "url": "https://t.co/f0AnHmCn4C"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129411784604057888",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129411776764915712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129202263852036438",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我草可以用中国护照kyc而且秒过了😰😰 https://t.co/T59avrW10Z https://t.co/f0AnHmCn4C"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1753,
+        "media_key": "3_2129411776764915712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY0wupabMAAdtsL.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129411776764915712"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2129411784604057888",
+        "created_at": "2026-12-06T03:05:06.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T04:05:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129411784604057888"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/T59avrW10Z",
+              "end": 43,
+              "expanded_url": "https://x.com/GptRainy/status/2129411784604057888/photo/1",
+              "media_key": "3_2129411776764915712",
+              "start": 20,
+              "url": "https://t.co/T59avrW10Z"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/GptRainy/status/2129202263852036438",
+              "start": 44,
+              "url": "https://t.co/f0AnHmCn4C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129411784604057888",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129411776764915712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129202263852036438",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我草可以用中国护照kyc而且秒过了😰😰 https://t.co/T59avrW10Z https://t.co/f0AnHmCn4C"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2129202263852036438",
+        "created_at": "2026-12-05T13:12:33.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T14:12:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129202263852036438"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129202263852036438",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 753,
+          "like_count": 38,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "准备冲Claude Pro了，女孩思考中……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2129411784604057888",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3065,
+          "following_count": 1309,
+          "like_count": 5548,
+          "listed_count": 5,
+          "media_count": 578,
+          "tweet_count": 2945
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2117781129533268172",
+    "created_at": "2026-11-04T00:49:02.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T01:49:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117781129533268172"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/celinedionysus…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/celinedionysus_/status/2117763821909451127",
+          "start": 9,
+          "url": "https://t.co/qMX0WySVs9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117781129533268172",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117763821909451127",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我真不行了呀。。 https://t.co/qMX0WySVs9"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2117781129533268172",
+        "created_at": "2026-11-04T00:49:02.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T01:49:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117781129533268172"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/celinedionysus…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/celinedionysus_/status/2117763821909451127",
+              "start": 9,
+              "url": "https://t.co/qMX0WySVs9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117781129533268172",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117763821909451127",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真不行了呀。。 https://t.co/qMX0WySVs9"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1532066179765911553",
+        "conversation_id": "2117697974230802464",
+        "created_at": "2026-11-03T23:40:15.000Z",
+        "display_text_range": [
+          13,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T00:40:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117763821909451127"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1664109138035585025",
+              "start": 0,
+              "username": "KraushTakes"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117763821909451127",
+        "in_reply_to_user_id": "1664109138035585025",
+        "lang": "cy",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2872,
+          "like_count": 53,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117697974230802464",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KraushTakes alexandria ocasio three"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2117781129533268172",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2263,
+          "following_count": 1012,
+          "like_count": 3825,
+          "listed_count": 0,
+          "media_count": 475,
+          "tweet_count": 2096
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-01T18:27:14.000Z",
+        "description": "your buddy eric the @'s a pun / nb rockstar csr thought leader / making music as FISHER THING / https://t.co/CBtbWQIVNC",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/fisherthing",
+                "end": 119,
+                "expanded_url": "https://linktr.ee/fisherthing",
+                "start": 96,
+                "url": "https://t.co/CBtbWQIVNC"
+              }
+            ]
+          }
+        },
+        "id": "1532066179765911553",
+        "is_identity_verified": false,
+        "location": "he or they. in canada",
+        "most_recent_tweet_id": "2117774665468838262",
+        "name": "celine dionysus 🌿 fisher thing",
+        "pinned_tweet_id": "2116345997739827424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1532066179765911553/1738183730",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1684716111697215489/LAZJB_Hx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1821,
+          "following_count": 1054,
+          "like_count": 242094,
+          "listed_count": 3,
+          "media_count": 4731,
+          "tweet_count": 86157
+        },
+        "url": "",
+        "username": "celinedionysus_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-01T03:18:37.000Z",
+        "description": "cancer survivor, organizer \n@nycdsa\nhe/him",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 28,
+                "username": "nycdsa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kraush.substack.com",
+                "end": 23,
+                "expanded_url": "https://kraush.substack.com/",
+                "start": 0,
+                "url": "https://t.co/DLkTunoPVV"
+              }
+            ]
+          }
+        },
+        "id": "1664109138035585025",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117777196710531111",
+        "name": "The Sheriff of Hot Takes",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1664109138035585025/1703737653",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114562134759583744/B-1pJh8o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 962,
+          "like_count": 50597,
+          "listed_count": 17,
+          "media_count": 184,
+          "tweet_count": 11386
+        },
+        "url": "https://t.co/DLkTunoPVV",
+        "username": "KraushTakes",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2126195132672393579",
+    "created_at": "2026-11-27T06:03:17.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T07:03:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126195132672393579"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yema_ai/status…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/yema_ai/status/2125952967853388168",
+          "start": 12,
+          "url": "https://t.co/HoZr54sBPj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126195132672393579",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125952967853388168",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "转发让大家笑一笑健全人 https://t.co/HoZr54sBPj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 555,
+        "media_key": "3_2125622111800848384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-6DHSa8AAVdik.jpg",
+        "width": 1264
+      },
+      {
+        "height": 482,
+        "media_key": "3_2125622111792410624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-6DHQaMAA1Lvh.jpg",
+        "width": 1263
+      },
+      {
+        "height": 695,
+        "media_key": "3_2125622111779860480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-6DHNasAAlSWP.jpg",
+        "width": 1263
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2125622111792500737",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-6DHQbkAEMYVe.jpg",
+        "width": 1263
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2126195132672393579",
+        "created_at": "2026-11-27T06:03:17.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:03:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126195132672393579"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yema_ai/status…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/yema_ai/status/2125952967853388168",
+              "start": 12,
+              "url": "https://t.co/HoZr54sBPj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126195132672393579",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125952967853388168",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "转发让大家笑一笑健全人 https://t.co/HoZr54sBPj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125622111800848384",
+            "3_2125622111792410624",
+            "3_2125622111779860480",
+            "3_2125622111792500737"
+          ]
+        },
+        "author_id": "1960377603073994752",
+        "conversation_id": "2125952967853388168",
+        "created_at": "2026-11-26T14:01:00.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T15:01:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125952967853388168"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VlPP2TFoHA",
+              "end": 43,
+              "expanded_url": "https://x.com/yema_ai/status/2125952967853388168/photo/1",
+              "media_key": "3_2125622111800848384",
+              "start": 20,
+              "url": "https://t.co/VlPP2TFoHA"
+            },
+            {
+              "display_url": "pic.x.com/VlPP2TFoHA",
+              "end": 43,
+              "expanded_url": "https://x.com/yema_ai/status/2125952967853388168/photo/2",
+              "media_key": "3_2125622111792410624",
+              "start": 20,
+              "url": "https://t.co/VlPP2TFoHA"
+            },
+            {
+              "display_url": "pic.x.com/VlPP2TFoHA",
+              "end": 43,
+              "expanded_url": "https://x.com/yema_ai/status/2125952967853388168/photo/3",
+              "media_key": "3_2125622111779860480",
+              "start": 20,
+              "url": "https://t.co/VlPP2TFoHA"
+            },
+            {
+              "display_url": "pic.x.com/VlPP2TFoHA",
+              "end": 43,
+              "expanded_url": "https://x.com/yema_ai/status/2125952967853388168/photo/4",
+              "media_key": "3_2125622111792500737",
+              "start": 20,
+              "url": "https://t.co/VlPP2TFoHA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125952967853388168",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125622111800848384"
+          },
+          {
+            "media_key": "3_2125622111792410624"
+          },
+          {
+            "media_key": "3_2125622111779860480"
+          },
+          {
+            "media_key": "3_2125622111792500737"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 486,
+          "impression_count": 906577,
+          "like_count": 1436,
+          "quote_count": 10,
+          "reply_count": 175,
+          "retweet_count": 81
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽！\n\n为什么人不能靠考意志力戒毒？ https://t.co/VlPP2TFoHA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2126195132672393579",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2124477561510265103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2685,
+          "following_count": 1204,
+          "like_count": 5175,
+          "listed_count": 4,
+          "media_count": 551,
+          "tweet_count": 2723
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-26T16:24:03.000Z",
+        "description": "以热爱发现美好，以分享传递快乐。\n用镜头记录生活，用文字表达热爱。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com",
+                "end": 23,
+                "expanded_url": "http://x.com",
+                "start": 0,
+                "url": "https://t.co/nXGRq4S3Fn"
+              }
+            ]
+          }
+        },
+        "id": "1960377603073994752",
+        "is_identity_verified": false,
+        "location": "在你附近",
+        "most_recent_tweet_id": "2126194558950162452",
+        "name": "野码",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1960377603073994752/1794411087",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119478151382491136/2H2buFb-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9195,
+          "following_count": 7110,
+          "like_count": 24037,
+          "listed_count": 10,
+          "media_count": 711,
+          "tweet_count": 25407
+        },
+        "url": "https://t.co/nXGRq4S3Fn",
+        "username": "yema_ai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

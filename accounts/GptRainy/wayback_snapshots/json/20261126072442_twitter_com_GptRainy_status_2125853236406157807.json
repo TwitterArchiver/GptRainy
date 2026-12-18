@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2125853236406157807",
+    "created_at": "2026-11-26T07:24:42.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T08:24:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125853236406157807"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1869440990970556416",
+          "start": 3,
+          "username": "SnowfairySerina"
+        }
+      ],
+      "urls": [
+        {
+          "description": "SSF Play 是几个 macOS App，让 Apple Silicon 的 Mac 运行你 Steam 库里的 Windows 游戏，另有一个是 Battle.net 上的游戏。编好的六个 App 卖 $10（按 ¥1,500 日元结算），另有免费的 Community Build。基于开源项目 Wine 和 DXMT。",
+          "display_url": "play.ssf.network/zh-cn",
+          "end": 136,
+          "expanded_url": "https://play.ssf.network/zh-cn",
+          "images": [
+            {
+              "height": 1260,
+              "url": "https://pbs.twimg.com/news_img/2125820324503818241/np0gUQ0D?format=jpg&name=orig",
+              "width": 2400
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2125820324503818241/np0gUQ0D?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 113,
+          "status": 200,
+          "title": "在 Apple Silicon 的 Mac 上运行你 Steam 库里的 Windows 游戏 — SSF Play",
+          "unwound_url": "https://play.ssf.network/zh-cn",
+          "url": "https://t.co/G98hfZ3US9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125853236406157807",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125820312898199876",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SnowfairySerina: 因应生活费问题 宣传一下猫咪球（我对象）做的网站 可以在Apple上运行本来不好运行的部分游戏 包含部分大作 也有免费版\n\n我们最近有收到一两笔订阅 如果你喜欢的话 也欢迎帮我们宣传\nhttps://t.co/G98hfZ3US9"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2125853236406157807",
+        "created_at": "2026-11-26T07:24:42.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T08:24:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125853236406157807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1869440990970556416",
+              "start": 3,
+              "username": "SnowfairySerina"
+            }
+          ],
+          "urls": [
+            {
+              "description": "SSF Play 是几个 macOS App，让 Apple Silicon 的 Mac 运行你 Steam 库里的 Windows 游戏，另有一个是 Battle.net 上的游戏。编好的六个 App 卖 $10（按 ¥1,500 日元结算），另有免费的 Community Build。基于开源项目 Wine 和 DXMT。",
+              "display_url": "play.ssf.network/zh-cn",
+              "end": 136,
+              "expanded_url": "https://play.ssf.network/zh-cn",
+              "images": [
+                {
+                  "height": 1260,
+                  "url": "https://pbs.twimg.com/news_img/2125820324503818241/np0gUQ0D?format=jpg&name=orig",
+                  "width": 2400
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2125820324503818241/np0gUQ0D?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 113,
+              "status": 200,
+              "title": "在 Apple Silicon 的 Mac 上运行你 Steam 库里的 Windows 游戏 — SSF Play",
+              "unwound_url": "https://play.ssf.network/zh-cn",
+              "url": "https://t.co/G98hfZ3US9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125853236406157807",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125820312898199876",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SnowfairySerina: 因应生活费问题 宣传一下猫咪球（我对象）做的网站 可以在Apple上运行本来不好运行的部分游戏 包含部分大作 也有免费版\n\n我们最近有收到一两笔订阅 如果你喜欢的话 也欢迎帮我们宣传\nhttps://t.co/G98hfZ3US9"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1869440990970556416",
+        "conversation_id": "2125820312898199876",
+        "created_at": "2026-11-26T05:13:53.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T06:13:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125820312898199876"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "SSF Play 是几个 macOS App，让 Apple Silicon 的 Mac 运行你 Steam 库里的 Windows 游戏，另有一个是 Battle.net 上的游戏。编好的六个 App 卖 $10（按 ¥1,500 日元结算），另有免费的 Community Build。基于开源项目 Wine 和 DXMT。",
+              "display_url": "play.ssf.network/zh-cn",
+              "end": 115,
+              "expanded_url": "https://play.ssf.network/zh-cn",
+              "images": [
+                {
+                  "height": 1260,
+                  "url": "https://pbs.twimg.com/news_img/2125820324503818241/np0gUQ0D?format=jpg&name=orig",
+                  "width": 2400
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2125820324503818241/np0gUQ0D?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 92,
+              "status": 200,
+              "title": "在 Apple Silicon 的 Mac 上运行你 Steam 库里的 Windows 游戏 — SSF Play",
+              "unwound_url": "https://play.ssf.network/zh-cn",
+              "url": "https://t.co/G98hfZ3US9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125820312898199876",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 559,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "因应生活费问题 宣传一下猫咪球（我对象）做的网站 可以在Apple上运行本来不好运行的部分游戏 包含部分大作 也有免费版\n\n我们最近有收到一两笔订阅 如果你喜欢的话 也欢迎帮我们宣传\nhttps://t.co/G98hfZ3US9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2125853236406157807",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2124477561510265103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2664,
+          "following_count": 1205,
+          "like_count": 5126,
+          "listed_count": 4,
+          "media_count": 550,
+          "tweet_count": 2697
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-18T17:54:48.000Z",
+        "description": "Web3游民/星空礼品店作者和明信片铺子的守夜人/",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sites.google.com/view/snowfairy…",
+                "end": 23,
+                "expanded_url": "https://sites.google.com/view/snowfairygiftshop1026/",
+                "start": 0,
+                "url": "https://t.co/0pMrgaWnai"
+              }
+            ]
+          }
+        },
+        "id": "1869440990970556416",
+        "is_identity_verified": false,
+        "location": "珠宝盒星系 千载云屏“我想回星空去”",
+        "most_recent_tweet_id": "2125852521226768598",
+        "name": "永不炒作 永不乞讨 永不屈服",
+        "pinned_tweet_id": "2125820312898199876",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1869440990970556416/1789746510",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124541639498620928/qIrhwufh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1340,
+          "following_count": 1352,
+          "like_count": 5319,
+          "listed_count": 7,
+          "media_count": 1001,
+          "tweet_count": 7795
+        },
+        "url": "https://t.co/0pMrgaWnai",
+        "username": "SnowfairySerina",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

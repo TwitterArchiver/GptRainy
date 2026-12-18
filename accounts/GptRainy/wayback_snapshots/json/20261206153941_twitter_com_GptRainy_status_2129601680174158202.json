@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129601668878872577"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2129601680174158202",
+    "created_at": "2026-12-06T15:39:41.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T16:39:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129601680174158202"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Fc9S0UbIUZ",
+          "end": 31,
+          "expanded_url": "https://x.com/GptRainy/status/2129601680174158202/photo/1",
+          "media_key": "3_2129601668878872577",
+          "start": 8,
+          "url": "https://t.co/Fc9S0UbIUZ"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 55,
+          "expanded_url": "https://twitter.com/GptRainy/status/2129576078226391309",
+          "start": 32,
+          "url": "https://t.co/7kAjJMl8cp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129601680174158202",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129601668878872577"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129576078226391309",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "呜呜……🥵🥵🥵 https://t.co/Fc9S0UbIUZ https://t.co/7kAjJMl8cp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2129601668878872577",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3db0qasAEuLsQ.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129601668878872577"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2129601680174158202",
+        "created_at": "2026-12-06T15:39:41.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T16:39:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129601680174158202"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Fc9S0UbIUZ",
+              "end": 31,
+              "expanded_url": "https://x.com/GptRainy/status/2129601680174158202/photo/1",
+              "media_key": "3_2129601668878872577",
+              "start": 8,
+              "url": "https://t.co/Fc9S0UbIUZ"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/GptRainy/status/2129576078226391309",
+              "start": 32,
+              "url": "https://t.co/7kAjJMl8cp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129601680174158202",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129601668878872577"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129576078226391309",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "呜呜……🥵🥵🥵 https://t.co/Fc9S0UbIUZ https://t.co/7kAjJMl8cp"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2129576078226391309",
+        "created_at": "2026-12-06T13:57:57.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T14:57:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129576078226391309"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/GptRainy/status/2129533120915378500",
+              "start": 17,
+              "url": "https://t.co/McLafZzldD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129576078226391309",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 438,
+          "like_count": 24,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129533120915378500",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "被枫姐姐用脚踩脸了斯哈斯哈🥵🥵🥵 https://t.co/McLafZzldD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2129601680174158202",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3081,
+          "following_count": 1311,
+          "like_count": 5558,
+          "listed_count": 5,
+          "media_count": 580,
+          "tweet_count": 2956
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

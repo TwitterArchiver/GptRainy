@@ -1,0 +1,413 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10033247448",
+          "name": "笑点"
+        }
+      },
+      {
+        "domain": {
+          "description": "Television Show Genres",
+          "id": "22",
+          "name": "TV Genres"
+        },
+        "entity": {
+          "id": "1281311445355905024",
+          "name": "Comedy TV"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Television",
+          "id": "1072937043393560576",
+          "name": "Television"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1281311445355905024",
+          "name": "Comedy TV"
+        }
+      }
+    ],
+    "conversation_id": "2112016899618058693",
+    "created_at": "2026-10-19T03:04:02.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T04:04:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112016899618058693"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Woodenmaniy/st…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/Woodenmaniy/status/2111721074308317286",
+          "start": 9,
+          "url": "https://t.co/kOXtsdADWe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112016899618058693",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111721074308317286",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "笑点: 雅利安人 https://t.co/kOXtsdADWe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2652,
+        "media_key": "3_2111721031287386112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5XFu6bMAAu6bA.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2652,
+        "media_key": "3_2111721050790936576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5XG3kbwAAC1EI.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10033247448",
+              "name": "笑点"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television Show Genres",
+              "id": "22",
+              "name": "TV Genres"
+            },
+            "entity": {
+              "id": "1281311445355905024",
+              "name": "Comedy TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1281311445355905024",
+              "name": "Comedy TV"
+            }
+          }
+        ],
+        "conversation_id": "2112016899618058693",
+        "created_at": "2026-10-19T03:04:02.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T04:04:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112016899618058693"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Woodenmaniy/st…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/Woodenmaniy/status/2111721074308317286",
+              "start": 9,
+              "url": "https://t.co/kOXtsdADWe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112016899618058693",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111721074308317286",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "笑点: 雅利安人 https://t.co/kOXtsdADWe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111721031287386112",
+            "3_2111721050790936576"
+          ]
+        },
+        "author_id": "2086700058670403584",
+        "conversation_id": "2111721074308317286",
+        "created_at": "2026-10-18T07:28:32.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T08:28:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111721074308317286"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1yHKLAPc5A",
+              "end": 31,
+              "expanded_url": "https://x.com/Woodenmaniy/status/2111721074308317286/photo/1",
+              "media_key": "3_2111721031287386112",
+              "start": 8,
+              "url": "https://t.co/1yHKLAPc5A"
+            },
+            {
+              "display_url": "pic.x.com/1yHKLAPc5A",
+              "end": 31,
+              "expanded_url": "https://x.com/Woodenmaniy/status/2111721074308317286/photo/1",
+              "media_key": "3_2111721050790936576",
+              "start": 8,
+              "url": "https://t.co/1yHKLAPc5A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111721074308317286",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111721031287386112"
+          },
+          {
+            "media_key": "3_2111721050790936576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4014,
+          "like_count": 70,
+          "quote_count": 0,
+          "reply_count": 29,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "？这种人有病吧 https://t.co/1yHKLAPc5A"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2112016899618058693",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1782,
+          "following_count": 927,
+          "like_count": 3290,
+          "listed_count": 0,
+          "media_count": 417,
+          "tweet_count": 1747
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T06:30:14.000Z",
+        "description": "2011.1.22/郑州/高中生/可以直接叫我木木/发一些日常、抽象内容/欢迎聊天，可聊任何话题/不od不割手无酒无烟/抑郁中度（真没事啦）/想安慰心情不太好的人/做题入/仅反极端、反动、降智群体\n爱国，不见证，爱和平，拒绝恶意\n好好爱自己\n一般都会fo的~\nQ：3779821957，欢迎~\n防炸@mulinmuran",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 149,
+                "username": "mulinmuran"
+              }
+            ]
+          }
+        },
+        "id": "2086700058670403584",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2111746523998441585",
+        "name": "木里木人",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086700058670403584/1787592506",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098606536688115712/t_ccY9aN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328,
+          "following_count": 766,
+          "like_count": 15802,
+          "listed_count": 0,
+          "media_count": 129,
+          "tweet_count": 2483
+        },
+        "url": "",
+        "username": "Woodenmaniy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

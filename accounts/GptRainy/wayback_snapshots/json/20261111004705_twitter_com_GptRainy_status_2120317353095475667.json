@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2120317353095475667",
+    "created_at": "2026-11-11T00:47:05.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T01:47:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120317353095475667"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1994385940522192896",
+          "start": 3,
+          "username": "IfLab_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120317353095475667",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120111921407934756",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @IfLab_: 我虽然是不喜欢ai绘画也反对加速取代的，但是现在不参与反ai绘画的讨论就是因为大多数人还停留在非常保守道德化的的状态里，一旦问他们为什么反对ai，就给出几乎没有过思考的那种本能担忧，比如ai侵犯人的版权、ai使用者太邪恶（）想要通过危机与进步颠覆这个社会…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2120317353095475667",
+        "created_at": "2026-11-11T00:47:05.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T01:47:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120317353095475667"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1994385940522192896",
+              "start": 3,
+              "username": "IfLab_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120317353095475667",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120111921407934756",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @IfLab_: 我虽然是不喜欢ai绘画也反对加速取代的，但是现在不参与反ai绘画的讨论就是因为大多数人还停留在非常保守道德化的的状态里，一旦问他们为什么反对ai，就给出几乎没有过思考的那种本能担忧，比如ai侵犯人的版权、ai使用者太邪恶（）想要通过危机与进步颠覆这个社会…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1994385940522192896",
+        "conversation_id": "2120111921407934756",
+        "created_at": "2026-11-10T11:10:46.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T12:10:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120111921407934756"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/MizukiWorkshop…",
+              "end": 168,
+              "expanded_url": "https://twitter.com/MizukiWorkshop/status/2120003406135689607",
+              "start": 145,
+              "url": "https://t.co/1RnuskDlJs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120111921407934756",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 3646,
+          "like_count": 41,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120003406135689607",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我虽然是不喜欢ai绘画也反对加速取代的，但是现在不参与反ai绘画的讨论就是因为大多数人还停留在非常保守道德化的的状态里，一旦问他们为什么反对ai，就给出几乎没有过思考的那种本能担忧，比如ai侵犯人的版权、ai使用者太邪恶（）想要通过危机与进步颠覆这个社会的人根本不会在意这种concern https://t.co/1RnuskDlJs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120317353095475667",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2464,
+          "following_count": 1083,
+          "like_count": 4211,
+          "listed_count": 1,
+          "media_count": 509,
+          "tweet_count": 2309
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-11-28T12:41:01.000Z",
+        "description": "he/any\noc art achieve+stuff\n@cry57881\n🏳️‍🌈🏳️‍⚧️🚩🇦🇶",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 28,
+                "username": "cry57881"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "gasoline451.straw.page",
+                "end": 23,
+                "expanded_url": "https://gasoline451.straw.page/",
+                "start": 0,
+                "url": "https://t.co/jTAA7cuU7w"
+              }
+            ]
+          }
+        },
+        "id": "1994385940522192896",
+        "is_identity_verified": false,
+        "location": "not South Pole",
+        "most_recent_tweet_id": "2120316458274071020",
+        "name": "it felt like a banishment🇦🇶",
+        "pinned_tweet_id": "2093231946524459180",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1994385940522192896/1790285765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120224215789928448/h_lnY1Fh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 85,
+          "like_count": 8169,
+          "listed_count": 1,
+          "media_count": 62,
+          "tweet_count": 2947
+        },
+        "url": "https://t.co/jTAA7cuU7w",
+        "username": "IfLab_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

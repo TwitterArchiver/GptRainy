@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2129048459416379803",
+    "created_at": "2026-12-05T03:01:23.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T04:01:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129048459416379803"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1582294028711772160",
+          "start": 3,
+          "username": "hongjunlv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129048459416379803",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129037333660078490",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hongjunlv: 我最喜欢的海报！吗呀把大家画的太帅了，太有aura了。。而且你托此造型真的格外的帅\n以及我今天才发现海报里有劳rua……我rua当年也是乌克兰封疆大吏啊😆"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2129048459416379803",
+        "created_at": "2026-12-05T03:01:23.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T04:01:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129048459416379803"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1582294028711772160",
+              "start": 3,
+              "username": "hongjunlv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129048459416379803",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129037333660078490",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hongjunlv: 我最喜欢的海报！吗呀把大家画的太帅了，太有aura了。。而且你托此造型真的格外的帅\n以及我今天才发现海报里有劳rua……我rua当年也是乌克兰封疆大吏啊😆"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1582294028711772160",
+        "conversation_id": "2129037333660078490",
+        "created_at": "2026-12-05T02:17:10.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T03:17:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129037333660078490"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/maratmaenad/st…",
+              "end": 101,
+              "expanded_url": "https://twitter.com/maratmaenad/status/2128841563102912922",
+              "start": 78,
+              "url": "https://t.co/7irJuAyPT9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129037333660078490",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 54,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128841563102912922",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我最喜欢的海报！吗呀把大家画的太帅了，太有aura了。。而且你托此造型真的格外的帅\n以及我今天才发现海报里有劳rua……我rua当年也是乌克兰封疆大吏啊😆 https://t.co/7irJuAyPT9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2129048459416379803",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3057,
+          "following_count": 1305,
+          "like_count": 5510,
+          "listed_count": 5,
+          "media_count": 576,
+          "tweet_count": 2925
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-18T08:55:51.000Z",
+        "description": "La société，c'est moi😉",
+        "id": "1582294028711772160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129041225428730181",
+        "name": "大都会抽象工作室",
+        "pinned_tweet_id": "1902405185961333134",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1582294028711772160/1726549555",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1632894612871282698/OB_yL8tP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 371,
+          "following_count": 126,
+          "like_count": 21960,
+          "listed_count": 1,
+          "media_count": 233,
+          "tweet_count": 7105
+        },
+        "url": "",
+        "username": "hongjunlv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

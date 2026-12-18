@@ -1,0 +1,199 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130245664894578688"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2130245674109210747",
+    "created_at": "2026-12-08T10:18:41.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T11:18:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130245674109210747"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/UTSn6sUKAw",
+          "end": 80,
+          "expanded_url": "https://x.com/GptRainy/status/2130245674109210747/photo/1",
+          "media_key": "3_2130245664894578688",
+          "start": 57,
+          "url": "https://t.co/UTSn6sUKAw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130245674109210747",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130245664894578688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我要气死了今天才发现我有个包月充电半年多前开的，就看了一次视频，现在才发现也就是说白扣了我半年多钱😡😡😡我已急哭 https://t.co/UTSn6sUKAw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1564,
+        "media_key": "3_2130245664894578688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAnJUxbcAAfVJX.jpg",
+        "width": 1078
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130245664894578688"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2130245674109210747",
+        "created_at": "2026-12-08T10:18:41.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T11:18:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130245674109210747"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UTSn6sUKAw",
+              "end": 80,
+              "expanded_url": "https://x.com/GptRainy/status/2130245674109210747/photo/1",
+              "media_key": "3_2130245664894578688",
+              "start": 57,
+              "url": "https://t.co/UTSn6sUKAw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130245674109210747",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130245664894578688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我要气死了今天才发现我有个包月充电半年多前开的，就看了一次视频，现在才发现也就是说白扣了我半年多钱😡😡😡我已急哭 https://t.co/UTSn6sUKAw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2130245674109210747",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2129876612430938261",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3166,
+          "following_count": 1315,
+          "like_count": 5582,
+          "listed_count": 5,
+          "media_count": 587,
+          "tweet_count": 2975
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

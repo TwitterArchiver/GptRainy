@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124080830436069702",
+    "created_at": "2026-11-21T11:25:11.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:25:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124101816778695138"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2048279078101209088",
+          "start": 0,
+          "username": "MOSS588226"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124101816778695138",
+    "in_reply_to_user_id": "2048279078101209088",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124080830436069702",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MOSS588226 。不太像"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2800,
+        "media_key": "3_2124080800299892736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpAO-gaQAA250i.jpg",
+        "width": 1272
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2124080815944630272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpAP4yaAAAH_sX.jpg",
+        "width": 1272
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124080830436069702",
+        "created_at": "2026-11-21T11:25:11.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:25:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124101816778695138"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2048279078101209088",
+              "start": 0,
+              "username": "MOSS588226"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124101816778695138",
+        "in_reply_to_user_id": "2048279078101209088",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124080830436069702",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MOSS588226 。不太像"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124080800299892736",
+            "3_2124080815944630272"
+          ]
+        },
+        "author_id": "2048279078101209088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124080830436069702",
+        "created_at": "2026-11-21T10:01:48.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:01:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124080830436069702"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6uH6neVEqc",
+              "end": 30,
+              "expanded_url": "https://x.com/MOSS588226/status/2124080830436069702/photo/1",
+              "media_key": "3_2124080800299892736",
+              "start": 7,
+              "url": "https://t.co/6uH6neVEqc"
+            },
+            {
+              "display_url": "pic.x.com/6uH6neVEqc",
+              "end": 30,
+              "expanded_url": "https://x.com/MOSS588226/status/2124080830436069702/photo/2",
+              "media_key": "3_2124080815944630272",
+              "start": 7,
+              "url": "https://t.co/6uH6neVEqc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124080830436069702",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124080800299892736"
+          },
+          {
+            "media_key": "3_2124080815944630272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 675,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这是晶哥吗😨 https://t.co/6uH6neVEqc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124101816778695138",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2630,
+          "following_count": 1184,
+          "like_count": 4755,
+          "listed_count": 3,
+          "media_count": 535,
+          "tweet_count": 2561
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-26T05:52:53.000Z",
+        "description": "TaiXian|木桶饭|出厂日期2011.01.19|无证含糖🍥|喜欢打游戏但是玩的很菜|社恐|致力于成为SQ第一药娘",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/taixian258",
+                "end": 23,
+                "expanded_url": "http://t.me/taixian258",
+                "start": 0,
+                "url": "https://t.co/zYGtKNq2A9"
+              }
+            ]
+          }
+        },
+        "id": "2048279078101209088",
+        "is_identity_verified": false,
+        "location": "距离你0.3km",
+        "most_recent_tweet_id": "2124092127814762932",
+        "name": "MOSS🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2123780016572170505",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048279078101209088/1783804643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120466908688556032/BlFnpKT0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 60,
+          "following_count": 81,
+          "like_count": 391,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 66
+        },
+        "url": "https://t.co/zYGtKNq2A9",
+        "username": "MOSS588226",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2119286103857631504",
+    "created_at": "2026-11-09T02:27:27.000Z",
+    "display_text_range": [
+      14,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T03:27:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119617836759110083"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1633807750215114752",
+          "start": 0,
+          "username": "dirtylove333"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119617836759110083",
+    "in_reply_to_user_id": "1633807750215114752",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119286103857631504",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dirtylove333 宝宝snpt耐药更快"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2119286103857631504",
+        "created_at": "2026-11-09T02:27:27.000Z",
+        "display_text_range": [
+          14,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:27:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119617836759110083"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1633807750215114752",
+              "start": 0,
+              "username": "dirtylove333"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119617836759110083",
+        "in_reply_to_user_id": "1633807750215114752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119286103857631504",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dirtylove333 宝宝snpt耐药更快"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1633807750215114752",
+        "conversation_id": "2119286103857631504",
+        "created_at": "2026-11-08T04:29:16.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T05:29:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119286103857631504"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119286103857631504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1533,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "普瑞耐药太快了……感觉快被拖进地狱了，买了酸奶葡萄不知道能不能过渡一下，。。但普瑞巴林是神药啊？！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2119617836759110083",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2426,
+          "following_count": 1072,
+          "like_count": 4145,
+          "listed_count": 0,
+          "media_count": 500,
+          "tweet_count": 2267
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-09T12:31:47.000Z",
+        "description": "＝香香 06主业画师/自设/音游 （mai，烤，arc，phi）有对象。\n💊圈的宝宝来卢关😭\n对正常人很友好🥰爱大家\n可以小窗找我玩呀",
+        "id": "1633807750215114752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119465582072602912",
+        "name": "镜镜",
+        "pinned_tweet_id": "2113298094620385386",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1633807750215114752/1792823908",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116023873439440896/ifgx9wvK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65,
+          "following_count": 184,
+          "like_count": 1468,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 688
+        },
+        "url": "",
+        "username": "dirtylove333",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

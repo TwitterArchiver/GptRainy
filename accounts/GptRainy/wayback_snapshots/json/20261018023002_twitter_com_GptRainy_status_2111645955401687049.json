@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2111645955401687049",
+    "created_at": "2026-10-18T02:30:02.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T03:30:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111645955401687049"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/qinraorc/statu…",
+          "end": 105,
+          "expanded_url": "https://twitter.com/qinraorc/status/2111486769577500684",
+          "start": 82,
+          "url": "https://t.co/pd1w3tyRDh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111645955401687049",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111486769577500684",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "因为我骂沐雨卖策划药的时候你没看见而已，，，何况我从来没说卖这个有问题啊，直接卖已列管物质的只有小鸭丸一次吧。何况bro的逻辑还停留在村口大爷水平“来来来谁有理” https://t.co/pd1w3tyRDh"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2111645955401687049",
+        "created_at": "2026-10-18T02:30:02.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T03:30:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111645955401687049"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qinraorc/statu…",
+              "end": 105,
+              "expanded_url": "https://twitter.com/qinraorc/status/2111486769577500684",
+              "start": 82,
+              "url": "https://t.co/pd1w3tyRDh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111645955401687049",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111486769577500684",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "因为我骂沐雨卖策划药的时候你没看见而已，，，何况我从来没说卖这个有问题啊，直接卖已列管物质的只有小鸭丸一次吧。何况bro的逻辑还停留在村口大爷水平“来来来谁有理” https://t.co/pd1w3tyRDh"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110336016930492416",
+        "conversation_id": "2111097262617305109",
+        "created_at": "2026-10-17T15:57:30.000Z",
+        "display_text_range": [
+          10,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:57:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111486769577500684"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054196065172344832",
+              "start": 0,
+              "username": "GptRainy"
+            },
+            {
+              "end": 56,
+              "id": "1962425480612851712",
+              "start": 45,
+              "username": "yaowubaike"
+            },
+            {
+              "end": 85,
+              "id": "2081009888818278400",
+              "start": 73,
+              "username": "JiGuang_Lab"
+            },
+            {
+              "end": 100,
+              "id": "1518404201168007168",
+              "start": 86,
+              "username": "godspeedyou50"
+            },
+            {
+              "end": 114,
+              "id": "1386670401422434304",
+              "start": 101,
+              "username": "xx1012000456"
+            },
+            {
+              "end": 125,
+              "id": "1659962043460354050",
+              "start": 115,
+              "username": "SalviaSWC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111486769577500684",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 53,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111097262617305109",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GptRainy 对了 你怎么不去批判马鹏宇卖策划药呢？你让马鹏宇来说两句看看咱俩谁傻逼@yaowubaike 你让全药圈过来批判批判咱俩谁傻逼@JiGuang_Lab @godspeedyou50 @xx1012000456 @SalviaSWC 真的 不要为了显得自己清高就去批判别人 你真不配开团我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2111645955401687049",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2109512586853232646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1770,
+          "following_count": 911,
+          "like_count": 3213,
+          "listed_count": 0,
+          "media_count": 415,
+          "tweet_count": 1722
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-14T11:46:56.000Z",
+        "description": "友好所有人 😋\n希望大家也对我友好🤤\n09年/17岁/oder/路亚佬/公路佬/弹弓佬🥵\n江苏邳州欢迎来骚扰捏",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qinraorc",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qinraorc",
+                "start": 0,
+                "url": "https://t.co/s8TA0B9kIE"
+              }
+            ]
+          }
+        },
+        "id": "2110336016930492416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111501521259249790",
+        "name": "侵扰",
+        "pinned_tweet_id": "2111122366717993177",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110336016930492416/1791978853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110337267160297472/NZ1n95kI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 36,
+          "like_count": 35,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 46
+        },
+        "url": "https://t.co/s8TA0B9kIE",
+        "username": "qinraorc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

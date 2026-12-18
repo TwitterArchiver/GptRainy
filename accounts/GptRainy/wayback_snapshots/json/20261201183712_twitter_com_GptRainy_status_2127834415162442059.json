@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2127808420590084312",
+    "created_at": "2026-12-01T18:37:12.000Z",
+    "display_text_range": [
+      7,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T19:37:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127834415162442059"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1823331804902051841",
+          "start": 0,
+          "username": "0z5aa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127834415162442059",
+    "in_reply_to_user_id": "1823331804902051841",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127832776573669622",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0z5aa why？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2127808420590084312",
+        "created_at": "2026-12-01T18:37:12.000Z",
+        "display_text_range": [
+          7,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T19:37:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127834415162442059"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1823331804902051841",
+              "start": 0,
+              "username": "0z5aa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127834415162442059",
+        "in_reply_to_user_id": "1823331804902051841",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127832776573669622",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0z5aa why？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1823331804902051841",
+        "conversation_id": "2127808420590084312",
+        "created_at": "2026-12-01T18:30:41.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T19:30:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127832776573669622"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054196065172344832",
+              "start": 0,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127832776573669622",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127808420590084312",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GptRainy 主播说话好像户晨风"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2127834415162442059",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2862,
+          "following_count": 1262,
+          "like_count": 5392,
+          "listed_count": 4,
+          "media_count": 567,
+          "tweet_count": 2855
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-13T12:12:41.000Z",
+        "description": "AI Infra Lead of a Startup\nMember of SSAIL Lab @UofIllinois @uccl_proj @MPI_IS\nContributor to @Linux @PythonPr @vllm_project\nB.A. @uni_tue\n非二元ADHD皮下精神小妹偶尔出低质cos",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 47,
+                "username": "UofIllinois"
+              },
+              {
+                "end": 70,
+                "start": 60,
+                "username": "uccl_proj"
+              },
+              {
+                "end": 78,
+                "start": 71,
+                "username": "MPI_IS"
+              },
+              {
+                "end": 100,
+                "start": 94,
+                "username": "Linux"
+              },
+              {
+                "end": 110,
+                "start": 101,
+                "username": "PythonPr"
+              },
+              {
+                "end": 124,
+                "start": 111,
+                "username": "vllm_project"
+              },
+              {
+                "end": 138,
+                "start": 130,
+                "username": "uni_tue"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "dezhenlu.github.io",
+                "end": 23,
+                "expanded_url": "https://dezhenlu.github.io",
+                "start": 0,
+                "url": "https://t.co/veXB00GeeX"
+              }
+            ]
+          }
+        },
+        "id": "1823331804902051841",
+        "is_identity_verified": false,
+        "location": "Tübingen, Deutschland",
+        "most_recent_tweet_id": "2127832776573669622",
+        "name": "天使向量機🖤⁺˚",
+        "pinned_tweet_id": "2101690735229858143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1823331804902051841/1795636022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089362262045892608/egbL9d9X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2239,
+          "following_count": 361,
+          "like_count": 9033,
+          "listed_count": 6,
+          "media_count": 156,
+          "tweet_count": 3787
+        },
+        "url": "https://t.co/veXB00GeeX",
+        "username": "0z5aa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

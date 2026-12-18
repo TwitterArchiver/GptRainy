@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2112118099851841994",
+    "created_at": "2026-10-19T09:58:40.000Z",
+    "display_text_range": [
+      14,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T10:58:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112121244212678717"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "4017600255",
+          "start": 0,
+          "username": "Anarchyunity"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112121244212678717",
+    "in_reply_to_user_id": "4017600255",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112118099851841994",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Anarchyunity 🤓"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2112118099851841994",
+        "created_at": "2026-10-19T09:58:40.000Z",
+        "display_text_range": [
+          14,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T10:58:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112121244212678717"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "4017600255",
+              "start": 0,
+              "username": "Anarchyunity"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112121244212678717",
+        "in_reply_to_user_id": "4017600255",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112118099851841994",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Anarchyunity 🤓"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4017600255",
+        "conversation_id": "2112118099851841994",
+        "created_at": "2026-10-19T09:46:10.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T10:46:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112118099851841994"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054196065172344832",
+              "start": 0,
+              "username": "GptRainy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112118099851841994",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@GptRainy 我在跟小雨见面，有丶太冷清了🥶比较哈人，我在想能不能在他家o大"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2112121244212678717",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1785,
+          "following_count": 931,
+          "like_count": 3302,
+          "listed_count": 0,
+          "media_count": 417,
+          "tweet_count": 1756
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-10-22T15:09:05.000Z",
+        "description": "想称呼我就叫我安那其，双性恋🌈，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人，11年，传奇药师攒学费中☠️助理@purity1415742/正在期盼大麻与致幻剂合法化\ndis群组：https://t.co/qo02O9G4mC\n提问箱：https://t.co/tUMEz5telw",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 59,
+                "username": "purity1415742"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/V9hxkR3B",
+                "end": 117,
+                "expanded_url": "https://discord.gg/V9hxkR3B",
+                "start": 94,
+                "url": "https://t.co/qo02O9G4mC"
+              },
+              {
+                "display_url": "ngl.link/anarchy18939",
+                "end": 145,
+                "expanded_url": "https://ngl.link/anarchy18939",
+                "start": 122,
+                "url": "https://t.co/tUMEz5telw"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+yni2P3MRcnw3Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+yni2P3MRcnw3YWM0",
+                "start": 0,
+                "url": "https://t.co/pSEtU4UuXq"
+              }
+            ]
+          }
+        },
+        "id": "4017600255",
+        "is_identity_verified": false,
+        "location": "只是一个单纯喜欢药物的人",
+        "most_recent_tweet_id": "2112118099851841994",
+        "name": "无政府主义联盟²（无职转生版）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4017600255/1792316903",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111768356462424064/rDjeDbOZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 143,
+          "like_count": 57,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 60
+        },
+        "url": "https://t.co/pSEtU4UuXq",
+        "username": "Anarchyunity",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

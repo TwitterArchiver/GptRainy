@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2119470614465642965",
+    "created_at": "2026-11-08T17:23:11.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T18:23:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119480868368711777"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "385825811",
+          "start": 0,
+          "username": "rong8338"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119480868368711777",
+    "in_reply_to_user_id": "385825811",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119470614465642965",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rong8338 呃呃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2119470614465642965",
+        "created_at": "2026-11-08T17:23:11.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T18:23:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119480868368711777"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "385825811",
+              "start": 0,
+              "username": "rong8338"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119480868368711777",
+        "in_reply_to_user_id": "385825811",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119470614465642965",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rong8338 呃呃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "385825811",
+        "conversation_id": "2119470614465642965",
+        "created_at": "2026-11-08T16:42:27.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T17:42:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119470614465642965"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gptrainy/statu…",
+              "end": 66,
+              "expanded_url": "https://twitter.com/gptrainy/status/2119427489143660786",
+              "start": 43,
+              "url": "https://t.co/FitgAE6rvQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119470614465642965",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119427489143660786",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "他媽馬斯克整天推這種垃圾 slop 給我，他媽的能不能先把基本的原理學明白了再來搞？ https://t.co/FitgAE6rvQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2119480868368711777",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2418,
+          "following_count": 1072,
+          "like_count": 4135,
+          "listed_count": 0,
+          "media_count": 501,
+          "tweet_count": 2260
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-10-06T06:08:14.000Z",
+        "description": "aka 茸，犬犬｜🏳️‍⚧️｜🩷💛💙｜icon: @shidukichan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 25,
+                "username": "shidukichan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rong.cat/qa",
+                "end": 23,
+                "expanded_url": "https://rong.cat/qa",
+                "start": 0,
+                "url": "https://t.co/njreF14KH1"
+              }
+            ]
+          }
+        },
+        "id": "385825811",
+        "is_identity_verified": false,
+        "location": "Pure Illsion",
+        "most_recent_tweet_id": "2119470614465642965",
+        "name": "海鹽綿綿冰 ☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/385825811/1793311893",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116247106826670080/P3hbcvZX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 341,
+          "following_count": 324,
+          "like_count": 11278,
+          "listed_count": 2,
+          "media_count": 389,
+          "tweet_count": 5376
+        },
+        "url": "https://t.co/njreF14KH1",
+        "username": "rong8338",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

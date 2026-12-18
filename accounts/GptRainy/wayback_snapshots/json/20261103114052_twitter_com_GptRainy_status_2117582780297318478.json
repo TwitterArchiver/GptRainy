@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2117582780297318478",
+    "created_at": "2026-11-03T11:40:52.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T12:40:42.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117582741139296452",
+      "2117582780297318478"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Hoshiori233/st…",
+          "end": 62,
+          "expanded_url": "https://twitter.com/Hoshiori233/status/2117534674746786031",
+          "start": 39,
+          "url": "https://t.co/mHlQTKVCQT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117582780297318478",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117534674746786031",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "me，躁期借区政府扶持政策注册了个公司然后郁期面对一堆税务申报什么的懵逼了😐 https://t.co/mHlQTKVCQT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2911,
+        "media_key": "3_2117534660058292224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWL-jdxaIAAKSTK.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2117582741139296452",
+        "created_at": "2026-11-03T11:40:42.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T12:40:42.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117582741139296452",
+          "2117582780297318478"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Hoshiori233/st…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/Hoshiori233/status/2117534674746786031",
+              "start": 37,
+              "url": "https://t.co/mHlQTKVCQT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117582741139296452",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117534674746786031",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "me，躁期借区政府扶持政策注册了个公司然后郁期面对一堆税务什么的懵逼了😐 https://t.co/mHlQTKVCQT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2117582780297318478",
+        "created_at": "2026-11-03T11:40:52.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T12:40:42.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117582741139296452",
+          "2117582780297318478"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Hoshiori233/st…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/Hoshiori233/status/2117534674746786031",
+              "start": 39,
+              "url": "https://t.co/mHlQTKVCQT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117582780297318478",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117534674746786031",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "me，躁期借区政府扶持政策注册了个公司然后郁期面对一堆税务申报什么的懵逼了😐 https://t.co/mHlQTKVCQT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117534660058292224"
+          ]
+        },
+        "author_id": "1794299107701604352",
+        "conversation_id": "2117534674746786031",
+        "created_at": "2026-11-03T08:29:43.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T09:29:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117534674746786031"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8ym2k5JEn9",
+              "end": 54,
+              "expanded_url": "https://x.com/Hoshiori233/status/2117534674746786031/photo/1",
+              "media_key": "3_2117534660058292224",
+              "start": 31,
+              "url": "https://t.co/8ym2k5JEn9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117534674746786031",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117534660058292224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 729,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这双相有力气\n躁期库库一通给你注册了个公司\n到了郁期就有福了 https://t.co/8ym2k5JEn9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2117582780297318478",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2254,
+          "following_count": 1009,
+          "like_count": 3817,
+          "listed_count": 0,
+          "media_count": 475,
+          "tweet_count": 2089
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-25T09:27:09.000Z",
+        "description": "Hoshiori | 星織 Just a soft soul\nMtx HRT | Exists since 13.05.2009\nWriting code, chasing dreams.\nAlways happy to make friends!\nNo Sex No Lifeee",
+        "id": "1794299107701604352",
+        "is_identity_verified": false,
+        "location": "まだ夢の途中",
+        "most_recent_tweet_id": "2117534674746786031",
+        "name": "星織 🏳️‍⚧️",
+        "pinned_tweet_id": "2114428671520014369",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1794299107701604352/1783590672",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107789908257701888/wM3f4mUm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 341,
+          "following_count": 328,
+          "like_count": 5147,
+          "listed_count": 0,
+          "media_count": 133,
+          "tweet_count": 606
+        },
+        "url": "",
+        "username": "Hoshiori233",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

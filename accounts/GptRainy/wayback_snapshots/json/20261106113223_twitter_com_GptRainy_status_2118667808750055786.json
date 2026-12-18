@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2118667808750055786",
+    "created_at": "2026-11-06T11:32:23.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T12:32:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118667808750055786"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/LokeeR25/statu…",
+          "end": 140,
+          "expanded_url": "https://twitter.com/LokeeR25/status/2118599091735396470",
+          "start": 117,
+          "url": "https://t.co/fIX0uKImrW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118667808750055786",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118599091735396470",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "加巴喷丁分次服用法：每次服用300-600mg，每隔45-60min重复一次，3次就能有很强的感觉了，甚至我耐受还是比较高的！宝宝们可以先喝一瓶牛奶什么的（因为加吧需要脂肪才能在小肠被转运进入血液）饱腹能增加20%的加巴总暴露量哦😉 https://t.co/fIX0uKImrW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2118598945916243968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWbGhDja0AAOMkX.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2118667808750055786",
+        "created_at": "2026-11-06T11:32:23.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T12:32:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118667808750055786"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/LokeeR25/statu…",
+              "end": 140,
+              "expanded_url": "https://twitter.com/LokeeR25/status/2118599091735396470",
+              "start": 117,
+              "url": "https://t.co/fIX0uKImrW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118667808750055786",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118599091735396470",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "加巴喷丁分次服用法：每次服用300-600mg，每隔45-60min重复一次，3次就能有很强的感觉了，甚至我耐受还是比较高的！宝宝们可以先喝一瓶牛奶什么的（因为加吧需要脂肪才能在小肠被转运进入血液）饱腹能增加20%的加巴总暴露量哦😉 https://t.co/fIX0uKImrW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118598945916243968"
+          ]
+        },
+        "author_id": "1650070249302265856",
+        "conversation_id": "2118599091735396470",
+        "created_at": "2026-11-06T06:59:19.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T07:59:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118599091735396470"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lrdrppacPB",
+              "end": 50,
+              "expanded_url": "https://x.com/LokeeR25/status/2118599091735396470/photo/1",
+              "media_key": "3_2118598945916243968",
+              "start": 27,
+              "url": "https://t.co/lrdrppacPB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118599091735396470",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118598945916243968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 479,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "为什么3000mg的加巴喷丁吃下去之后一点感觉都没有 https://t.co/lrdrppacPB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2118667808750055786",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2317,
+          "following_count": 1031,
+          "like_count": 3999,
+          "listed_count": 0,
+          "media_count": 491,
+          "tweet_count": 2189
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-23T09:33:07.000Z",
+        "description": "也许是R, 也许不是/梦想定居霓虹/常驻济南/骑行/被世界抛弃的孩子",
+        "id": "1650070249302265856",
+        "is_identity_verified": false,
+        "location": "香港（中國）",
+        "most_recent_tweet_id": "2118599091735396470",
+        "name": "Mia米娅",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1650070249302265856/1749806044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078841012630474752/pey2WRlQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 190,
+          "following_count": 46,
+          "like_count": 29,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 46
+        },
+        "url": "",
+        "username": "LokeeR25",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

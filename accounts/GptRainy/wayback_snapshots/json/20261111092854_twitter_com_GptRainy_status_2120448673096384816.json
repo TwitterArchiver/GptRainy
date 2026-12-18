@@ -1,0 +1,426 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2120345278515421224",
+    "created_at": "2026-11-11T09:28:54.000Z",
+    "display_text_range": [
+      32,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T10:28:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120448673096384816"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1313307135766392833",
+          "start": 0,
+          "username": "NaiLonBlair8964"
+        },
+        {
+          "end": 31,
+          "id": "1833775663222075392",
+          "start": 17,
+          "username": "SocDemCNBunny"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120448673096384816",
+    "in_reply_to_user_id": "1313307135766392833",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120407210870374828",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NaiLonBlair8964 @SocDemCNBunny 是的，还有邪恶的沙威玛法，它让我不得不控制体重😡"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2120345278515421224",
+        "created_at": "2026-11-11T09:28:54.000Z",
+        "display_text_range": [
+          32,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T10:28:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120448673096384816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1313307135766392833",
+              "start": 0,
+              "username": "NaiLonBlair8964"
+            },
+            {
+              "end": 31,
+              "id": "1833775663222075392",
+              "start": 17,
+              "username": "SocDemCNBunny"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120448673096384816",
+        "in_reply_to_user_id": "1313307135766392833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120407210870374828",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NaiLonBlair8964 @SocDemCNBunny 是的，还有邪恶的沙威玛法，它让我不得不控制体重😡"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1313307135766392833",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Shakira",
+              "id": "806568365112205312",
+              "name": "Shakira"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Shakira",
+              "id": "806568365112205312",
+              "name": "Shakira"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Pop",
+              "id": "810938279801470977",
+              "name": "Pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Latino",
+              "id": "849684576913940480",
+              "name": "Latin pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Shakira",
+              "id": "806568365112205312",
+              "name": "Shakira"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pop",
+              "id": "810938279801470977",
+              "name": "Pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Latino",
+              "id": "849684576913940480",
+              "name": "Latin pop"
+            }
+          }
+        ],
+        "conversation_id": "2120345278515421224",
+        "created_at": "2026-11-11T06:44:08.000Z",
+        "display_text_range": [
+          15,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T07:44:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120407210870374828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1833775663222075392",
+              "start": 0,
+              "username": "SocDemCNBunny"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120407210870374828",
+        "in_reply_to_user_id": "1833775663222075392",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 86,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120345278515421224",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SocDemCNBunny 因为实行了Shakira Law"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120448673096384816",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2466,
+          "following_count": 1091,
+          "like_count": 4232,
+          "listed_count": 1,
+          "media_count": 510,
+          "tweet_count": 2318
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-06T02:36:47.000Z",
+        "description": "Democratic Socialist、Marxist🌹👊，Unionist ⚙️，Lutheran Christian✝️，“大中华胶”，Vive la Mai 68！definitely KOP（#YNWA） #我是麻酱，阿尔都塞-后结构-拉康精神分析，不擅长好好说话，暴脾气请见谅。",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 106,
+                "start": 101,
+                "tag": "YNWA"
+              },
+              {
+                "end": 113,
+                "start": 108,
+                "tag": "我是麻酱"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "matters.town/@shinoharablair",
+                "end": 23,
+                "expanded_url": "https://matters.town/@shinoharablair",
+                "start": 0,
+                "url": "https://t.co/cwhwkZghj2"
+              }
+            ]
+          }
+        },
+        "id": "1313307135766392833",
+        "is_identity_verified": false,
+        "location": "推特大街114514号",
+        "most_recent_tweet_id": "2120446614900986310",
+        "name": "木柜子痴 奶龙布莱尔✝️👊🌹（淡推）",
+        "pinned_tweet_id": "2070322737021948083",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1313307135766392833/1775115263",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068369870438510592/DhmH-v11_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3022,
+          "following_count": 2818,
+          "like_count": 218269,
+          "listed_count": 24,
+          "media_count": 2452,
+          "tweet_count": 58038
+        },
+        "url": "https://t.co/cwhwkZghj2",
+        "username": "NaiLonBlair8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-11T07:52:53.000Z",
+        "description": "医学预科🥼+政治学🏛️｜法国交换中🇫🇷｜民社🌹｜进步派⏩｜INTP🧪｜🇺🇦🇵🇸｜🚹🚺平等｜🏳️‍🌈🏳️‍⚧️友好｜中文🇨🇳English🇺🇸Français🇫🇷｜国际主义🌍+左翼民族主义🇨🇳🇭🇰🇲🇴🇹🇼｜樊星🏓+罗迷⚽️｜Retardophobia厌蠢",
+        "id": "1833775663222075392",
+        "is_identity_verified": false,
+        "location": "巴勒斯坦民主联邦共和国耶路撒冷自由市",
+        "most_recent_tweet_id": "2120370134934245497",
+        "name": "Lapin Chan Socialiste🇨🇳🇫🇷🇺🇦🇵🇸🏳️‍🌈🏳️‍⚧️",
+        "pinned_tweet_id": "2086378144475611440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1833775663222075392/1786089172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115043899169251329/UDaoK82F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1177,
+          "following_count": 1406,
+          "like_count": 36684,
+          "listed_count": 8,
+          "media_count": 2903,
+          "tweet_count": 16421
+        },
+        "url": "",
+        "username": "SocDemCNBunny",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

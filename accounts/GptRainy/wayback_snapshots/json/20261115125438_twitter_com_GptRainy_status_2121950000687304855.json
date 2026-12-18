@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2121908638042538494",
+    "created_at": "2026-11-15T12:54:38.000Z",
+    "display_text_range": [
+      11,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T13:54:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121950000687304855"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1302693716688211968",
+          "start": 0,
+          "username": "MEKARUKA_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121950000687304855",
+    "in_reply_to_user_id": "1302693716688211968",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121908638042538494",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MEKARUKA_ 我笑的不行了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2121908638042538494",
+        "created_at": "2026-11-15T12:54:38.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T13:54:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121950000687304855"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1302693716688211968",
+              "start": 0,
+              "username": "MEKARUKA_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121950000687304855",
+        "in_reply_to_user_id": "1302693716688211968",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121908638042538494",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MEKARUKA_ 我笑的不行了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1302693716688211968",
+        "conversation_id": "2121908638042538494",
+        "created_at": "2026-11-15T10:10:17.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T11:10:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121908638042538494"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121908638042538494",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 879,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我不会点开任何我未关注的人且看起来不像同圈的人的主页了，因为我现在在外面，我刚才想查成分一打开就是一个雷霆大逼🙏"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2121950000687304855",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2509,
+          "following_count": 1104,
+          "like_count": 4399,
+          "listed_count": 2,
+          "media_count": 517,
+          "tweet_count": 2394
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-06T19:42:50.000Z",
+        "description": "いつかなくなる\n不健全 友跨 LGBT友好 选择性互关🤍\n我是女生不是男娘 不约炮🪽爱我请给我发15块吃个焦糖鹅肝寿司 或者52的樱花味猫条 谢谢你祝你暴富\n要约我线下先给我转一万块\n防炸@4mbqpn\n提问箱⬇️\nhttps://t.co/VOD46ZQIki",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 101,
+                "start": 94,
+                "username": "4mbqpn"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/zhaxiazz33/bit",
+                "end": 131,
+                "expanded_url": "https://ngl.link/zhaxiazz33/bit",
+                "start": 108,
+                "url": "https://t.co/VOD46ZQIki"
+              }
+            ]
+          }
+        },
+        "id": "1302693716688211968",
+        "is_identity_verified": false,
+        "location": "1.3km",
+        "most_recent_tweet_id": "2121935368664883537",
+        "name": "前额叶切除受益者",
+        "pinned_tweet_id": "2118735418665705855",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1302693716688211968/1794061138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118266339689447424/0si6IlVR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1205,
+          "following_count": 415,
+          "like_count": 9093,
+          "listed_count": 5,
+          "media_count": 308,
+          "tweet_count": 2500
+        },
+        "url": "",
+        "username": "MEKARUKA_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

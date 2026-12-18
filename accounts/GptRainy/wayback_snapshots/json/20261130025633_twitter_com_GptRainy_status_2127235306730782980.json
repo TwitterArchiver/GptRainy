@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126883722851241985"
+      ],
+      "media_source_tweet_id": [
+        "2126883743315136793"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2127235306730782980",
+    "created_at": "2026-11-30T02:56:33.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T03:56:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127235306730782980"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1393728498825457666",
+          "start": 3,
+          "username": "Polyfelineose"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QDoWHEtKUx",
+          "end": 140,
+          "expanded_url": "https://x.com/Polyfelineose/status/2126883743315136793/photo/1",
+          "media_key": "3_2126883722851241985",
+          "start": 117,
+          "url": "https://t.co/QDoWHEtKUx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127235306730782980",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126883722851241985"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126883743315136793",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Polyfelineose: 这个时候又承认心理性别是什么就该是什么了\n在中国，只要可能携带了一点性攻击力就会被打成男性，所以男性其实就是社会意义上危险人物/被告/潜在猥亵犯强奸犯/低等性别/达利特/力工的代名词\n​反驳拉黑 https://t.co/QDoWHEtKUx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126883722851241985",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQ1eisb0AEDJK-.jpg",
+        "width": 957
+      },
+      {
+        "height": 2047,
+        "media_key": "3_2126883729285279744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQ1e6qbcAAYI13.jpg",
+        "width": 954
+      },
+      {
+        "height": 720,
+        "media_key": "3_2126883736251957248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQ1fUnagAAEkIE.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126883722851241985"
+          ],
+          "media_source_tweet_id": [
+            "2126883743315136793"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2127235306730782980",
+        "created_at": "2026-11-30T02:56:33.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T03:56:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127235306730782980"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1393728498825457666",
+              "start": 3,
+              "username": "Polyfelineose"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QDoWHEtKUx",
+              "end": 140,
+              "expanded_url": "https://x.com/Polyfelineose/status/2126883743315136793/photo/1",
+              "media_key": "3_2126883722851241985",
+              "start": 117,
+              "url": "https://t.co/QDoWHEtKUx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127235306730782980",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126883722851241985"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126883743315136793",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Polyfelineose: 这个时候又承认心理性别是什么就该是什么了\n在中国，只要可能携带了一点性攻击力就会被打成男性，所以男性其实就是社会意义上危险人物/被告/潜在猥亵犯强奸犯/低等性别/达利特/力工的代名词\n​反驳拉黑 https://t.co/QDoWHEtKUx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126883722851241985",
+            "3_2126883729285279744",
+            "3_2126883736251957248"
+          ]
+        },
+        "author_id": "1393728498825457666",
+        "conversation_id": "2126883743315136793",
+        "created_at": "2026-11-29T03:39:34.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T04:39:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126883743315136793"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QDoWHEtKUx",
+              "end": 121,
+              "expanded_url": "https://x.com/Polyfelineose/status/2126883743315136793/photo/1",
+              "media_key": "3_2126883722851241985",
+              "start": 98,
+              "url": "https://t.co/QDoWHEtKUx"
+            },
+            {
+              "display_url": "pic.x.com/QDoWHEtKUx",
+              "end": 121,
+              "expanded_url": "https://x.com/Polyfelineose/status/2126883743315136793/photo/2",
+              "media_key": "3_2126883729285279744",
+              "start": 98,
+              "url": "https://t.co/QDoWHEtKUx"
+            },
+            {
+              "display_url": "pic.x.com/QDoWHEtKUx",
+              "end": 121,
+              "expanded_url": "https://x.com/Polyfelineose/status/2126883743315136793/photo/3",
+              "media_key": "3_2126883736251957248",
+              "start": 98,
+              "url": "https://t.co/QDoWHEtKUx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126883743315136793",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126883722851241985"
+          },
+          {
+            "media_key": "3_2126883729285279744"
+          },
+          {
+            "media_key": "3_2126883736251957248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 3191,
+          "like_count": 146,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "这个时候又承认心理性别是什么就该是什么了\n在中国，只要可能携带了一点性攻击力就会被打成男性，所以男性其实就是社会意义上危险人物/被告/潜在猥亵犯强奸犯/低等性别/达利特/力工的代名词\n​反驳拉黑 https://t.co/QDoWHEtKUx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2127235306730782980",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2733,
+          "following_count": 1216,
+          "like_count": 5307,
+          "listed_count": 5,
+          "media_count": 559,
+          "tweet_count": 2796
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-16T00:42:34.000Z",
+        "description": "🏳️‍⚧️🏳️‍🌈/有证🍥/家长党/百合控/种族为缅因猫/最喜欢@a1ter__eg0",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "a1ter__eg0"
+              }
+            ]
+          }
+        },
+        "id": "1393728498825457666",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127071273343988006",
+        "name": "Polyfelinose🏳️‍⚧️",
+        "pinned_tweet_id": "2126883743315136793",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1393728498825457666/1704554666",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089939370241593344/1ptooSAT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51,
+          "following_count": 62,
+          "like_count": 567,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 329
+        },
+        "url": "",
+        "username": "Polyfelineose",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

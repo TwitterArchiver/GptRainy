@@ -1,0 +1,614 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "US Representative Richard Hudson (NC-08)",
+          "id": "989578662746800128",
+          "name": "Richard Hudson"
+        }
+      },
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Candidate for Representative from West Virginia, Richard Ojeda",
+          "id": "1037456849388298240",
+          "name": "Richard Ojeda"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "US Representative Richard Hudson (NC-08)",
+          "id": "989578662746800128",
+          "name": "Richard Hudson"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Candidate for Representative from West Virginia, Richard Ojeda",
+          "id": "1037456849388298240",
+          "name": "Richard Ojeda"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "US Representative Richard Hudson (NC-08)",
+          "id": "989578662746800128",
+          "name": "Richard Hudson"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Candidate for Representative from West Virginia, Richard Ojeda",
+          "id": "1037456849388298240",
+          "name": "Richard Ojeda"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2120055319695126982",
+    "created_at": "2026-11-10T07:25:51.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T08:25:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120055319695126982"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/matt____rice/s…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/matt____rice/status/2118195878213128231",
+          "start": 10,
+          "url": "https://t.co/vYe2JpkpBE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120055319695126982",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118195878213128231",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "WOKE LION https://t.co/vYe2JpkpBE"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 24600,
+        "height": 1016,
+        "media_key": "13_2118195847670194176",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118195847670194176/img/wAAa_2OL6bwwPVEy.jpg",
+        "public_metrics": {
+          "view_count": 58031
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118195847670194176/vid/avc1/320x564/2cATsajgxaaFnLl6.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118195847670194176/vid/avc1/480x846/Y0fbY2useKJ176Kc.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118195847670194176/vid/avc1/576x1016/27N6m-oD6-4ZD2OV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118195847670194176/pl/7mpco-uZL7srmEBG.m3u8?v=cfc"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Representative Richard Hudson (NC-08)",
+              "id": "989578662746800128",
+              "name": "Richard Hudson"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Candidate for Representative from West Virginia, Richard Ojeda",
+              "id": "1037456849388298240",
+              "name": "Richard Ojeda"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Representative Richard Hudson (NC-08)",
+              "id": "989578662746800128",
+              "name": "Richard Hudson"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Candidate for Representative from West Virginia, Richard Ojeda",
+              "id": "1037456849388298240",
+              "name": "Richard Ojeda"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Representative Richard Hudson (NC-08)",
+              "id": "989578662746800128",
+              "name": "Richard Hudson"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Candidate for Representative from West Virginia, Richard Ojeda",
+              "id": "1037456849388298240",
+              "name": "Richard Ojeda"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2120055319695126982",
+        "created_at": "2026-11-10T07:25:51.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T08:25:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120055319695126982"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/matt____rice/s…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/matt____rice/status/2118195878213128231",
+              "start": 10,
+              "url": "https://t.co/vYe2JpkpBE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120055319695126982",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118195878213128231",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "WOKE LION https://t.co/vYe2JpkpBE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118195847670194176"
+          ]
+        },
+        "author_id": "1385652264916897794",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "US Representative Richard Hudson (NC-08)",
+              "id": "989578662746800128",
+              "name": "Richard Hudson"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Candidate for Representative from West Virginia, Richard Ojeda",
+              "id": "1037456849388298240",
+              "name": "Richard Ojeda"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "US Representative Richard Hudson (NC-08)",
+              "id": "989578662746800128",
+              "name": "Richard Hudson"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Candidate for Representative from West Virginia, Richard Ojeda",
+              "id": "1037456849388298240",
+              "name": "Richard Ojeda"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "US Representative Richard Hudson (NC-08)",
+              "id": "989578662746800128",
+              "name": "Richard Hudson"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Candidate for Representative from West Virginia, Richard Ojeda",
+              "id": "1037456849388298240",
+              "name": "Richard Ojeda"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1293615157633982464",
+              "name": "TikTokers"
+            }
+          }
+        ],
+        "conversation_id": "2118195878213128231",
+        "created_at": "2026-11-05T04:17:06.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T05:17:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118195878213128231"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ppFxSp74Cl",
+              "end": 180,
+              "expanded_url": "https://x.com/matt____rice/status/2118195878213128231/video/1",
+              "media_key": "13_2118195847670194176",
+              "start": 157,
+              "url": "https://t.co/ppFxSp74Cl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118195878213128231",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2118195847670194176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 395,
+          "impression_count": 97645,
+          "like_count": 3257,
+          "quote_count": 16,
+          "reply_count": 9,
+          "retweet_count": 258
+        },
+        "reply_settings": "everyone",
+        "text": "This is apparently the moment that Rep.-elect Richard Ojeda learned that he had unseated NRCC chairman Richard Hudson (posted by Ojeda’s daughter on TikTok) https://t.co/ppFxSp74Cl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120055319695126982",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2456,
+          "following_count": 1080,
+          "like_count": 4178,
+          "listed_count": 0,
+          "media_count": 501,
+          "tweet_count": 2284
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-23T17:50:25.000Z",
+        "description": "Washington Correspondent @NewYorkSun | Matthew.rice@nysun.com | Signal: mattrice.98",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 25,
+                "username": "NewYorkSun"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nysun.com/author/matthew…",
+                "end": 23,
+                "expanded_url": "https://www.nysun.com/author/matthew-rice",
+                "start": 0,
+                "url": "https://t.co/Nt0CPf0tvZ"
+              }
+            ]
+          }
+        },
+        "id": "1385652264916897794",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119980961932960197",
+        "name": "Matt Rice",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1385652264916897794/1739840064",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035957332224708608/v08vat1d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1945,
+          "following_count": 1824,
+          "like_count": 22531,
+          "listed_count": 27,
+          "media_count": 1593,
+          "tweet_count": 8689
+        },
+        "url": "https://t.co/Nt0CPf0tvZ",
+        "username": "matt____rice",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

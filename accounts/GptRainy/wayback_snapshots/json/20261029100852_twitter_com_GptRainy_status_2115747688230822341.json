@@ -1,0 +1,189 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115747670887419904"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2115747688230822341",
+    "created_at": "2026-10-29T10:08:52.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T11:08:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115747688230822341"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/b3FHWZ4ooo",
+          "end": 62,
+          "expanded_url": "https://x.com/GptRainy/status/2115747688230822341/photo/1",
+          "media_key": "3_2115747670887419904",
+          "start": 39,
+          "url": "https://t.co/b3FHWZ4ooo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115747688230822341",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115747670887419904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "今天第一次穿内衣嗯☺️终于不用再真空出门了。话说这一点还是朋友提醒我才发现的 https://t.co/b3FHWZ4ooo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2368,
+        "media_key": "3_2115747670887419904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVylTAWa0AA4wWx.jpg",
+        "width": 1776
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115747670887419904"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2115747688230822341",
+        "created_at": "2026-10-29T10:08:52.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:08:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115747688230822341"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/b3FHWZ4ooo",
+              "end": 62,
+              "expanded_url": "https://x.com/GptRainy/status/2115747688230822341/photo/1",
+              "media_key": "3_2115747670887419904",
+              "start": 39,
+              "url": "https://t.co/b3FHWZ4ooo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115747688230822341",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115747670887419904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天第一次穿内衣嗯☺️终于不用再真空出门了。话说这一点还是朋友提醒我才发现的 https://t.co/b3FHWZ4ooo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2115747688230822341",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2115499289510375929",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2120,
+          "following_count": 986,
+          "like_count": 3671,
+          "listed_count": 0,
+          "media_count": 451,
+          "tweet_count": 1953
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

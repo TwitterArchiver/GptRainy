@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124138869788495872"
+      ],
+      "media_source_tweet_id": [
+        "2124139183652352022"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124144641889194008",
+    "created_at": "2026-11-21T14:15:21.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T15:15:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124144641889194008"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1846802929787064320",
+          "start": 3,
+          "username": "is_iliza"
+        },
+        {
+          "end": 53,
+          "id": "1856301878814093315",
+          "start": 44,
+          "username": "NextShua"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fzN1pJEQ3Z",
+          "end": 84,
+          "expanded_url": "https://x.com/is_iliza/status/2124139183652352022/photo/1",
+          "media_key": "3_2124138869788495872",
+          "start": 61,
+          "url": "https://t.co/fzN1pJEQ3Z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124144641889194008",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124138869788495872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124139183652352022",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @is_iliza: 有谁能联系上这位住在丽水的跨女吗, 她疑似用氰化物自杀,  @NextShua 或者帮忙报警 https://t.co/fzN1pJEQ3Z"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2560,
+        "media_key": "3_2124138869788495872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXp1DENX0AAP_-I.jpg",
+        "width": 1178
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124138869788495872"
+          ],
+          "media_source_tweet_id": [
+            "2124139183652352022"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124144641889194008",
+        "created_at": "2026-11-21T14:15:21.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T15:15:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124144641889194008"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1846802929787064320",
+              "start": 3,
+              "username": "is_iliza"
+            },
+            {
+              "end": 53,
+              "id": "1856301878814093315",
+              "start": 44,
+              "username": "NextShua"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fzN1pJEQ3Z",
+              "end": 84,
+              "expanded_url": "https://x.com/is_iliza/status/2124139183652352022/photo/1",
+              "media_key": "3_2124138869788495872",
+              "start": 61,
+              "url": "https://t.co/fzN1pJEQ3Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124144641889194008",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124138869788495872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124139183652352022",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @is_iliza: 有谁能联系上这位住在丽水的跨女吗, 她疑似用氰化物自杀,  @NextShua 或者帮忙报警 https://t.co/fzN1pJEQ3Z"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124138869788495872"
+          ]
+        },
+        "author_id": "1846802929787064320",
+        "conversation_id": "2124139183652352022",
+        "created_at": "2026-11-21T13:53:40.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:53:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124139183652352022"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 39,
+              "id": "1856301878814093315",
+              "start": 30,
+              "username": "NextShua"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fzN1pJEQ3Z",
+              "end": 70,
+              "expanded_url": "https://x.com/is_iliza/status/2124139183652352022/photo/1",
+              "media_key": "3_2124138869788495872",
+              "start": 47,
+              "url": "https://t.co/fzN1pJEQ3Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124139183652352022",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124138869788495872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "有谁能联系上这位住在丽水的跨女吗, 她疑似用氰化物自杀,  @NextShua 或者帮忙报警 https://t.co/fzN1pJEQ3Z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124144641889194008",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2632,
+          "following_count": 1165,
+          "like_count": 4779,
+          "listed_count": 3,
+          "media_count": 536,
+          "tweet_count": 2571
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-17T06:38:37.000Z",
+        "description": "lizard",
+        "id": "1846802929787064320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124140684798222700",
+        "name": "iliza",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1846802929787064320/1784735234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079956125663809536/yotCCupq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 330,
+          "like_count": 45052,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 2043
+        },
+        "url": "",
+        "username": "is_iliza",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-12T11:44:02.000Z",
+        "description": "10后|查看https://t.co/zFjQ21fAfc谢谢喵|我喜欢你|love @NextXiapu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 43,
+                "username": "NextXiapu"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/Shua-github",
+                "end": 29,
+                "expanded_url": "http://github.com/Shua-github",
+                "start": 6,
+                "url": "https://t.co/zFjQ21fAfc"
+              }
+            ]
+          }
+        },
+        "id": "1856301878814093315",
+        "is_identity_verified": false,
+        "location": "距离你2km",
+        "most_recent_tweet_id": "2123962967121346870",
+        "name": "Shua",
+        "pinned_tweet_id": "2093604887066189955",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072271050394759168/7WunDsaY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 150,
+          "like_count": 3381,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 231
+        },
+        "url": "",
+        "username": "NextShua",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

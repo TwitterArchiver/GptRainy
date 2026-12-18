@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2117795526527905946",
+    "created_at": "2026-11-04T05:39:38.000Z",
+    "display_text_range": [
+      24,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T06:39:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117854259769467378"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "54608439",
+          "start": 0,
+          "username": "AngieNixon"
+        },
+        {
+          "end": 23,
+          "id": "1306687707414966274",
+          "start": 12,
+          "username": "Nibiru1000"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117854259769467378",
+    "in_reply_to_user_id": "54608439",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117853745409048941",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AngieNixon @Nibiru1000 I LOVE YOU ANGIE YAYYYY"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2117795526527905946",
+        "created_at": "2026-11-04T05:39:38.000Z",
+        "display_text_range": [
+          24,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:39:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117854259769467378"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "54608439",
+              "start": 0,
+              "username": "AngieNixon"
+            },
+            {
+              "end": 23,
+              "id": "1306687707414966274",
+              "start": 12,
+              "username": "Nibiru1000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117854259769467378",
+        "in_reply_to_user_id": "54608439",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117853745409048941",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AngieNixon @Nibiru1000 I LOVE YOU ANGIE YAYYYY"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "54608439",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Florida",
+              "id": "855436277054750722",
+              "name": "Florida"
+            }
+          }
+        ],
+        "conversation_id": "2117795526527905946",
+        "created_at": "2026-11-04T05:37:35.000Z",
+        "display_text_range": [
+          12,
+          286
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:37:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117853745409048941"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1306687707414966274",
+              "start": 0,
+              "username": "Nibiru1000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117853745409048941",
+        "in_reply_to_user_id": "1306687707414966274",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "We helped driver turnout to flip 14 state house seats. I went to hamburger Mary’s. I’m not manufactured by anyone but myself. I was outspent 4:1. I’m damn proud. \n\nFlorida is in play. It’s up from here.\n\nSigned,\n\nAn unapologetic Black Woman organizer, from the South that is joyfully resistant."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 269,
+          "like_count": 92,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117795526527905946",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nibiru1000 We helped driver turnout to flip 14 state house seats. I went to hamburger Mary’s. I’m not manufactured by anyone but myself. I was outspent 4:1. I’m damn proud. \n\nFlorida is in play. It’s up from here.\n\nSigned,\n\nAn unapologetic Black Woman organizer, from the South that is"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2117854259769467378",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2268,
+          "following_count": 1027,
+          "like_count": 3861,
+          "listed_count": 0,
+          "media_count": 475,
+          "tweet_count": 2113
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-07-07T17:04:57.000Z",
+        "description": "Mom. Organizer. Florida State Rep. ☀️ Running for US Senate because Floridians deserve better. 🗳️ Primary Election: August 18.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angienixon.com",
+                "end": 23,
+                "expanded_url": "https://angienixon.com",
+                "start": 0,
+                "url": "https://t.co/GNmEV0ecbI"
+              }
+            ]
+          }
+        },
+        "id": "54608439",
+        "is_identity_verified": true,
+        "location": "Jacksonville, FL",
+        "most_recent_tweet_id": "2117853745409048941",
+        "name": "State Rep. Angie Nixon",
+        "pinned_tweet_id": "2117809547158929421",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/54608439/1782952101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060701729088585728/HeHWnPaE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83279,
+          "following_count": 1060,
+          "like_count": 2195,
+          "listed_count": 486,
+          "media_count": 2621,
+          "tweet_count": 14392
+        },
+        "url": "https://t.co/GNmEV0ecbI",
+        "username": "AngieNixon",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-17T20:13:49.000Z",
+        "description": "I'm a proud Foundational Black American #BlackAmericaFirst",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 58,
+                "start": 40,
+                "tag": "BlackAmericaFirst"
+              }
+            ]
+          }
+        },
+        "id": "1306687707414966274",
+        "is_identity_verified": true,
+        "location": "Downtown Brooklyn, NY",
+        "most_recent_tweet_id": "2117848445923062123",
+        "name": "Woodz 🇺🇸",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1306687707414966274/1677546715",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1429619798925787140/nliNCitO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53754,
+          "following_count": 2407,
+          "like_count": 177914,
+          "listed_count": 221,
+          "media_count": 4896,
+          "tweet_count": 27858
+        },
+        "url": "",
+        "username": "Nibiru1000",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2125059016044978661",
+    "created_at": "2026-11-24T02:48:45.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T03:47:58.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125058816819736873",
+      "2125059016044978661"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/dual_runplex/s…",
+          "end": 46,
+          "expanded_url": "https://twitter.com/dual_runplex/status/2124875613836386588",
+          "start": 23,
+          "url": "https://t.co/yebDdgOCwp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125059016044978661",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124875613836386588",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "给本古蜀-东夷（商代贵族）混血mtf看笑了😸 https://t.co/yebDdgOCwp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3306,
+        "media_key": "3_2124875584614621184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0TFgza4AAVEz3.jpg",
+        "width": 2138
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2125058816819736873",
+        "created_at": "2026-11-24T02:47:58.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:47:58.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125058816819736873",
+          "2125059016044978661"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dual_runplex/s…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/dual_runplex/status/2124875613836386588",
+              "start": 12,
+              "url": "https://t.co/yebDdgOCwp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125058816819736873",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124875613836386588",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "给本东夷mtf看笑了😸 https://t.co/yebDdgOCwp"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2125059016044978661",
+        "created_at": "2026-11-24T02:48:45.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:47:58.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125058816819736873",
+          "2125059016044978661"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dual_runplex/s…",
+              "end": 46,
+              "expanded_url": "https://twitter.com/dual_runplex/status/2124875613836386588",
+              "start": 23,
+              "url": "https://t.co/yebDdgOCwp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125059016044978661",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124875613836386588",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "给本古蜀-东夷（商代贵族）混血mtf看笑了😸 https://t.co/yebDdgOCwp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124875584614621184"
+          ]
+        },
+        "author_id": "2034260095916535808",
+        "conversation_id": "2124875613836386588",
+        "created_at": "2026-11-23T14:39:59.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T15:39:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124875613836386588"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UUbaINzX1X",
+              "end": 40,
+              "expanded_url": "https://x.com/dual_runplex/status/2124875613836386588/photo/1",
+              "media_key": "3_2124875584614621184",
+              "start": 17,
+              "url": "https://t.co/UUbaINzX1X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124875613836386588",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124875584614621184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 9272,
+          "like_count": 141,
+          "quote_count": 2,
+          "reply_count": 18,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "山根区依旧奇异搞笑 ，野蛮，，， https://t.co/UUbaINzX1X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2125059016044978661",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2640,
+          "following_count": 1185,
+          "like_count": 4915,
+          "listed_count": 3,
+          "media_count": 541,
+          "tweet_count": 2624
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-18T13:26:32.000Z",
+        "description": "闽越小伙爱炒作\n🦫：@gscdrd3",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 10,
+                "username": "gscdrd3"
+              }
+            ]
+          }
+        },
+        "id": "2034260095916535808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124897699023753720",
+        "name": "邪福",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034260095916535808/1785581061",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034261160338640896/k08RPPnO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 169,
+          "following_count": 237,
+          "like_count": 15674,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 207
+        },
+        "url": "",
+        "username": "dual_runplex",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

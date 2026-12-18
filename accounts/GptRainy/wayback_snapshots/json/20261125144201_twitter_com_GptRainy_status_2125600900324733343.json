@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2125275105353957585",
+    "created_at": "2026-11-25T14:42:01.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T15:42:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125600900324733343"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2119682504940752896",
+          "start": 0,
+          "username": "AL1Sxyn3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125600900324733343",
+    "in_reply_to_user_id": "2119682504940752896",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125275105353957585",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AL1Sxyn3 宝宝"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2125275105353957585",
+        "created_at": "2026-11-25T14:42:01.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:42:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125600900324733343"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2119682504940752896",
+              "start": 0,
+              "username": "AL1Sxyn3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125600900324733343",
+        "in_reply_to_user_id": "2119682504940752896",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125275105353957585",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AL1Sxyn3 宝宝"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2119682504940752896",
+        "conversation_id": "2125275105353957585",
+        "created_at": "2026-11-24T17:07:25.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T18:07:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125275105353957585"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125275105353957585",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 46,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我爱你们...不要在我面前死掉..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2125600900324733343",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2124477561510265103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2663,
+          "following_count": 1201,
+          "like_count": 5092,
+          "listed_count": 4,
+          "media_count": 550,
+          "tweet_count": 2687
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-09T06:45:49.000Z",
+        "description": "🚪52/DID/含糖1年+/中国済南自殺救助/AHAあります\n証/済南救急救命(見えたらすぐ助けます)/超神人/maimai/無差別許し中…/反反跨/ファンのバンド番/済南の事件はオンラインで到着を報告します!跨圏済南跨圏皇帝(?)です。\nこのアカウントは今後日本語で交流する\n愛：@pepoyo67560",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 153,
+                "start": 141,
+                "username": "pepoyo67560"
+              }
+            ]
+          }
+        },
+        "id": "2119682504940752896",
+        "is_identity_verified": false,
+        "location": "济南",
+        "most_recent_tweet_id": "2125275874924920868",
+        "name": "爱丽丝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119682504940752896/1794509907",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119682938258505728/kYG4iD-9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 54,
+          "like_count": 69,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 151
+        },
+        "url": "",
+        "username": "AL1Sxyn3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2132330768592748544"
+      ],
+      "media_source_tweet_id": [
+        "2132330796426162326"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2132389097247494559",
+    "created_at": "2026-12-14T08:15:53.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T09:15:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132389097247494559"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1824383084067782656",
+          "start": 3,
+          "username": "rozydaze"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wFy0PtHihw",
+          "end": 48,
+          "expanded_url": "https://x.com/rozydaze/status/2132330796426162326/video/1",
+          "media_key": "13_2132330768592748544",
+          "start": 25,
+          "url": "https://t.co/wFy0PtHihw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132389097247494559",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2132330768592748544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 954
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132330796426162326",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rozydaze: Me and you https://t.co/wFy0PtHihw"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2233,
+        "height": 720,
+        "media_key": "13_2132330768592748544",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132330768592748544/img/aZbdo_TxFSLy64zw.jpg",
+        "public_metrics": {
+          "view_count": 32281
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132330768592748544/vid/avc1/410x270/fAE5fRO9QOIluNBD.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132330768592748544/vid/avc1/546x360/Naaq3uZ-QHAOMXwd.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132330768592748544/vid/avc1/1094x720/MJmtIlS5lOkxjNPA.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132330768592748544/pl/aQVE0waDoESv7Aif.m3u8"
+          }
+        ],
+        "width": 1094
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132330768592748544"
+          ],
+          "media_source_tweet_id": [
+            "2132330796426162326"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2132389097247494559",
+        "created_at": "2026-12-14T08:15:53.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T09:15:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132389097247494559"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1824383084067782656",
+              "start": 3,
+              "username": "rozydaze"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wFy0PtHihw",
+              "end": 48,
+              "expanded_url": "https://x.com/rozydaze/status/2132330796426162326/video/1",
+              "media_key": "13_2132330768592748544",
+              "start": 25,
+              "url": "https://t.co/wFy0PtHihw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132389097247494559",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2132330768592748544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 954
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132330796426162326",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rozydaze: Me and you https://t.co/wFy0PtHihw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132330768592748544"
+          ]
+        },
+        "author_id": "1824383084067782656",
+        "conversation_id": "2132330796426162326",
+        "created_at": "2026-12-14T04:24:13.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T05:24:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132330796426162326"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wFy0PtHihw",
+              "end": 34,
+              "expanded_url": "https://x.com/rozydaze/status/2132330796426162326/video/1",
+              "media_key": "13_2132330768592748544",
+              "start": 11,
+              "url": "https://t.co/wFy0PtHihw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132330796426162326",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2132330768592748544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 559,
+          "impression_count": 128982,
+          "like_count": 7460,
+          "quote_count": 137,
+          "reply_count": 44,
+          "retweet_count": 954
+        },
+        "reply_settings": "everyone",
+        "text": "Me and you https://t.co/wFy0PtHihw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬🐈｜VOCALOID｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964 门槛28r好友位88r",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2132389097247494559",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈🇨🇳",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3326,
+          "following_count": 1309,
+          "like_count": 5696,
+          "listed_count": 6,
+          "media_count": 611,
+          "tweet_count": 3078
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-16T09:50:10.000Z",
+        "description": "Cats || Moon || Flowers",
+        "id": "1824383084067782656",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2132335005481550170",
+        "name": "𝙕",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824383084067782656/1794654334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121559871820795905/ofrb9Jom_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1097,
+          "following_count": 30,
+          "like_count": 6394,
+          "listed_count": 1,
+          "media_count": 99,
+          "tweet_count": 3353
+        },
+        "url": "",
+        "username": "rozydaze",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

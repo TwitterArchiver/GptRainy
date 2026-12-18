@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2120221458290946077",
+    "created_at": "2026-11-11T00:45:46.000Z",
+    "display_text_range": [
+      11,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T01:45:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120317022030672032"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1582294028711772160",
+          "start": 0,
+          "username": "hongjunlv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120317022030672032",
+    "in_reply_to_user_id": "1582294028711772160",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120221458290946077",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hongjunlv 我：111真枪毙吗😊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2120221458290946077",
+        "created_at": "2026-11-11T00:45:46.000Z",
+        "display_text_range": [
+          11,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T01:45:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120317022030672032"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1582294028711772160",
+              "start": 0,
+              "username": "hongjunlv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120317022030672032",
+        "in_reply_to_user_id": "1582294028711772160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120221458290946077",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hongjunlv 我：111真枪毙吗😊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1582294028711772160",
+        "conversation_id": "2120221458290946077",
+        "created_at": "2026-11-10T18:26:02.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:26:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120221458290946077"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/valor_de_uso/s…",
+              "end": 153,
+              "expanded_url": "https://twitter.com/valor_de_uso/status/2119878923156951509",
+              "start": 130,
+              "url": "https://t.co/cCUFp89vNE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120221458290946077",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 177,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119878923156951509",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这超酷，但我要做那个破坏气氛的人了。来源存疑，原文也没有任何史料引用。最重要的是卢人是一个性格超级温吞，而且并不极端反宗教的人，他还因为瓦西里大教堂差点被炸和别人大吵一架，所以我严重怀疑这个新闻的真实性。\n但确实很酷🥰类似假新闻还有列宁组织了同性恋裸体游行。 https://t.co/cCUFp89vNE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120317022030672032",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2464,
+          "following_count": 1083,
+          "like_count": 4211,
+          "listed_count": 1,
+          "media_count": 509,
+          "tweet_count": 2308
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-18T08:55:51.000Z",
+        "description": "La société，c'est moi😉",
+        "id": "1582294028711772160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120222797095952582",
+        "name": "大都会抽象工作室",
+        "pinned_tweet_id": "1902405185961333134",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1582294028711772160/1726549555",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1632894612871282698/OB_yL8tP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 362,
+          "following_count": 125,
+          "like_count": 20856,
+          "listed_count": 2,
+          "media_count": 231,
+          "tweet_count": 6861
+        },
+        "url": "",
+        "username": "hongjunlv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

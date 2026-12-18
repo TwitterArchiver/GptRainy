@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117215176831471616",
+        "3_2117215191045976064",
+        "3_2117215203574349825"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2117215213275779117",
+    "created_at": "2026-11-02T11:20:17.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T12:20:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117215213275779117"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/1RcboK6vSk",
+          "end": 42,
+          "expanded_url": "https://x.com/GptRainy/status/2117215213275779117/photo/1",
+          "media_key": "3_2117215176831471616",
+          "start": 19,
+          "url": "https://t.co/1RcboK6vSk"
+        },
+        {
+          "display_url": "pic.x.com/1RcboK6vSk",
+          "end": 42,
+          "expanded_url": "https://x.com/GptRainy/status/2117215213275779117/photo/1",
+          "media_key": "3_2117215191045976064",
+          "start": 19,
+          "url": "https://t.co/1RcboK6vSk"
+        },
+        {
+          "display_url": "pic.x.com/1RcboK6vSk",
+          "end": 42,
+          "expanded_url": "https://x.com/GptRainy/status/2117215213275779117/photo/1",
+          "media_key": "3_2117215203574349825",
+          "start": 19,
+          "url": "https://t.co/1RcboK6vSk"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 66,
+          "expanded_url": "https://twitter.com/GptRainy/status/2117194204367765951",
+          "start": 43,
+          "url": "https://t.co/1gaXHNnpYE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117215213275779117",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117215176831471616"
+      },
+      {
+        "media_key": "3_2117215191045976064"
+      },
+      {
+        "media_key": "3_2117215203574349825"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117194204367765951",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "然后是界面很精致实际一般的回转寿司😐 https://t.co/1RcboK6vSk https://t.co/1gaXHNnpYE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2117215176831471616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHb_GAbEAAas5V.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2117215191045976064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHb_69bMAAd9NU.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2117215203574349825",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHcApobAAEPHyW.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2117194195219963904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHI5zaa4AAKqxN.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117215176831471616",
+            "3_2117215191045976064",
+            "3_2117215203574349825"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2117215213275779117",
+        "created_at": "2026-11-02T11:20:17.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T12:20:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117215213275779117"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1RcboK6vSk",
+              "end": 42,
+              "expanded_url": "https://x.com/GptRainy/status/2117215213275779117/photo/1",
+              "media_key": "3_2117215176831471616",
+              "start": 19,
+              "url": "https://t.co/1RcboK6vSk"
+            },
+            {
+              "display_url": "pic.x.com/1RcboK6vSk",
+              "end": 42,
+              "expanded_url": "https://x.com/GptRainy/status/2117215213275779117/photo/1",
+              "media_key": "3_2117215191045976064",
+              "start": 19,
+              "url": "https://t.co/1RcboK6vSk"
+            },
+            {
+              "display_url": "pic.x.com/1RcboK6vSk",
+              "end": 42,
+              "expanded_url": "https://x.com/GptRainy/status/2117215213275779117/photo/1",
+              "media_key": "3_2117215203574349825",
+              "start": 19,
+              "url": "https://t.co/1RcboK6vSk"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 66,
+              "expanded_url": "https://twitter.com/GptRainy/status/2117194204367765951",
+              "start": 43,
+              "url": "https://t.co/1gaXHNnpYE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117215213275779117",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117215176831471616"
+          },
+          {
+            "media_key": "3_2117215191045976064"
+          },
+          {
+            "media_key": "3_2117215203574349825"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117194204367765951",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "然后是界面很精致实际一般的回转寿司😐 https://t.co/1RcboK6vSk https://t.co/1gaXHNnpYE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117194195219963904"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2117194204367765951",
+        "created_at": "2026-11-02T09:56:48.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T10:48:22.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117192080149856257",
+          "2117194204367765951"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/H68Aqqpyir",
+              "end": 51,
+              "expanded_url": "https://x.com/GptRainy/status/2117194204367765951/photo/1",
+              "media_key": "3_2117194195219963904",
+              "start": 28,
+              "url": "https://t.co/H68Aqqpyir"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117194204367765951",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117194195219963904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 359,
+          "like_count": 24,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "第一次在济南吃滨！😋\n不熟悉滨的取号机制结果过号了啊啊 https://t.co/H68Aqqpyir"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2117215213275779117",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2233,
+          "following_count": 998,
+          "like_count": 3794,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 2064
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

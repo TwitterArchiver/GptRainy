@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2126330550063714709",
+    "created_at": "2026-11-27T15:01:23.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:01:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126330550063714709"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2405393725",
+          "start": 3,
+          "username": "sokyuuzenn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126330550063714709",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125252043707474016",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sokyuuzenn: 底层跨女没有义务为一个与自己利益、生活条件和风险结构都迥异的精英承担政治情感劳动。跨女身份不应当成为一种要求其他跨女无条件认同、声援乃至共同承担政治后果的债务。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2126330550063714709",
+        "created_at": "2026-11-27T15:01:23.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:01:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126330550063714709"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2405393725",
+              "start": 3,
+              "username": "sokyuuzenn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126330550063714709",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125252043707474016",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sokyuuzenn: 底层跨女没有义务为一个与自己利益、生活条件和风险结构都迥异的精英承担政治情感劳动。跨女身份不应当成为一种要求其他跨女无条件认同、声援乃至共同承担政治后果的债务。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2405393725",
+        "conversation_id": "2125252043707474016",
+        "created_at": "2026-11-24T15:35:47.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:35:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125252043707474016"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125252043707474016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 5505,
+          "like_count": 101,
+          "quote_count": 4,
+          "reply_count": 7,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "底层跨女没有义务为一个与自己利益、生活条件和风险结构都迥异的精英承担政治情感劳动。跨女身份不应当成为一种要求其他跨女无条件认同、声援乃至共同承担政治后果的债务。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2126330550063714709",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2124477561510265103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2690,
+          "following_count": 1206,
+          "like_count": 5247,
+          "listed_count": 4,
+          "media_count": 553,
+          "tweet_count": 2743
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-03-23T00:54:10.000Z",
+        "description": "野芳傷逝，纔覺宛在；麋杳殄夷，軫念殊深\nRLE:2003.09~2004.08（不足一年）\nHRT:2011.06~2011.06（仅一天）\nFeminist Killjoy：不能把某一部分女性的经验冒充为所有女性的经验\n希望所有的团伙都能至少盗亦有道",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ruthsame.github.io",
+                "end": 23,
+                "expanded_url": "https://ruthsame.github.io/",
+                "start": 0,
+                "url": "https://t.co/meZO6pfCiT"
+              }
+            ]
+          }
+        },
+        "id": "2405393725",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126302017610293750",
+        "name": "Ruth 翕然",
+        "pinned_tweet_id": "2099480602747732197",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2405393725/1774449870",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027753570280628224/WgaQfV1A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 242,
+          "following_count": 119,
+          "like_count": 27177,
+          "listed_count": 2,
+          "media_count": 38,
+          "tweet_count": 1085
+        },
+        "url": "https://t.co/meZO6pfCiT",
+        "username": "sokyuuzenn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

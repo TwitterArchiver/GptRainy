@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2114535061328630166",
+    "created_at": "2026-10-26T01:50:19.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T02:50:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114535061328630166"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1582294028711772160",
+          "start": 3,
+          "username": "hongjunlv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114535061328630166",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114482210753716399",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hongjunlv: 就像突然从睡梦中醒来，梦中现实而清晰的东西变成了遥远的废墟。你再也听不见，看不见，感受不到了，梦就是二十世纪。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2114535061328630166",
+        "created_at": "2026-10-26T01:50:19.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T02:50:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114535061328630166"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1582294028711772160",
+              "start": 3,
+              "username": "hongjunlv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114535061328630166",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114482210753716399",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hongjunlv: 就像突然从睡梦中醒来，梦中现实而清晰的东西变成了遥远的废墟。你再也听不见，看不见，感受不到了，梦就是二十世纪。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1582294028711772160",
+        "conversation_id": "2114482210753716399",
+        "created_at": "2026-10-25T22:20:18.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T23:20:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114482210753716399"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114482210753716399",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "就像突然从睡梦中醒来，梦中现实而清晰的东西变成了遥远的废墟。你再也听不见，看不见，感受不到了，梦就是二十世纪。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2114535061328630166",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2065,
+          "following_count": 979,
+          "like_count": 3540,
+          "listed_count": 0,
+          "media_count": 440,
+          "tweet_count": 1896
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-18T08:55:51.000Z",
+        "description": "La société，c'est moi😉",
+        "id": "1582294028711772160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114521121693532653",
+        "name": "大都会抽象工作室",
+        "pinned_tweet_id": "1902405185961333134",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1582294028711772160/1726549555",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1632894612871282698/OB_yL8tP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 351,
+          "following_count": 124,
+          "like_count": 18724,
+          "listed_count": 2,
+          "media_count": 230,
+          "tweet_count": 6602
+        },
+        "url": "",
+        "username": "hongjunlv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2132088181021684221",
+    "created_at": "2026-12-13T12:20:09.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T13:20:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132088181021684221"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Retepa8964/sta…",
+          "end": 49,
+          "expanded_url": "https://twitter.com/Retepa8964/status/2132084133518086555",
+          "start": 26,
+          "url": "https://t.co/Fm7PEdvkre"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132088181021684221",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132084133518086555",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "她一边扣fjb我一边在旁边银叫配音。。。俩人热演中 https://t.co/Fm7PEdvkre"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3668,
+        "media_key": "3_2132084111485566976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZavNABaAAA-YIE.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2132088181021684221",
+        "created_at": "2026-12-13T12:20:09.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T13:20:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132088181021684221"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Retepa8964/sta…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/Retepa8964/status/2132084133518086555",
+              "start": 26,
+              "url": "https://t.co/Fm7PEdvkre"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132088181021684221",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132084133518086555",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "她一边扣fjb我一边在旁边银叫配音。。。俩人热演中 https://t.co/Fm7PEdvkre"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132084111485566976"
+          ]
+        },
+        "author_id": "1577362467419611137",
+        "conversation_id": "2132084133518086555",
+        "created_at": "2026-12-13T12:04:04.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T13:04:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132084133518086555"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 28,
+              "id": "2054196065172344832",
+              "start": 19,
+              "username": "GptRainy"
+            },
+            {
+              "end": 42,
+              "id": "1802704441961017344",
+              "start": 29,
+              "username": "misumikaede3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/z4eKlycbVO",
+              "end": 66,
+              "expanded_url": "https://x.com/Retepa8964/status/2132084133518086555/photo/1",
+              "media_key": "3_2132084111485566976",
+              "start": 43,
+              "url": "https://t.co/z4eKlycbVO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132084133518086555",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132084111485566976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 62,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在玩小雨的飞机杯，旁边还有无能的三角枫@GptRainy @misumikaede3 https://t.co/z4eKlycbVO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬🐈｜VOCALOID｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964 门槛28r好友位88r",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2132088181021684221",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3251,
+          "following_count": 1313,
+          "like_count": 5687,
+          "listed_count": 6,
+          "media_count": 611,
+          "tweet_count": 3070
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-04T18:18:25.000Z",
+        "description": "＝阿瓜｜pc街机😻/都市传说/文史哲艺爱好者/生理女友好一切/后现代/神必学游客/oder/精分/数字游民?/查成分互fo 等待戈多@1212s1212bs1242\n👁你們怎麼辦，只有天知道。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 66,
+                "username": "1212s1212bs1242"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+6qXKXLmztmUwZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+6qXKXLmztmUwZTVl",
+                "start": 0,
+                "url": "https://t.co/5HTUylHRvt"
+              }
+            ]
+          }
+        },
+        "id": "1577362467419611137",
+        "is_identity_verified": false,
+        "location": "众神死亡的荒原",
+        "most_recent_tweet_id": "2132084231493107812",
+        "name": "無機質水樂",
+        "pinned_tweet_id": "2008084757700395499",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1577362467419611137/1756231334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101293744683425792/WHovGnkv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1058,
+          "following_count": 1254,
+          "like_count": 36909,
+          "listed_count": 1,
+          "media_count": 307,
+          "tweet_count": 3729
+        },
+        "url": "https://t.co/5HTUylHRvt",
+        "username": "Retepa8964",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

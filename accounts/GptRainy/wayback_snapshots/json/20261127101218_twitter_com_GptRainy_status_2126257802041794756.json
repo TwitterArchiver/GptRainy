@@ -1,0 +1,518 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "856568905648578560",
+          "name": "Grand Theft Auto"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      }
+    ],
+    "conversation_id": "2126257802041794756",
+    "created_at": "2026-11-27T10:12:18.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:12:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126257802041794756"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lit9789/status…",
+          "end": 59,
+          "expanded_url": "https://twitter.com/lit9789/status/2125735588850762031",
+          "start": 36,
+          "url": "https://t.co/8xzSJ101C8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126257802041794756",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125735588850762031",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "“男性向游戏GTA6”\n看了评论区我真的相信了顺直男觉得世界围着他们转 https://t.co/8xzSJ101C8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 400,
+        "media_key": "3_2125735514817114112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYAhMCcbMAAYPhW.jpg",
+        "width": 400
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125735524891836416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYAhMn-bQAAnWE-.jpg",
+        "width": 997
+      },
+      {
+        "height": 2292,
+        "media_key": "3_2125735547297746944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYAhN7caUAABwe8.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1076,
+        "media_key": "3_2125735575198347264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYAhPjYbsAAgbht.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2126257802041794756",
+        "created_at": "2026-11-27T10:12:18.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:12:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126257802041794756"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lit9789/status…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/lit9789/status/2125735588850762031",
+              "start": 36,
+              "url": "https://t.co/8xzSJ101C8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126257802041794756",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125735588850762031",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“男性向游戏GTA6”\n看了评论区我真的相信了顺直男觉得世界围着他们转 https://t.co/8xzSJ101C8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125735514817114112",
+            "3_2125735524891836416",
+            "3_2125735547297746944",
+            "3_2125735575198347264"
+          ]
+        },
+        "author_id": "1819334919761313793",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2125735588850762031",
+        "created_at": "2026-11-25T23:37:13.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T00:34:56.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125735015426531725",
+          "2125735400832647560",
+          "2125735588850762031"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/seWQufT1Oa",
+              "end": 149,
+              "expanded_url": "https://x.com/lit9789/status/2125735588850762031/photo/1",
+              "media_key": "3_2125735514817114112",
+              "start": 126,
+              "url": "https://t.co/seWQufT1Oa"
+            },
+            {
+              "display_url": "pic.x.com/seWQufT1Oa",
+              "end": 149,
+              "expanded_url": "https://x.com/lit9789/status/2125735588850762031/photo/2",
+              "media_key": "3_2125735524891836416",
+              "start": 126,
+              "url": "https://t.co/seWQufT1Oa"
+            },
+            {
+              "display_url": "pic.x.com/seWQufT1Oa",
+              "end": 149,
+              "expanded_url": "https://x.com/lit9789/status/2125735588850762031/photo/3",
+              "media_key": "3_2125735547297746944",
+              "start": 126,
+              "url": "https://t.co/seWQufT1Oa"
+            },
+            {
+              "display_url": "pic.x.com/seWQufT1Oa",
+              "end": 149,
+              "expanded_url": "https://x.com/lit9789/status/2125735588850762031/photo/4",
+              "media_key": "3_2125735575198347264",
+              "start": 126,
+              "url": "https://t.co/seWQufT1Oa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125735588850762031",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125735514817114112"
+          },
+          {
+            "media_key": "3_2125735524891836416"
+          },
+          {
+            "media_key": "3_2125735547297746944"
+          },
+          {
+            "media_key": "3_2125735575198347264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "谁敢想一个男性向游戏GTA6编剧竟然是女权，而且Alexa D'Agostino主要负责女主露西亚的剧情创作——她推特上的逆天女权内容被扒出来了\n\n早期博客都是教女性如何玩弄、利用男人的内容；而她在推特上的内容，涉及到对孩子的厌恶，以及明显的厌男倾向\n\nGTA6的男女主剧情真的如某些群体所说的没有夹带私货，是真的互相扶持彼此相爱双向奔赴吗\n\n我只翻译了部分内容，有篇外国老哥的文章收集有更详细内容，我放评论区了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 734,
+          "impression_count": 275018,
+          "like_count": 3625,
+          "quote_count": 64,
+          "reply_count": 158,
+          "retweet_count": 431
+        },
+        "reply_settings": "everyone",
+        "text": "谁敢想一个男性向游戏GTA6编剧竟然是女权，而且Alexa D'Agostino主要负责女主露西亚的剧情创作——她推特上的逆天女权内容被扒出来了\n\n早期博客都是教女性如何玩弄、利用男人的内容；而她在推特上的内容，涉及到对孩子的厌恶，以及明显的厌男倾向 https://t.co/seWQufT1Oa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2126257802041794756",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2124477561510265103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2687,
+          "following_count": 1204,
+          "like_count": 5203,
+          "listed_count": 4,
+          "media_count": 552,
+          "tweet_count": 2732
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-02T11:30:38.000Z",
+        "description": "去责任化推进中",
+        "id": "1819334919761313793",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126251919882731767",
+        "name": "Aria黄鸭",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1819334919761313793/1793823668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118076359755149312/4aiCE9OQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2283,
+          "following_count": 1626,
+          "like_count": 1856,
+          "listed_count": 4,
+          "media_count": 104,
+          "tweet_count": 1241
+        },
+        "url": "",
+        "username": "lit9789",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

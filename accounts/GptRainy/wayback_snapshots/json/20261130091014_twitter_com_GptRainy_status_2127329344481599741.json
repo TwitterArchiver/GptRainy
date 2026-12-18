@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2127227160855216388",
+    "created_at": "2026-11-30T09:10:14.000Z",
+    "display_text_range": [
+      10,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T10:10:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127329344481599741"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "892767878",
+          "start": 0,
+          "username": "nikicaga"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127329344481599741",
+    "in_reply_to_user_id": "892767878",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127227160855216388",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nikicaga could i request a follow back，Nikolaj🥹🥹"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2127227160855216388",
+        "created_at": "2026-11-30T09:10:14.000Z",
+        "display_text_range": [
+          10,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:10:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127329344481599741"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "892767878",
+              "start": 0,
+              "username": "nikicaga"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127329344481599741",
+        "in_reply_to_user_id": "892767878",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127227160855216388",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nikicaga could i request a follow back，Nikolaj🥹🥹"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "892767878",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1533782587340034048",
+              "name": "The Hunger Games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1533782587340034048",
+              "name": "The Hunger Games"
+            }
+          }
+        ],
+        "conversation_id": "2127227160855216388",
+        "created_at": "2026-11-30T02:24:11.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T03:24:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127227160855216388"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bforesuns/stat…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/bforesuns/status/2126755266796687667",
+              "start": 31,
+              "url": "https://t.co/d9EmeiWaM5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127227160855216388",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 6155,
+          "like_count": 412,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126755266796687667",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Hunger Games and two chop hoes https://t.co/d9EmeiWaM5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2127329344481599741",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2741,
+          "following_count": 1220,
+          "like_count": 5319,
+          "listed_count": 4,
+          "media_count": 561,
+          "tweet_count": 2807
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-10-20T08:21:22.000Z",
+        "description": "26, from 🇷🇸,  Bio engineer/physicist\n\nProgressive, tankie/lib if you're mad at me\n\nbi, he/him\n\n↙↙↙ 🧦 🌐🌹🌋 🥑 🐵🔰🔆🍉\n\n🇷🇸🤝🇽🇰",
+        "id": "892767878",
+        "is_identity_verified": true,
+        "location": "Belgrade, not Montana",
+        "most_recent_tweet_id": "2127303105460973701",
+        "name": "Nikolaj🇺🇦🇵🇸",
+        "pinned_tweet_id": "2114112091498086516",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/892767878/1626120680",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1884007353424416768/bcAqZu5X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63734,
+          "following_count": 3366,
+          "like_count": 1511990,
+          "listed_count": 777,
+          "media_count": 22175,
+          "tweet_count": 378803
+        },
+        "url": "",
+        "username": "nikicaga",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

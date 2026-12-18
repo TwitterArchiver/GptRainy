@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2122642398543249604",
+    "created_at": "2026-11-18T08:19:21.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T09:19:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122967885182370185"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1513907835633033219",
+          "start": 0,
+          "username": "_Asakura_Ayana"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122967885182370185",
+    "in_reply_to_user_id": "1513907835633033219",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122954081136419007",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_Asakura_Ayana 看私信"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 487,
+        "media_key": "3_2122954073569964032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXY_e2WbMAAascw.jpg",
+        "width": 600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2122642398543249604",
+        "created_at": "2026-11-18T08:19:21.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T09:19:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122967885182370185"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1513907835633033219",
+              "start": 0,
+              "username": "_Asakura_Ayana"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122967885182370185",
+        "in_reply_to_user_id": "1513907835633033219",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122954081136419007",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_Asakura_Ayana 看私信"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122954073569964032"
+          ]
+        },
+        "author_id": "1513907835633033219",
+        "conversation_id": "2122642398543249604",
+        "created_at": "2026-11-18T07:24:30.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T08:24:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122954081136419007"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2054196065172344832",
+              "start": 0,
+              "username": "GptRainy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TbWwUx1B0e",
+              "end": 39,
+              "expanded_url": "https://x.com/_Asakura_Ayana/status/2122954081136419007/photo/1",
+              "media_key": "3_2122954073569964032",
+              "start": 16,
+              "url": "https://t.co/TbWwUx1B0e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122954081136419007",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122954073569964032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 28,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122642398543249604",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GptRainy 济南dd。 https://t.co/TbWwUx1B0e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2122967885182370185",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2603,
+          "following_count": 1146,
+          "like_count": 4548,
+          "listed_count": 3,
+          "media_count": 527,
+          "tweet_count": 2478
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-12T15:52:40.000Z",
+        "description": "🇨🇳，ACGN/军事装备，日语系在读\n左派/共产主义/国际主义/技术主义\n开放，平等，协作",
+        "id": "1513907835633033219",
+        "is_identity_verified": false,
+        "location": "INTERNET PARADISE",
+        "most_recent_tweet_id": "2122954081136419007",
+        "name": "朝倉あやな",
+        "pinned_tweet_id": "2101332497137295525",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1513907835633033219/1730704038",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926635844875567105/8ke69Xvv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 95,
+          "following_count": 283,
+          "like_count": 12930,
+          "listed_count": 2,
+          "media_count": 82,
+          "tweet_count": 1115
+        },
+        "url": "",
+        "username": "_Asakura_Ayana",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

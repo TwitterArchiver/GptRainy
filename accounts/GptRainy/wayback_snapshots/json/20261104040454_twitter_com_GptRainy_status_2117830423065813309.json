@@ -1,0 +1,473 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      }
+    ],
+    "conversation_id": "2117830423065813309",
+    "created_at": "2026-11-04T04:04:54.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T05:04:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117830423065813309"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nycDSA/status/…",
+          "end": 164,
+          "expanded_url": "https://twitter.com/nycDSA/status/2117818235597021422",
+          "start": 141,
+          "url": "https://t.co/fZOmWMpsbl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117830423065813309",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117818235597021422",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你咬紧牙关，目光紧紧盯着地图，貌似坚不可摧的红色防线出现裂缝，曙光倾泻而下。堤坝决堤了，海啸奔涌而出。你听到房间里爆发出雷鸣般的欢呼声，你的竞选团队喜极而泣，拥抱在一起。够了。人民挺身而出。劳动人民。年轻人。那些长期被忽视却依然敢于相信的群体。我们做到了。我们赢了！社会主义赢了！ https://t.co/fZOmWMpsbl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117818225912156162",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQAdK5XkAILq_T.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2117830423065813309",
+        "created_at": "2026-11-04T04:04:54.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:04:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117830423065813309"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nycDSA/status/…",
+              "end": 164,
+              "expanded_url": "https://twitter.com/nycDSA/status/2117818235597021422",
+              "start": 141,
+              "url": "https://t.co/fZOmWMpsbl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117830423065813309",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117818235597021422",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你咬紧牙关，目光紧紧盯着地图，貌似坚不可摧的红色防线出现裂缝，曙光倾泻而下。堤坝决堤了，海啸奔涌而出。你听到房间里爆发出雷鸣般的欢呼声，你的竞选团队喜极而泣，拥抱在一起。够了。人民挺身而出。劳动人民。年轻人。那些长期被忽视却依然敢于相信的群体。我们做到了。我们赢了！社会主义赢了！ https://t.co/fZOmWMpsbl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117818225912156162"
+          ]
+        },
+        "author_id": "2977725884",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2117818235597021422",
+        "created_at": "2026-11-04T03:16:29.000Z",
+        "display_text_range": [
+          0,
+          250
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T04:16:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117818235597021422"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "The Democratic Socialists of America is the largest socialist organization in the United States. Enroll in national and local dues to join NYC-DSA.",
+              "display_url": "socialists.nyc/join",
+              "end": 250,
+              "expanded_url": "https://socialists.nyc/join",
+              "images": [
+                {
+                  "height": 1208,
+                  "url": "https://pbs.twimg.com/news_img/2117818241771089920/N24gJg5y?format=jpg&name=orig",
+                  "width": 1090
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117818241771089920/N24gJg5y?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 227,
+              "status": 200,
+              "title": "Join DSA — NYC DSA",
+              "unwound_url": "https://socialists.nyc/join",
+              "url": "https://t.co/VqOyfRvALw"
+            },
+            {
+              "display_url": "pic.x.com/n2LcsWAxXJ",
+              "end": 274,
+              "expanded_url": "https://x.com/nycDSA/status/2117818235597021422/photo/1",
+              "media_key": "3_2117818225912156162",
+              "start": 251,
+              "url": "https://t.co/n2LcsWAxXJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117818235597021422",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2117818225912156162"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 7632,
+          "like_count": 792,
+          "quote_count": 12,
+          "reply_count": 11,
+          "retweet_count": 160
+        },
+        "reply_settings": "everyone",
+        "text": "Socialism wins! 🌹\n\nTonight, New York just gained more socialist representatives than we’ve ever had in our history… so far. \n\nElection night is just the beginning. A better world is in our hands. Join the movement building it. https://t.co/VqOyfRvALw https://t.co/n2LcsWAxXJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2117830423065813309",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2262,
+          "following_count": 1011,
+          "like_count": 3831,
+          "listed_count": 0,
+          "media_count": 475,
+          "tweet_count": 2101
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-01-12T21:49:23.000Z",
+        "description": "New York City Democratic Socialists of America https://t.co/L0Zi8hWuHC 🗳️find your poll site: https://t.co/TC8Jw1cQv7  Get Involved: https://t.co/fFdi6WNql0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "socialists.nyc",
+                "end": 70,
+                "expanded_url": "http://socialists.nyc",
+                "start": 47,
+                "url": "https://t.co/L0Zi8hWuHC"
+              },
+              {
+                "display_url": "dsa.nyc/vote",
+                "end": 117,
+                "expanded_url": "http://dsa.nyc/vote",
+                "start": 94,
+                "url": "https://t.co/TC8Jw1cQv7"
+              },
+              {
+                "display_url": "socialists.nyc/info",
+                "end": 156,
+                "expanded_url": "http://socialists.nyc/info",
+                "start": 133,
+                "url": "https://t.co/fFdi6WNql0"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/nyc_dsa",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/nyc_dsa",
+                "start": 0,
+                "url": "https://t.co/H9Q5szldX1"
+              }
+            ]
+          }
+        },
+        "id": "2977725884",
+        "is_identity_verified": false,
+        "location": "New York City",
+        "most_recent_tweet_id": "2117818238075588970",
+        "name": "NYC-DSA 🌹",
+        "pinned_tweet_id": "1849182975293813145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2977725884/1640098431",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1901330068384645120/p09Hd6Ao_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69728,
+          "following_count": 2078,
+          "like_count": 28357,
+          "listed_count": 609,
+          "media_count": 5950,
+          "tweet_count": 29401
+        },
+        "url": "https://t.co/H9Q5szldX1",
+        "username": "nycDSA",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

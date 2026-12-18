@@ -1,0 +1,189 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115670737935855617"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2115670752196518158",
+    "created_at": "2026-10-29T05:03:09.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T06:03:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115670752196518158"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/dGFf6iI94e",
+          "end": 36,
+          "expanded_url": "https://x.com/GptRainy/status/2115670752196518158/photo/1",
+          "media_key": "3_2115670737935855617",
+          "start": 13,
+          "url": "https://t.co/dGFf6iI94e"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115670752196518158",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115670737935855617"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "久违的七星，来尝尝东洋烟 https://t.co/dGFf6iI94e"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2115670737935855617",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVxfU6xa8AEvVwE.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115670737935855617"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2115670752196518158",
+        "created_at": "2026-10-29T05:03:09.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T06:03:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115670752196518158"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dGFf6iI94e",
+              "end": 36,
+              "expanded_url": "https://x.com/GptRainy/status/2115670752196518158/photo/1",
+              "media_key": "3_2115670737935855617",
+              "start": 13,
+              "url": "https://t.co/dGFf6iI94e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115670752196518158",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115670737935855617"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "久违的七星，来尝尝东洋烟 https://t.co/dGFf6iI94e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2115670752196518158",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2115499289510375929",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2117,
+          "following_count": 986,
+          "like_count": 3665,
+          "listed_count": 0,
+          "media_count": 449,
+          "tweet_count": 1950
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2117838160826925503",
+    "created_at": "2026-11-04T04:36:45.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T05:36:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117838435587437015"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1854531337144950784",
+          "start": 0,
+          "username": "greendragonhq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117838435587437015",
+    "in_reply_to_user_id": "1854531337144950784",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117838160826925503",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@greendragonhq 😆"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2117838160826925503",
+        "created_at": "2026-11-04T04:36:45.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:36:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117838435587437015"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1854531337144950784",
+              "start": 0,
+              "username": "greendragonhq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117838435587437015",
+        "in_reply_to_user_id": "1854531337144950784",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117838160826925503",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@greendragonhq 😆"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1854531337144950784",
+        "conversation_id": "2117838160826925503",
+        "created_at": "2026-11-04T04:35:39.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:35:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117838160826925503"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117838160826925503",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 97,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "We are going to force Elon to be a present father !"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2117838435587437015",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2263,
+          "following_count": 1016,
+          "like_count": 3848,
+          "listed_count": 0,
+          "media_count": 475,
+          "tweet_count": 2106
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-07T14:28:27.000Z",
+        "description": "Progressive • Ally • Hiphop Head • Elite Ball Knowledge • Uber Eats hater • Know it All",
+        "id": "1854531337144950784",
+        "is_identity_verified": false,
+        "location": "Boston, MA",
+        "most_recent_tweet_id": "2117838160826925503",
+        "name": "The Green Dragon Tavern",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1854531337144950784/1732902194",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110138327852531712/Z1BNW9YC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65033,
+          "following_count": 5012,
+          "like_count": 6280,
+          "listed_count": 1251,
+          "media_count": 8276,
+          "tweet_count": 52977
+        },
+        "url": "",
+        "username": "greendragonhq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

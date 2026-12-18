@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2128042094287827368",
+    "created_at": "2026-12-02T09:04:46.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T10:04:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128052745928380856"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+          "display_url": "huggingface.co/raincandy-u/Ti…",
+          "end": 23,
+          "expanded_url": "https://huggingface.co/raincandy-u/TinyStories-656K",
+          "images": [
+            {
+              "height": 648,
+              "url": "https://pbs.twimg.com/news_img/2099310441625423872/zsMKMuOs?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2099310441625423872/zsMKMuOs?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 0,
+          "status": 200,
+          "title": "raincandy-u/TinyStories-656K · Hugging Face",
+          "unwound_url": "https://huggingface.co/raincandy-u/TinyStories-656K",
+          "url": "https://t.co/TT4YrJ42ob"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128052745928380856",
+    "in_reply_to_user_id": "2054196065172344832",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128042094287827368",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/TT4YrJ42ob"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 280,
+        "media_key": "3_2128041998502486017",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYhS7DvaYAELsnL.png",
+        "width": 762
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2128042094287827368",
+        "created_at": "2026-12-02T09:04:46.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T10:04:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128052745928380856"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+              "display_url": "huggingface.co/raincandy-u/Ti…",
+              "end": 23,
+              "expanded_url": "https://huggingface.co/raincandy-u/TinyStories-656K",
+              "images": [
+                {
+                  "height": 648,
+                  "url": "https://pbs.twimg.com/news_img/2099310441625423872/zsMKMuOs?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2099310441625423872/zsMKMuOs?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "raincandy-u/TinyStories-656K · Hugging Face",
+              "unwound_url": "https://huggingface.co/raincandy-u/TinyStories-656K",
+              "url": "https://t.co/TT4YrJ42ob"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128052745928380856",
+        "in_reply_to_user_id": "2054196065172344832",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128042094287827368",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/TT4YrJ42ob"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128041998502486017"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2128042094287827368",
+        "created_at": "2026-12-02T08:22:27.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T09:22:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128042094287827368"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "小雨🏳️‍⚧️🏳️‍🌈's Space · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1POgV…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/spaces/1POgVgERYvMNYW",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2127967813541494784/g5tgzxRa?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127967813541494784/g5tgzxRa?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Happening now: 全互联网最不想上班的一群人 0d药蛆滴泪女留子币圈web3美股色色网左哲逼亚比男娘潮酷骚孩大联欢 大家来聊天喵 / X",
+              "unwound_url": "https://x.com/i/spaces/1POgVgERYvMNYW",
+              "url": "https://t.co/dfTB8BHScj"
+            },
+            {
+              "display_url": "pic.x.com/GmfwwlUDNi",
+              "end": 61,
+              "expanded_url": "https://x.com/GptRainy/status/2128042094287827368/photo/1",
+              "media_key": "3_2128041998502486017",
+              "start": 38,
+              "url": "https://t.co/GmfwwlUDNi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128042094287827368",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128041998502486017"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 118,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/dfTB8BHScj 大家来聊天呜呜呜推u们…… https://t.co/GmfwwlUDNi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2128052745928380856",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2952,
+          "following_count": 1292,
+          "like_count": 5409,
+          "listed_count": 4,
+          "media_count": 571,
+          "tweet_count": 2879
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2120469082189545876",
+    "created_at": "2026-11-11T10:50:00.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T11:50:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120469082189545876"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "854250925480845312",
+          "start": 3,
+          "username": "liulingyue"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120469082189545876",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120456250890842517",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @liulingyue: 这个是我好友列表里的，是真的，因为在国内没拿到批文的药都是假药，类似《我不是药神》中的抗癌药。\n诸如泰补、日雌、土色，没有经过进口引进，当然拿不到药品批文，也就是现行法律上的“假药”，再叠加晶哥冲绩效、covid19什么的，本来能判缓刑的，因为羁…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3648,
+        "media_key": "3_2120456236537958400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW1ftmSbUAAqqAK.jpg",
+        "width": 1862
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2120469082189545876",
+        "created_at": "2026-11-11T10:50:00.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T11:50:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120469082189545876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "854250925480845312",
+              "start": 3,
+              "username": "liulingyue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120469082189545876",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120456250890842517",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @liulingyue: 这个是我好友列表里的，是真的，因为在国内没拿到批文的药都是假药，类似《我不是药神》中的抗癌药。\n诸如泰补、日雌、土色，没有经过进口引进，当然拿不到药品批文，也就是现行法律上的“假药”，再叠加晶哥冲绩效、covid19什么的，本来能判缓刑的，因为羁…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120456236537958400"
+          ]
+        },
+        "author_id": "854250925480845312",
+        "conversation_id": "2120456250890842517",
+        "created_at": "2026-11-11T09:59:01.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T10:58:07.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120456026369499398",
+          "2120456250890842517"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RuhDkaD97a",
+              "end": 165,
+              "expanded_url": "https://x.com/liulingyue/status/2120456250890842517/photo/1",
+              "media_key": "3_2120456236537958400",
+              "start": 142,
+              "url": "https://t.co/RuhDkaD97a"
+            },
+            {
+              "display_url": "x.com/Strf_9040C/sta…",
+              "end": 189,
+              "expanded_url": "https://twitter.com/Strf_9040C/status/2120440074370482636",
+              "start": 166,
+              "url": "https://t.co/Q8jDhsSZyc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120456250890842517",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120456236537958400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 584,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120440074370482636",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个是我好友列表里的，是真的，因为在国内没拿到批文的药都是假药，类似《我不是药神》中的抗癌药。\n诸如泰补、日雌、土色，没有经过进口引进，当然拿不到药品批文，也就是现行法律上的“假药”，再叠加晶哥冲绩效、covid19什么的，本来能判缓刑的，因为羁押期太长，就直接当实刑判下去了，哎。 https://t.co/RuhDkaD97a https://t.co/Q8jDhsSZyc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120469082189545876",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2467,
+          "following_count": 1091,
+          "like_count": 4233,
+          "listed_count": 1,
+          "media_count": 510,
+          "tweet_count": 2319
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-18T08:31:06.000Z",
+        "description": "速来接我回火星",
+        "id": "854250925480845312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120456250890842517",
+        "name": "panchiao🚩🏴🏴‍☠️🏳️‍⚧️🏳‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/854250925480845312/1699180409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907841751840337924/31LJRKV1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4163,
+          "following_count": 1462,
+          "like_count": 18547,
+          "listed_count": 15,
+          "media_count": 1075,
+          "tweet_count": 9349
+        },
+        "url": "",
+        "username": "liulingyue",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

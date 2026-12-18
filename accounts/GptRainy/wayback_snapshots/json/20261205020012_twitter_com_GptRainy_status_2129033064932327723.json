@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2128894373706563760",
+    "created_at": "2026-12-05T02:00:12.000Z",
+    "display_text_range": [
+      30,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T03:00:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129033064932327723"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1870858980752543744",
+          "start": 0,
+          "username": "AzaelRose1017"
+        },
+        {
+          "end": 29,
+          "id": "2125468053521747968",
+          "start": 15,
+          "username": "crossroadettc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129033064932327723",
+    "in_reply_to_user_id": "1870858980752543744",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128941210987557281",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AzaelRose1017 @crossroadettc 美团更便宜嘛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2128894373706563760",
+        "created_at": "2026-12-05T02:00:12.000Z",
+        "display_text_range": [
+          30,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T03:00:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129033064932327723"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1870858980752543744",
+              "start": 0,
+              "username": "AzaelRose1017"
+            },
+            {
+              "end": 29,
+              "id": "2125468053521747968",
+              "start": 15,
+              "username": "crossroadettc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129033064932327723",
+        "in_reply_to_user_id": "1870858980752543744",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128941210987557281",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AzaelRose1017 @crossroadettc 美团更便宜嘛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1870858980752543744",
+        "conversation_id": "2128894373706563760",
+        "created_at": "2026-12-04T19:55:13.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T20:55:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128941210987557281"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2125468053521747968",
+              "start": 0,
+              "username": "crossroadettc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128941210987557281",
+        "in_reply_to_user_id": "2125468053521747968",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 177,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128925047540912582",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@crossroadettc 收到"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2129033064932327723",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3057,
+          "following_count": 1303,
+          "like_count": 5495,
+          "listed_count": 5,
+          "media_count": 576,
+          "tweet_count": 2920
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-22T15:48:53.000Z",
+        "description": "僕らの記憶を掠わないで @EricHoup1kd \n＝阿清/双相／自伤／BPD/ADHD/ED／💊／泛性恋/switch/intp/心理性别是阿普唑仑/互fo会查成分,遗漏请私信\n只是发日常和碎碎念",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "EricHoup1kd"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/azael78737",
+                "end": 23,
+                "expanded_url": "https://ngl.link/azael78737",
+                "start": 0,
+                "url": "https://t.co/KzLOK1g1xJ"
+              }
+            ]
+          }
+        },
+        "id": "1870858980752543744",
+        "is_identity_verified": false,
+        "location": "地卫一",
+        "most_recent_tweet_id": "2128941799435854236",
+        "name": "爱与致幻剂",
+        "pinned_tweet_id": "2117662642370232643",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1870858980752543744/1791911128",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103064899911897089/S2d4YqfG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 575,
+          "following_count": 319,
+          "like_count": 3023,
+          "listed_count": 1,
+          "media_count": 314,
+          "tweet_count": 1951
+        },
+        "url": "https://t.co/KzLOK1g1xJ",
+        "username": "AzaelRose1017",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-25T05:57:01.000Z",
+        "description": "这次生命太复杂我是想要追求永久，\n不必和我一起\n🚪52/88/188/520\n 只回关门槛哥和同类",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/szkiiCrd",
+                "end": 23,
+                "expanded_url": "https://t.me/szkiiCrd",
+                "start": 0,
+                "url": "https://t.co/zpWfru9ndJ"
+              }
+            ]
+          }
+        },
+        "id": "2125468053521747968",
+        "is_identity_verified": false,
+        "location": "课表 dm 我",
+        "most_recent_tweet_id": "2128974988531441722",
+        "name": "死季节（有抽奖可参加）",
+        "pinned_tweet_id": "2128398517085347895",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125468053521747968/1795975192",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126743199171346432/abuBPx3-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 83,
+          "like_count": 9,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 99
+        },
+        "url": "https://t.co/zpWfru9ndJ",
+        "username": "crossroadettc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

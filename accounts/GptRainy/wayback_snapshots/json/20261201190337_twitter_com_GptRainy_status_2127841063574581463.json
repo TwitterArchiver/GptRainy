@@ -1,0 +1,439 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2127834782788952361",
+    "created_at": "2026-12-01T19:03:37.000Z",
+    "display_text_range": [
+      34,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T20:03:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127841063574581463"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2115137575224856576",
+          "start": 0,
+          "username": "ajcp779"
+        },
+        {
+          "end": 16,
+          "id": "1630521990984638466",
+          "start": 9,
+          "username": "egcoed"
+        },
+        {
+          "end": 33,
+          "id": "1727120087663116288",
+          "start": 17,
+          "username": "xiejiayinBitget"
+        }
+      ],
+      "urls": [
+        {
+          "description": "小雨🏳️‍⚧️🏳️‍🌈's Space · 17 listening · Where live audio conversations happen",
+          "display_url": "x.com/i/spaces/1YRlq…",
+          "end": 65,
+          "expanded_url": "https://x.com/i/spaces/1YRlqKjQvvoOKv?s=20",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2127818198330593280/okw5TLuF?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2127818198330593280/okw5TLuF?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 42,
+          "status": 200,
+          "title": "Happening now: 全互联网最不想睡觉的一群人 0d留子币圈web3美股网左哲逼亚比黑暗启蒙潮酷骚孩大联欢 / X",
+          "unwound_url": "https://x.com/i/spaces/1YRlqKjQvvoOKv?s=20",
+          "url": "https://t.co/XIuzpeG3Ux"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127841063574581463",
+    "in_reply_to_user_id": "2115137575224856576",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127839296388579589",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ajcp779 @egcoed @xiejiayinBitget 宝宝要来聊天吗 https://t.co/XIuzpeG3Ux"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2127834782788952361",
+        "created_at": "2026-12-01T19:03:37.000Z",
+        "display_text_range": [
+          34,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T20:03:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127841063574581463"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2115137575224856576",
+              "start": 0,
+              "username": "ajcp779"
+            },
+            {
+              "end": 16,
+              "id": "1630521990984638466",
+              "start": 9,
+              "username": "egcoed"
+            },
+            {
+              "end": 33,
+              "id": "1727120087663116288",
+              "start": 17,
+              "username": "xiejiayinBitget"
+            }
+          ],
+          "urls": [
+            {
+              "description": "小雨🏳️‍⚧️🏳️‍🌈's Space · 17 listening · Where live audio conversations happen",
+              "display_url": "x.com/i/spaces/1YRlq…",
+              "end": 65,
+              "expanded_url": "https://x.com/i/spaces/1YRlqKjQvvoOKv?s=20",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2127818198330593280/okw5TLuF?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127818198330593280/okw5TLuF?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 42,
+              "status": 200,
+              "title": "Happening now: 全互联网最不想睡觉的一群人 0d留子币圈web3美股网左哲逼亚比黑暗启蒙潮酷骚孩大联欢 / X",
+              "unwound_url": "https://x.com/i/spaces/1YRlqKjQvvoOKv?s=20",
+              "url": "https://t.co/XIuzpeG3Ux"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127841063574581463",
+        "in_reply_to_user_id": "2115137575224856576",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127839296388579589",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ajcp779 @egcoed @xiejiayinBitget 宝宝要来聊天吗 https://t.co/XIuzpeG3Ux"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2115137575224856576",
+        "conversation_id": "2127834782788952361",
+        "created_at": "2026-12-01T18:56:36.000Z",
+        "display_text_range": [
+          25,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T19:56:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127839296388579589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1630521990984638466",
+              "start": 0,
+              "username": "egcoed"
+            },
+            {
+              "end": 24,
+              "id": "1727120087663116288",
+              "start": 8,
+              "username": "xiejiayinBitget"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127839296388579589",
+        "in_reply_to_user_id": "1630521990984638466",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127838481275863395",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@egcoed @xiejiayinBitget 懂得都懂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2127841063574581463",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2126601340092874911",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2865,
+          "following_count": 1266,
+          "like_count": 5394,
+          "listed_count": 4,
+          "media_count": 567,
+          "tweet_count": 2861
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T17:47:11.000Z",
+        "description": "币圈纪检委⭐️只说自己看到的",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "link.ajiceping.com",
+                "end": 23,
+                "expanded_url": "https://link.ajiceping.com",
+                "start": 0,
+                "url": "https://t.co/nGJAjC7D7C"
+              }
+            ]
+          }
+        },
+        "id": "2115137575224856576",
+        "is_identity_verified": true,
+        "location": "个人网站👉",
+        "most_recent_tweet_id": "2127839296388579589",
+        "name": "阿鸡（币圈纪检委）",
+        "pinned_tweet_id": "2124406135956627790",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115137575224856576/1793167593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115138459354681344/rLRskv4-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6000,
+          "following_count": 2963,
+          "like_count": 3851,
+          "listed_count": 14,
+          "media_count": 368,
+          "tweet_count": 4743
+        },
+        "url": "https://t.co/nGJAjC7D7C",
+        "username": "ajcp779",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-28T10:55:20.000Z",
+        "description": "我失败了 我亏掉了大部分的钱 我居住在出租屋 但我喜欢喷人 这样热度会很高",
+        "id": "1630521990984638466",
+        "is_identity_verified": true,
+        "location": "山东",
+        "most_recent_tweet_id": "2127838481275863395",
+        "name": "长不高饼干",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1630521990984638466/1677631968",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1944094747196555264/RGDRi2YP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 244,
+          "following_count": 404,
+          "like_count": 3457,
+          "listed_count": 0,
+          "media_count": 143,
+          "tweet_count": 748
+        },
+        "url": "",
+        "username": "egcoed",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2111007958087647232/wRiUaxZu_bigger.png",
+          "description": "Bitget",
+          "url": "https://twitter.com/bitget",
+          "user_id": [
+            "1098881129057112064"
+          ]
+        },
+        "created_at": "2023-11-22T00:21:43.000Z",
+        "description": "@Bitget 来了就是VIP 🩵 Regional Head of Greater China #UEX",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 53,
+                "start": 49,
+                "tag": "UEX"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 7,
+                "start": 0,
+                "username": "Bitget"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "Bitget.com",
+                "end": 23,
+                "expanded_url": "http://Bitget.com",
+                "start": 0,
+                "url": "https://t.co/iZYxN6vUbn"
+              }
+            ]
+          }
+        },
+        "id": "1727120087663116288",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127811182950338829",
+        "name": "谢家印",
+        "pinned_tweet_id": "1978698517834354839",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1727120087663116288/1770501093",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127684843484094464/KgnyQwnh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94868,
+          "following_count": 1371,
+          "like_count": 34844,
+          "listed_count": 567,
+          "media_count": 1568,
+          "tweet_count": 22623
+        },
+        "url": "https://t.co/iZYxN6vUbn",
+        "username": "xiejiayinBitget",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

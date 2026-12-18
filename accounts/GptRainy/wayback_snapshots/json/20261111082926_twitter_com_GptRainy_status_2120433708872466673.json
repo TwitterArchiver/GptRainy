@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2120433708872466673",
+    "created_at": "2026-11-11T08:29:26.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T09:29:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120433708872466673"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/easa_almannaei…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/easa_almannaei/status/2120133026873245745",
+          "start": 11,
+          "url": "https://t.co/mtFLbRBYwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120433708872466673",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120133026873245745",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我到达了推特最深处吗 https://t.co/mtFLbRBYwq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1511,
+        "media_key": "3_2120132981230903296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw5tqbboAAJNK4.jpg",
+        "width": 966
+      },
+      {
+        "duration_ms": 2453,
+        "height": 1280,
+        "media_key": "13_2120132991158829056",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120132991158829056/img/TABhLq-JHnC5aoxC.jpg",
+        "public_metrics": {
+          "view_count": 18197
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120132991158829056/vid/avc1/320x568/tMqNzIQx0O2XDGI8.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120132991158829056/vid/avc1/480x852/gGqC8ivadSnOHE14.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120132991158829056/vid/avc1/720x1280/Iy3b_urmGjEeoGF2.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120132991158829056/pl/dVuxHLO8JBrxfbXp.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2120133008112103424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw5vOkaMAA3ah5.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1022,
+        "media_key": "3_2120133019575193600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw5v5RbEAAzCRs.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2120433708872466673",
+        "created_at": "2026-11-11T08:29:26.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T09:29:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120433708872466673"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/easa_almannaei…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/easa_almannaei/status/2120133026873245745",
+              "start": 11,
+              "url": "https://t.co/mtFLbRBYwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120433708872466673",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120133026873245745",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我到达了推特最深处吗 https://t.co/mtFLbRBYwq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120132981230903296",
+            "13_2120132991158829056",
+            "3_2120133008112103424",
+            "3_2120133019575193600"
+          ]
+        },
+        "author_id": "2711946384",
+        "conversation_id": "2120133026873245745",
+        "created_at": "2026-11-10T12:34:38.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:34:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120133026873245745"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kMRJcsTY6T",
+              "end": 26,
+              "expanded_url": "https://x.com/easa_almannaei/status/2120133026873245745/video/1",
+              "media_key": "3_2120132981230903296",
+              "start": 3,
+              "url": "https://t.co/kMRJcsTY6T"
+            },
+            {
+              "display_url": "pic.x.com/kMRJcsTY6T",
+              "end": 26,
+              "expanded_url": "https://x.com/easa_almannaei/status/2120133026873245745/video/1",
+              "media_key": "13_2120132991158829056",
+              "start": 3,
+              "url": "https://t.co/kMRJcsTY6T"
+            },
+            {
+              "display_url": "pic.x.com/kMRJcsTY6T",
+              "end": 26,
+              "expanded_url": "https://x.com/easa_almannaei/status/2120133026873245745/video/1",
+              "media_key": "3_2120133008112103424",
+              "start": 3,
+              "url": "https://t.co/kMRJcsTY6T"
+            },
+            {
+              "display_url": "pic.x.com/kMRJcsTY6T",
+              "end": 26,
+              "expanded_url": "https://x.com/easa_almannaei/status/2120133026873245745/video/1",
+              "media_key": "3_2120133019575193600",
+              "start": 3,
+              "url": "https://t.co/kMRJcsTY6T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120133026873245745",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120132981230903296"
+          },
+          {
+            "media_key": "13_2120132991158829056"
+          },
+          {
+            "media_key": "3_2120133008112103424"
+          },
+          {
+            "media_key": "3_2120133019575193600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 105,
+          "impression_count": 30017,
+          "like_count": 343,
+          "quote_count": 11,
+          "reply_count": 239,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "后续 https://t.co/kMRJcsTY6T"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120433708872466673",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2465,
+          "following_count": 1091,
+          "like_count": 4232,
+          "listed_count": 1,
+          "media_count": 510,
+          "tweet_count": 2317
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-08-06T13:01:46.000Z",
+        "description": "小猫改不了吃小鱼干ᗦ↞︎◃︎\n纯文字号@hellojoonbaek\n\n转生号，欢迎私信",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 19,
+                "username": "hellojoonbaek"
+              }
+            ]
+          }
+        },
+        "id": "2711946384",
+        "is_identity_verified": false,
+        "location": "52🚪（可验）",
+        "most_recent_tweet_id": "2120226762932330882",
+        "name": "脆生生",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115945393959878656/ILV784i-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3082,
+          "following_count": 4,
+          "like_count": 74,
+          "listed_count": 4,
+          "media_count": 18,
+          "tweet_count": 48
+        },
+        "url": "",
+        "username": "easa_almannaei",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

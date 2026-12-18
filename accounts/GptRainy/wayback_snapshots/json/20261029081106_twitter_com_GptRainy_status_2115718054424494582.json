@@ -1,0 +1,810 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115717547958190080"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Flavio Bolsonaro",
+          "id": "958818632993132544",
+          "name": "Flavio Bolsonaro"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+          "id": "1411038381841084418",
+          "name": "Brazil General Elections 2022"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Flavio Bolsonaro",
+          "id": "958818632993132544",
+          "name": "Flavio Bolsonaro"
+        }
+      },
+      {
+        "domain": {
+          "description": "",
+          "id": "38",
+          "name": "Political Race"
+        },
+        "entity": {
+          "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+          "id": "1411038381841084418",
+          "name": "Brazil General Elections 2022"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Flavio Bolsonaro",
+          "id": "958818632993132544",
+          "name": "Flavio Bolsonaro"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+          "id": "1411038381841084418",
+          "name": "Brazil General Elections 2022"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1455305940291375106",
+          "name": "Brazil politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1488973753274929152",
+          "name": "Political events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1518653237720625152",
+          "name": "Brazil political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1518940800985427968",
+          "name": "Brazil political events"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Miami",
+          "id": "855447833045946370",
+          "name": "Miami"
+        }
+      }
+    ],
+    "conversation_id": "2115718054424494582",
+    "created_at": "2026-10-29T08:11:06.000Z",
+    "display_text_range": [
+      0,
+      109
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T09:11:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115718054424494582"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/gRDVEUQqDY",
+          "end": 133,
+          "expanded_url": "https://x.com/GptRainy/status/2115718054424494582/photo/1",
+          "media_key": "3_2115717547958190080",
+          "start": 110,
+          "url": "https://t.co/gRDVEUQqDY"
+        },
+        {
+          "display_url": "x.com/Metropoles/sta…",
+          "end": 157,
+          "expanded_url": "https://twitter.com/Metropoles/status/2115531749295821190",
+          "start": 134,
+          "url": "https://t.co/BtnWSiDDb0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115718054424494582",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115717547958190080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115531749295821190",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "前有尹锡悦不掌握军队莫名其妙发动政变被一晚上翻盘，后有一个从来没当过一天总统，被打出400万票劣势，连自己的州长都不支持的参议员非法出境在Miami自封为总统，比老博索纳罗还废物，我们的全球右派究竟会变成什么样子，，， https://t.co/gRDVEUQqDY https://t.co/BtnWSiDDb0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 923,
+        "media_key": "3_2115717547958190080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVyJ5nsbwAAV0OP.jpg",
+        "width": 1200
+      },
+      {
+        "height": 3508,
+        "media_key": "3_2115531670543548416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVvg2IXWQAA-KgZ.jpg",
+        "width": 2481
+      },
+      {
+        "height": 3508,
+        "media_key": "3_2115531680035344384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVvg2ruXkAANjJJ.jpg",
+        "width": 2481
+      },
+      {
+        "height": 3508,
+        "media_key": "3_2115531733776932865",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVvg5z7XIAEcyts.jpg",
+        "width": 2481
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115717547958190080"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Flavio Bolsonaro",
+              "id": "958818632993132544",
+              "name": "Flavio Bolsonaro"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Flavio Bolsonaro",
+              "id": "958818632993132544",
+              "name": "Flavio Bolsonaro"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "38",
+              "name": "Political Race"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Flavio Bolsonaro",
+              "id": "958818632993132544",
+              "name": "Flavio Bolsonaro"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1455305940291375106",
+              "name": "Brazil politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1488973753274929152",
+              "name": "Political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518653237720625152",
+              "name": "Brazil political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518940800985427968",
+              "name": "Brazil political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Miami",
+              "id": "855447833045946370",
+              "name": "Miami"
+            }
+          }
+        ],
+        "conversation_id": "2115718054424494582",
+        "created_at": "2026-10-29T08:11:06.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T09:11:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115718054424494582"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gRDVEUQqDY",
+              "end": 133,
+              "expanded_url": "https://x.com/GptRainy/status/2115718054424494582/photo/1",
+              "media_key": "3_2115717547958190080",
+              "start": 110,
+              "url": "https://t.co/gRDVEUQqDY"
+            },
+            {
+              "display_url": "x.com/Metropoles/sta…",
+              "end": 157,
+              "expanded_url": "https://twitter.com/Metropoles/status/2115531749295821190",
+              "start": 134,
+              "url": "https://t.co/BtnWSiDDb0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115718054424494582",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115717547958190080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115531749295821190",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "前有尹锡悦不掌握军队莫名其妙发动政变被一晚上翻盘，后有一个从来没当过一天总统，被打出400万票劣势，连自己的州长都不支持的参议员非法出境在Miami自封为总统，比老博索纳罗还废物，我们的全球右派究竟会变成什么样子，，， https://t.co/gRDVEUQqDY https://t.co/BtnWSiDDb0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115531670543548416",
+            "3_2115531680035344384",
+            "3_2115531733776932865"
+          ]
+        },
+        "author_id": "3331429624",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Flavio Bolsonaro",
+              "id": "958818632993132544",
+              "name": "Flavio Bolsonaro"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Flavio Bolsonaro",
+              "id": "958818632993132544",
+              "name": "Flavio Bolsonaro"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "38",
+              "name": "Political Race"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Flavio Bolsonaro",
+              "id": "958818632993132544",
+              "name": "Flavio Bolsonaro"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Brazil General Elections 2022 (presidential, gubernatorial, VPS)",
+              "id": "1411038381841084418",
+              "name": "Brazil General Elections 2022"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1455305940291375106",
+              "name": "Brazil politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1488973753274929152",
+              "name": "Political events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518653237720625152",
+              "name": "Brazil political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1518940800985427968",
+              "name": "Brazil political events"
+            }
+          }
+        ],
+        "conversation_id": "2115531749295821190",
+        "created_at": "2026-10-28T19:50:48.000Z",
+        "display_text_range": [
+          0,
+          261
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T20:50:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115531749295821190"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/okbDH7ZvEz",
+              "end": 285,
+              "expanded_url": "https://x.com/Metropoles/status/2115531749295821190/photo/1",
+              "media_key": "3_2115531670543548416",
+              "start": 262,
+              "url": "https://t.co/okbDH7ZvEz"
+            },
+            {
+              "display_url": "pic.x.com/okbDH7ZvEz",
+              "end": 285,
+              "expanded_url": "https://x.com/Metropoles/status/2115531749295821190/photo/1",
+              "media_key": "3_2115531680035344384",
+              "start": 262,
+              "url": "https://t.co/okbDH7ZvEz"
+            },
+            {
+              "display_url": "pic.x.com/okbDH7ZvEz",
+              "end": 285,
+              "expanded_url": "https://x.com/Metropoles/status/2115531749295821190/photo/1",
+              "media_key": "3_2115531733776932865",
+              "start": 262,
+              "url": "https://t.co/okbDH7ZvEz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115531749295821190",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2115531670543548416"
+          },
+          {
+            "media_key": "3_2115531680035344384"
+          },
+          {
+            "media_key": "3_2115531733776932865"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6097,
+          "impression_count": 5969797,
+          "like_count": 36351,
+          "quote_count": 12042,
+          "reply_count": 4495,
+          "retweet_count": 2404
+        },
+        "reply_settings": "everyone",
+        "text": "🚨 Em carta, Flávio se declara \"verdadeiro presidente eleito do Brasil\"\n\nO senador Flávio Bolsonaro publicou uma carta, nesta quarta-feira (28/10), após fugir para os Estados Unidos. No comunicado, ele se apresenta como \"o verdadeiro presidente eleito do Brasil\" https://t.co/okbDH7ZvEz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2115718054424494582",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2115499289510375929",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2120,
+          "following_count": 986,
+          "like_count": 3666,
+          "listed_count": 0,
+          "media_count": 450,
+          "tweet_count": 1951
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-06-17T14:39:37.000Z",
+        "description": "📱 O seu portal de notícias. Tudo sobre política, saúde, justiça, comportamento, entretenimento. Confira os fatos relevantes do país e do mundo em tempo real.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "metropoles.com",
+                "end": 23,
+                "expanded_url": "http://www.metropoles.com",
+                "start": 0,
+                "url": "https://t.co/bH1TESRwr6"
+              }
+            ]
+          }
+        },
+        "id": "3331429624",
+        "is_identity_verified": false,
+        "location": "Brasília, Brasil",
+        "most_recent_tweet_id": "2115717774408307131",
+        "name": "Metrópoles",
+        "pinned_tweet_id": "2115610957628002429",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3331429624/1733336185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1642966741138415647/fHdgQUGl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1753295,
+          "following_count": 1602,
+          "like_count": 59631,
+          "listed_count": 2171,
+          "media_count": 417879,
+          "tweet_count": 630244
+        },
+        "url": "https://t.co/bH1TESRwr6",
+        "username": "Metropoles",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

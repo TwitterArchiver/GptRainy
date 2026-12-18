@@ -1,0 +1,404 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596740190208",
+          "name": "CPG"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596144599042",
+          "name": "Snacks - CPG"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "Pocky (ポッキー)",
+          "id": "1121845553527017472",
+          "name": "Pocky (ポッキー)"
+        }
+      }
+    ],
+    "conversation_id": "2120805626146431469",
+    "created_at": "2026-11-12T09:07:18.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T10:07:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120805626146431469"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Victoriousdove…",
+          "end": 54,
+          "expanded_url": "https://twitter.com/Victoriousdove9/status/2120794935880564959",
+          "start": 31,
+          "url": "https://t.co/8zuFopWx49"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120805626146431469",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120794935880564959",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好想和喜欢的人玩这个，但是我和朋友见面都是o完之后傻乐呵嗯。 https://t.co/8zuFopWx49"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2120794921888264192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6TvriaMAA6ALV.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596144599042",
+              "name": "Snacks - CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Pocky (ポッキー)",
+              "id": "1121845553527017472",
+              "name": "Pocky (ポッキー)"
+            }
+          }
+        ],
+        "conversation_id": "2120805626146431469",
+        "created_at": "2026-11-12T09:07:18.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T10:07:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120805626146431469"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Victoriousdove…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/Victoriousdove9/status/2120794935880564959",
+              "start": 31,
+              "url": "https://t.co/8zuFopWx49"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120805626146431469",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120794935880564959",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好想和喜欢的人玩这个，但是我和朋友见面都是o完之后傻乐呵嗯。 https://t.co/8zuFopWx49"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120794921888264192"
+          ]
+        },
+        "author_id": "1928052064728535049",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596144599042",
+              "name": "Snacks - CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Pocky (ポッキー)",
+              "id": "1121845553527017472",
+              "name": "Pocky (ポッキー)"
+            }
+          }
+        ],
+        "conversation_id": "2120794935880564959",
+        "created_at": "2026-11-12T08:24:49.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:24:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120794935880564959"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hrYKyfCLid",
+              "end": 60,
+              "expanded_url": "https://x.com/Victoriousdove9/status/2120794935880564959/photo/1",
+              "media_key": "3_2120794921888264192",
+              "start": 37,
+              "url": "https://t.co/hrYKyfCLid"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120794935880564959",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120794921888264192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "论pocky好吃程度\n百醇＞百奇\n我一般不会特意买这个……\n除非……？👿 https://t.co/hrYKyfCLid"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120805626146431469",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2479,
+          "following_count": 1098,
+          "like_count": 4284,
+          "listed_count": 1,
+          "media_count": 510,
+          "tweet_count": 2339
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-29T11:33:42.000Z",
+        "description": "泽/小泽 09 isfp-a\n\n自我探索/负能碎碎念/人生思考/我爱我宝宝\nwmc（偶尔）\n\n彼氏/大猫咪/宝宝：@Dynamite_Pill\n\n可能含有的心理健康问题：\nosdd-1b ocd\n\n可直fo/但会查成分/聊骚约炮秒屏\n匿名向我发消息：https://t.co/bMedcJas9B",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 71,
+                "start": 57,
+                "username": "Dynamite_Pill"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/x.x18117",
+                "end": 148,
+                "expanded_url": "https://ngl.link/x.x18117",
+                "start": 125,
+                "url": "https://t.co/bMedcJas9B"
+              }
+            ]
+          }
+        },
+        "id": "1928052064728535049",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120800576661577729",
+        "name": "𝐷𝑜𝑣/𝓥𝓲𝓬.",
+        "pinned_tweet_id": "2113913641481465899",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1928052064728535049/1791377972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116383425812983808/G0y2UC7g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 220,
+          "following_count": 226,
+          "like_count": 6216,
+          "listed_count": 0,
+          "media_count": 389,
+          "tweet_count": 3023
+        },
+        "url": "",
+        "username": "Victoriousdove9",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

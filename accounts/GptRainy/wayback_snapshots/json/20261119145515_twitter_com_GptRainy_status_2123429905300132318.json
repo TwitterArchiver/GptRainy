@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2123429905300132318",
+    "created_at": "2026-11-19T14:55:15.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T15:55:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123429905300132318"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Dissociation23…",
+          "end": 46,
+          "expanded_url": "https://twitter.com/Dissociation233/status/2123422101101068694",
+          "start": 23,
+          "url": "https://t.co/XAk9x2ZlPM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123429905300132318",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123422101101068694",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我究竟还能逃避到什么时候呢。。谁来救救我。。 https://t.co/XAk9x2ZlPM"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2123429905300132318",
+        "created_at": "2026-11-19T14:55:15.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T15:55:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123429905300132318"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Dissociation23…",
+              "end": 46,
+              "expanded_url": "https://twitter.com/Dissociation233/status/2123422101101068694",
+              "start": 23,
+              "url": "https://t.co/XAk9x2ZlPM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123429905300132318",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123422101101068694",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我究竟还能逃避到什么时候呢。。谁来救救我。。 https://t.co/XAk9x2ZlPM"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2099952191356461056",
+        "conversation_id": "2123422101101068694",
+        "created_at": "2026-11-19T14:24:14.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T15:24:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123422101101068694"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123422101101068694",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 183,
+          "like_count": 11,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "陪陪我。。。我社交失败了。。我，缺乏安全感+习惯性逃避+回避依恋。。。。来一个人。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2123429905300132318",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2622,
+          "following_count": 1165,
+          "like_count": 4650,
+          "listed_count": 3,
+          "media_count": 533,
+          "tweet_count": 2512
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-15T20:07:12.000Z",
+        "description": "she/her\nSister:@wu1kog\nPersonal introduction:I have CPTSD and BPD, but I have not been formally diagnosed by a medical professional.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 15,
+                "username": "wu1kog"
+              }
+            ]
+          }
+        },
+        "id": "2099952191356461056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123426007395033584",
+        "name": "Dissociation #Betelgeuse🏳️‍⚧️",
+        "pinned_tweet_id": "2114399530812920208",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099952191356461056/1792704796",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123379226019831809/aZPNl9w6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 599,
+          "following_count": 293,
+          "like_count": 175,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 231
+        },
+        "url": "",
+        "username": "Dissociation233",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

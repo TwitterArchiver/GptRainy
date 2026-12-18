@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2114387760908034452",
+    "created_at": "2026-10-25T16:05:00.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T17:05:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114387760908034452"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fzqafzqcnm/sta…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/fzqafzqcnm/status/2114082610737471900",
+          "start": 7,
+          "url": "https://t.co/cOKVVAPKD3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114387760908034452",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114082610737471900",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "每日土同环节 https://t.co/cOKVVAPKD3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2114387760908034452",
+        "created_at": "2026-10-25T16:05:00.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T17:05:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114387760908034452"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fzqafzqcnm/sta…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/fzqafzqcnm/status/2114082610737471900",
+              "start": 7,
+              "url": "https://t.co/cOKVVAPKD3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114387760908034452",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114082610737471900",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "每日土同环节 https://t.co/cOKVVAPKD3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1676986154371932160",
+        "conversation_id": "2114082610737471900",
+        "created_at": "2026-10-24T19:52:26.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T20:52:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114082610737471900"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114082610737471900",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 103,
+          "impression_count": 146805,
+          "like_count": 792,
+          "quote_count": 15,
+          "reply_count": 157,
+          "retweet_count": 41
+        },
+        "reply_settings": "everyone",
+        "text": "因为用过r被传唤到所里审讯，结果带我那个民警超癖超帅，等结果的时候他在我旁边一直抽烟，吐痰， 我把他吐的痰踩到鞋底然后说想上厕所，到厕所把那只不知道多少人穿过的脏拖鞋底沾的烟味浓痰全舔到嘴里，光速导了一发！（脑子里想的是那个直男警爹几小时全程鄙视我这种男同的眼神）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2114387760908034452",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2058,
+          "following_count": 980,
+          "like_count": 3521,
+          "listed_count": 0,
+          "media_count": 440,
+          "tweet_count": 1890
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-06T16:07:32.000Z",
+        "description": "",
+        "id": "1676986154371932160",
+        "is_identity_verified": false,
+        "location": "鄂",
+        "most_recent_tweet_id": "2114082610737471900",
+        "name": "sbcscssb",
+        "pinned_tweet_id": "2052096330642964549",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676986154371932160/1731125391",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1612,
+          "following_count": 983,
+          "like_count": 1395,
+          "listed_count": 1,
+          "media_count": 0,
+          "tweet_count": 2
+        },
+        "url": "",
+        "username": "fzqafzqcnm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

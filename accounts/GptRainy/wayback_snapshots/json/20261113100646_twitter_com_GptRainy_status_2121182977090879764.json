@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2121182977090879764",
+    "created_at": "2026-11-13T10:06:46.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T11:06:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121182977090879764"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2779664258",
+          "start": 3,
+          "username": "gavinnizeq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121182977090879764",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121151457575801281",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gavinnizeq: 美国社会从来就没有接受华人。\n从排华法案到麦卡锡时代对钱学森的迫害。还有杨振宁在拿了诺贝尔奖之后买房子被拒，怕他作为华人会拉低社区房价。再到TikTok CEO周受资被一遍遍质询是不是为中国政府工作，哪怕他是新加坡人。最后是今天对黄仁勋的围剿，即…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2121182977090879764",
+        "created_at": "2026-11-13T10:06:46.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:06:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121182977090879764"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2779664258",
+              "start": 3,
+              "username": "gavinnizeq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121182977090879764",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121151457575801281",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gavinnizeq: 美国社会从来就没有接受华人。\n从排华法案到麦卡锡时代对钱学森的迫害。还有杨振宁在拿了诺贝尔奖之后买房子被拒，怕他作为华人会拉低社区房价。再到TikTok CEO周受资被一遍遍质询是不是为中国政府工作，哪怕他是新加坡人。最后是今天对黄仁勋的围剿，即…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2779664258",
+        "conversation_id": "2121151457575801281",
+        "created_at": "2026-11-13T08:01:31.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T09:01:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121151457575801281"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121151457575801281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 290,
+          "like_count": 10,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "美国社会从来就没有接受华人。\n从排华法案到麦卡锡时代对钱学森的迫害。还有杨振宁在拿了诺贝尔奖之后买房子被拒，怕他作为华人会拉低社区房价。再到TikTok CEO周受资被一遍遍质询是不是为中国政府工作，哪怕他是新加坡人。最后是今天对黄仁勋的围剿，即使没有证据证明黄乐是间谍。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2121182977090879764",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2490,
+          "following_count": 1101,
+          "like_count": 4331,
+          "listed_count": 2,
+          "media_count": 513,
+          "tweet_count": 2353
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-08-30T01:50:04.000Z",
+        "description": "From the river to the sea, Palestine will be free. 不信仰任何宗教。提高自己的姿势水平。Interested in Middle Eastern history。对中东历史很感兴趣。",
+        "id": "2779664258",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121182750694928782",
+        "name": "pepe爱因斯坦🇵🇸",
+        "pinned_tweet_id": "1794918399510000037",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1124796328280649728/s_J_L-1T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1353,
+          "following_count": 1127,
+          "like_count": 202806,
+          "listed_count": 12,
+          "media_count": 584,
+          "tweet_count": 41575
+        },
+        "url": "",
+        "username": "gavinnizeq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

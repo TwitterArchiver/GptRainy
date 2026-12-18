@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2119657742025867655",
+    "created_at": "2026-11-09T05:06:01.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T06:06:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119657742025867655"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Zonneeeeee/sta…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/Zonneeeeee/status/2119348868320239955",
+          "start": 11,
+          "url": "https://t.co/FyXCOSvVX4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119657742025867655",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119348868320239955",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你别说我还真见过。。 https://t.co/FyXCOSvVX4"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2119657742025867655",
+        "created_at": "2026-11-09T05:06:01.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:06:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119657742025867655"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Zonneeeeee/sta…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/Zonneeeeee/status/2119348868320239955",
+              "start": 11,
+              "url": "https://t.co/FyXCOSvVX4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119657742025867655",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119348868320239955",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你别说我还真见过。。 https://t.co/FyXCOSvVX4"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1541103667486437376",
+        "conversation_id": "2119295804146106535",
+        "created_at": "2026-11-08T08:38:40.000Z",
+        "display_text_range": [
+          9,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T09:38:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119348868320239955"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1901101174339891203",
+              "start": 0,
+              "username": "RikkaEV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119348868320239955",
+        "in_reply_to_user_id": "1901101174339891203",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 337,
+          "like_count": 3,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119295804146106535",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RikkaEV 这么喜欢比，为什么不见老中家长把儿子裤子脱下来比比谁家孩子小唧唧更长"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2119657742025867655",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2428,
+          "following_count": 1073,
+          "like_count": 4155,
+          "listed_count": 0,
+          "media_count": 500,
+          "tweet_count": 2272
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-26T16:58:52.000Z",
+        "description": "🐈‍⬛｜🏳️‍⚧️｜疯子｜只喜欢我喜欢的人类\n厌恶人类，猫品很差，想学魔法，喜欢夕阳…",
+        "id": "1541103667486437376",
+        "is_identity_verified": false,
+        "location": "没有家乡，没有民族，没有祖国，也没有目的地…",
+        "most_recent_tweet_id": "2119652419789541742",
+        "name": "晩💫",
+        "pinned_tweet_id": "2109877653348245987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1541103667486437376/1791891508",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109877620854923264/lmIIag2N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 348,
+          "following_count": 205,
+          "like_count": 10005,
+          "listed_count": 2,
+          "media_count": 360,
+          "tweet_count": 3634
+        },
+        "url": "",
+        "username": "Zonneeeeee",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-16T02:40:29.000Z",
+        "description": "准高二 | 生产日期 2010.3.3 ♓ | 不涉政\n半个Google粉 | ISTJ | 求fo～",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/RikkaEV",
+                "end": 23,
+                "expanded_url": "https://t.me/RikkaEV",
+                "start": 0,
+                "url": "https://t.co/zOFXKfDEOV"
+              }
+            ]
+          }
+        },
+        "id": "1901101174339891203",
+        "is_identity_verified": false,
+        "location": "Anywhere",
+        "most_recent_tweet_id": "2119363079100408221",
+        "name": "Rikka🏳️‍⚧️🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1901101174339891203/1746207611",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092296940335853568/mXT7pZe-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 663,
+          "following_count": 346,
+          "like_count": 6737,
+          "listed_count": 2,
+          "media_count": 626,
+          "tweet_count": 2379
+        },
+        "url": "https://t.co/zOFXKfDEOV",
+        "username": "RikkaEV",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121091118096056320"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2121091124928618694",
+    "created_at": "2026-11-13T04:01:46.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T05:01:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121091124928618694"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZeAfAH23Fi",
+          "end": 88,
+          "expanded_url": "https://x.com/GptRainy/status/2121091124928618694/photo/1",
+          "media_key": "3_2121091118096056320",
+          "start": 65,
+          "url": "https://t.co/ZeAfAH23Fi"
+        },
+        {
+          "display_url": "x.com/cronchyshark/s…",
+          "end": 112,
+          "expanded_url": "https://twitter.com/cronchyshark/status/2120641660430266428",
+          "start": 89,
+          "url": "https://t.co/lvgPLA3Uuq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121091124928618694",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2121091118096056320"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120641660430266428",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "：Segregation now, segregation tomorrow, and segregation forever! https://t.co/ZeAfAH23Fi https://t.co/lvgPLA3Uuq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 732,
+        "media_key": "3_2121091118096056320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-hIkZaAAA4PfE.jpg",
+        "width": 979
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121091118096056320"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2121091124928618694",
+        "created_at": "2026-11-13T04:01:46.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T05:01:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121091124928618694"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZeAfAH23Fi",
+              "end": 88,
+              "expanded_url": "https://x.com/GptRainy/status/2121091124928618694/photo/1",
+              "media_key": "3_2121091118096056320",
+              "start": 65,
+              "url": "https://t.co/ZeAfAH23Fi"
+            },
+            {
+              "display_url": "x.com/cronchyshark/s…",
+              "end": 112,
+              "expanded_url": "https://twitter.com/cronchyshark/status/2120641660430266428",
+              "start": 89,
+              "url": "https://t.co/lvgPLA3Uuq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121091124928618694",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121091118096056320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120641660430266428",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "：Segregation now, segregation tomorrow, and segregation forever! https://t.co/ZeAfAH23Fi https://t.co/lvgPLA3Uuq"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "792238789",
+        "conversation_id": "2120641660430266428",
+        "created_at": "2026-11-11T22:15:46.000Z",
+        "display_text_range": [
+          0,
+          253
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T23:15:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120641660430266428"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Dexerto/status…",
+              "end": 277,
+              "expanded_url": "https://twitter.com/Dexerto/status/2120607577813705142",
+              "start": 254,
+              "url": "https://t.co/FLKknHJigZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120641660430266428",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 13731,
+          "like_count": 1423,
+          "quote_count": 9,
+          "reply_count": 2,
+          "retweet_count": 200
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120607577813705142",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "the amount of people defending this is the saddest shit ever. it doesn't matter how much of the dev process was done by ai, the second you give it even an inch the goalpost will start moving til it's normalised and widely accepted, this is common sense. https://t.co/FLKknHJigZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2121091124928618694",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2490,
+          "following_count": 1102,
+          "like_count": 4320,
+          "listed_count": 2,
+          "media_count": 513,
+          "tweet_count": 2347
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-08-30T19:25:02.000Z",
+        "description": "FEL × 🦈SHARK QUEEN🦈 × ANTIFA & BLM & ACAB × 🔞NSFW🔞 × NO❌Ai × 🇩🇪🇬🇧",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "cronchie.carrd.co",
+                "end": 23,
+                "expanded_url": "https://cronchie.carrd.co",
+                "start": 0,
+                "url": "https://t.co/UYvmonKxS7"
+              }
+            ]
+          }
+        },
+        "id": "792238789",
+        "is_identity_verified": false,
+        "location": "Chicago, IL",
+        "most_recent_tweet_id": "2121072257262858471",
+        "name": "🌊🦈 𝑪𝑹𝑶𝑴𝑪𝑯 🦈🫧",
+        "pinned_tweet_id": "1694488845528465864",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/792238789/1736061189",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2002239564467900416/7ujVziEF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23102,
+          "following_count": 970,
+          "like_count": 940956,
+          "listed_count": 81,
+          "media_count": 15220,
+          "tweet_count": 152366
+        },
+        "url": "https://t.co/UYvmonKxS7",
+        "username": "cronchyshark",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

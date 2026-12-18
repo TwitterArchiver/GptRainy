@@ -1,0 +1,361 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2127382637358485569",
+    "created_at": "2026-12-10T16:13:36.000Z",
+    "display_text_range": [
+      16,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T17:13:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131059767884099915"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1984273354782912512",
+          "start": 0,
+          "username": "president_mode"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131059767884099915",
+    "in_reply_to_user_id": "1984273354782912512",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127382637358485569",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@president_mode plz see mail i want a refund"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2127382637358485569",
+        "created_at": "2026-12-10T16:13:36.000Z",
+        "display_text_range": [
+          16,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T17:13:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131059767884099915"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1984273354782912512",
+              "start": 0,
+              "username": "president_mode"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131059767884099915",
+        "in_reply_to_user_id": "1984273354782912512",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127382637358485569",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@president_mode plz see mail i want a refund"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1984273354782912512",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "Video Game Hardware",
+              "id": "79",
+              "name": "Video Game Hardware"
+            },
+            "entity": {
+              "id": "1174432578503204864",
+              "name": "PC gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Hardware",
+              "id": "1070028376662888448",
+              "name": "Console gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1174432578503204864",
+              "name": "PC gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2127382637358485569",
+        "created_at": "2026-11-30T12:42:00.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:42:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127382637358485569"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127382637358485569",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "Mammoth update. I'll make a full thread later, but here's the changelog. Please remember to post bugs to the Discord and I'll patch as fast as I can! :)\n\nCHANGELOG — 24/11/26 · v1.14.0 Alpha\n1. You can now choose the frequency of quiet months when you set up a game.\n2. V2 can now be played in weekly mode.\n3. You can now see how the House and Senate voted on every bill and whether it was signed or vetoed. Your own bills now stay on the list, and a legislator in Career Mode can follow a bill through the other chamber to the Governor or President.\n4. Courts Expanded is a new setup option that lets you appeal court rulings against your laws and executive orders through the courts, up to the Supreme Court, and argue your own legal case.\n5. In Career Mode, legislators can now run for Whip, Leader, Speaker or committee chair. Long-serving senators become President Pro Tempore.\n6. Leadership posts come with new powers over the bills in your chamber.\n7. If you sit on a committee as a legislator in Career Mode, you can now push for hearings and for investigations into members of the cabinet, with subpoenas and questioning under oath. A committee chair can call them directly.\n8. If you play a US senator in Career Mode, you can now filibuster a bill and force a cloture vote.\n9. If you play in a state Assembly or the US House in Career Mode, you can now move to remove the Speaker.\n10. Your history has been improved. It now shows everything you did in a month, including minor actions.\n11. Your Chief of Staff, the people you DM, your speech and platform drafts, the bills Congress sends you, the favours you are asked for and the events you face all use the new history system.\n12. The Wikipedia article has been massively improved.\n13. Diplomacy Expanded is a new setup option for games set in 1990 or later, and for Presidents in Career Mode. It gives you a map of the world with every country's leader, economy and relations with you, and the world reacts to what you do.\n14. With Diplomacy Expanded, your wars appear on the map, and a war you win can change it. You can occupy a country, hand it to a government of your choosing, release it later, or ask the Senate to annex it as a territory.\n15. With Diplomacy Expanded, a country you occupy can rise against you, and a government you leave behind can fall.\n16. With Diplomacy Expanded, you can now make and end alliances with other countries, and withdraw from NATO or rejoin it. Your allies are the countries you can call on in a war.\n17. With Diplomacy Expanded, other countries can now go to war with each other, and how you respond to a crisis abroad can decide whether a war starts.\n18. With Diplomacy Expanded, the civil service page now shows how other countries reacted to your policy, and a World feed on the map shows what is changing abroad.\n19. With Diplomacy Expanded, you can now talk to any world leader from the map and make a deal with them. A deal can cover an alliance, NATO membership, trade, aid, arms sales, a climate initiative or a joint statement, and deals go to the Senate for a vote.\n20. Peace negotiations in war mode have been improved. The deal you agree is now written up for you to check before it is put to the country, and with Diplomacy Expanded it can change the map.\n21. Special Actions now has a Constitution screen. It lists every amendment with a summary of what it says, and you revoke an amendment from there.\n22. You can now revoke eleven more amendments, including the 1st and 2nd.\n23. Revoking an amendment now changes how the courts rule on your laws and executive orders.\n24. An amendment you get ratified now joins the Constitution as the next numbered amendment.\n25. In Media Mogul, you can now give every outlet you own and every voice you pay the same story with one box.\n26. Media Mogul now has a debug menu. You can skip ahead by months and set the readers and trust of your outlets and voices.\n27. In Media Mogul, you can now see how much your coverage moved voters on each story, against voters like them who did not see it.\n28. You can now choose the frequency of crises when you set up a game.\n29. Premium players can now play up to 1,000 turns a day in Story Mode, and the daily turns reset at midnight GMT.\n30. Story Mode has eight new scenarios: the Cuban Missile Crisis, the Iran hostage rescue at Desert One, the August coup in Moscow, the fall of Lehman Brothers, Air Force One disappearing, a hijacked airliner heading for Washington, the First Daughter kidnapped in Istanbul, and a Russian submarine aground off Maine.\n31. With Diplomacy Expanded, the world map has a new Countries view, and separate views for where American forces are deployed and for the wars going on around the world.\n32. With Diplomacy Expanded, the kinds of government on the map's Political view have been revised.\n33. In diplomatic talks, you can now turn the talks into a deal. The deal is written from what you and the other leader agreed, and you can correct anything that looks wrong before it goes to the Senate.\n34. In diplomatic talks, leaders now keep the conversation going and put real terms on the table.\n35. When the Senate votes on a deal, you now see how each party voted, and a deal with a close friend of America can win votes from both parties.\n36. Bipartisan bills now win far more votes from the other party in Congress.\n37. With Diplomacy Expanded, the world's leaders and governments now change on their real dates as your game goes on.\n\nBUGS FIXED\n1. Signing a bill made the national debt jump by an extra month's worth. Fixed.\n2. Small bills were given absurd costs: for example, a $120 million bill was counted as $580 billion a year. Fixed.\n3. The game could start a war far bigger than the player ordered. For example, an order for air strikes could start a war with over a million troops. Fixed: your Chief of Staff pop-up now shows the troop numbers and asks the player to confirm first.\n4. The game could treat a policy that was not military as starting a war. For example, a policy to build a moon base started a war with China. Fixed the same way: the Chief of Staff asks before any war starts, and the player can say no.\n5. \"Good Morning Sacramento\" showing in every state. Fixed.\n6. The voter map left out the Asian voters. Fixed.\n7. The character counter showed last month's number. Fixed.\n8. Bills counted as free. When Congress passes a bill, the game works out what it costs the budget. About half the time that step failed without telling anyone, and the bill was treated as costing nothing. Fixed.\n9. Wrong war rules. Games on the new war system were having their policies judged by the old war system's rules. Fixed.\n10. Players on the new UI could not switch Expanded Congress off. Fixed: the Rules card now has an Expanded Congress switch when you start a game.\n11. In career mode, the President's \"Last election\" map showed the real historical election instead of the one the player had just won. Fixed.\n12. In Media Mogul, most months gave the President an event from the Designated Survivor scenario, so Bush in 1990 was treated as an unelected president after an attack. Fixed.\n13. When creating a Career Mode character on the new UI, the Party box went back to \"Choose…\" after you picked a party, so it looked like the pick was lost. Fixed: the box now shows the party you picked.\n14. Media Mogul had no button to go back to the main list of games and no dark mode button. Fixed: both are now at the bottom of every Media Mogul screen.\n15. In Media Mogul, the general election panel showed the player's own character as one of the two candidates for President. Fixed: it now shows the two real nominees.\n16. In media interviews the interviewer knew nothing about your presidency, so it asked about the real Biden or Trump years and made up figures. Fixed: it now asks about what you have actually done, using the real figures from your game.\n17. A President who did not run for re-election was told \"Four More Years\" at the end of the term. The ending now says the President stepped aside. Fixed.\n18. When the President did not run for re-election, November held no House and Senate elections. Fixed.\n19. A Vice President who took over could not run for re-election, because the old President's \"won't run again\" carried over. Fixed.\n20. A favour ask could name its own deadline (\"by year-end\") that did not match the time the game gave you. Asks no longer name a date, and the game shows the time left. Fixed.\n21. In Career Mode, Senator Murkowski was listed as an independent from 2011 to 2017 and Senator Jeffords as a Republican from 2003 to 2007. Murkowski is now a Republican, and Jeffords an independent sitting with the Democrats. Fixed.\n22. In Career Mode, the Supreme Court went back to the real historical justices after the player left the presidency, losing the justices they had appointed. Fixed.\n23. A career President could not raise money for their committee or change its spending. Fixed.\n24. In weekly play, ratifying a constitutional amendment ended after 9 weeks instead of 9 months. Fixed.\n25. In Career Mode, a presidential candidate could be described as the sitting senator for a state whose seat someone else held (the player included). They now read \"Former\". Fixed.\n26. In games set in the 1970s, 1980s and 1990s, calling allies to a war asked Poland, Romania, Lithuania, Estonia, Latvia and Albania, which were not American allies yet. Fixed.\n27. In Career Mode, the Wikipedia article of a player who was President twice with years out of office in between mixed up the offices and showed one term; the side box counted the whole career as the presidency. Fixed.\n28. Opening one saved game straight after another could put the first game's unfinished actions (a legislator's votes, a firing) into the second game's history. Fixed.\n29. When you played as President, the summary of your response each month could add things you never wrote, such as an invented name for a bill, a sum of money, or a bill being signed. Fixed.\n30. The Chief of Staff and the State of the Union draft could credit you with things you had not done. Fixed."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 6159,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "Mammoth update. I'll make a full thread later, but here's the changelog. Please remember to post bugs to the Discord and I'll patch as fast as I can! :)\n\nCHANGELOG — 24/11/26 · v1.14.0 Alpha\n1. You can now choose the frequency of quiet months when you set up a game.\n2. V2 can now"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2131059767884099915",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3207,
+          "following_count": 1323,
+          "like_count": 5634,
+          "listed_count": 5,
+          "media_count": 598,
+          "tweet_count": 3016
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-31T14:56:58.000Z",
+        "description": "Political simulation game. Make policy decisions. Watch America react. From the team behind @FtsyParliament.\n\nGame launched now!",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 107,
+                "start": 92,
+                "username": "FtsyParliament"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "fantasypresidentcareer.com",
+                "end": 23,
+                "expanded_url": "https://fantasypresidentcareer.com",
+                "start": 0,
+                "url": "https://t.co/3BNQOAJzHu"
+              }
+            ]
+          }
+        },
+        "id": "1984273354782912512",
+        "is_identity_verified": true,
+        "location": "London",
+        "most_recent_tweet_id": "2130273824880959699",
+        "name": "Fantasy President Career",
+        "pinned_tweet_id": "2099570771995550121",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984273354782912512/1789920166",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101703362479525888/9Nm1U2Jp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7818,
+          "following_count": 153,
+          "like_count": 15906,
+          "listed_count": 29,
+          "media_count": 243,
+          "tweet_count": 838
+        },
+        "url": "https://t.co/3BNQOAJzHu",
+        "username": "president_mode",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

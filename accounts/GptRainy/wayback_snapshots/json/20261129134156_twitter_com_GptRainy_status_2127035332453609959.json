@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2127035332453609959",
+    "created_at": "2026-11-29T13:41:56.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T14:41:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127035332453609959"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/OdailyChina/st…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/OdailyChina/status/2123617293481705523",
+          "start": 10,
+          "url": "https://t.co/T8FX9b84wg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127035332453609959",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123617293481705523",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "私人医生回忆录环节 https://t.co/T8FX9b84wg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1394,
+        "media_key": "3_2123612671434231808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXiWeSlbEAA3yCF.jpg",
+        "width": 990
+      },
+      {
+        "height": 302,
+        "media_key": "3_2123615884073951232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXiZZSma4AA4N5I.png",
+        "width": 661
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2127035332453609959",
+        "created_at": "2026-11-29T13:41:56.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T14:41:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127035332453609959"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/OdailyChina/st…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/OdailyChina/status/2123617293481705523",
+              "start": 10,
+              "url": "https://t.co/T8FX9b84wg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127035332453609959",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123617293481705523",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "私人医生回忆录环节 https://t.co/T8FX9b84wg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123612671434231808",
+            "3_2123615884073951232"
+          ]
+        },
+        "author_id": "1026696890304233473",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123617293481705523",
+        "created_at": "2026-11-20T03:19:52.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T04:19:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123617293481705523"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5JQBza9Fe1",
+              "end": 132,
+              "expanded_url": "https://x.com/OdailyChina/status/2123617293481705523/photo/1",
+              "media_key": "3_2123612671434231808",
+              "start": 109,
+              "url": "https://t.co/5JQBza9Fe1"
+            },
+            {
+              "display_url": "pic.x.com/5JQBza9Fe1",
+              "end": 132,
+              "expanded_url": "https://x.com/OdailyChina/status/2123617293481705523/photo/2",
+              "media_key": "3_2123615884073951232",
+              "start": 109,
+              "url": "https://t.co/5JQBza9Fe1"
+            },
+            {
+              "display_url": "x.com/OdailyChina/st…",
+              "end": 156,
+              "expanded_url": "https://twitter.com/OdailyChina/status/2122992637410247033",
+              "start": 133,
+              "url": "https://t.co/uEHyviKskA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123617293481705523",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123612671434231808"
+          },
+          {
+            "media_key": "3_2123615884073951232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 122,
+                "id": "164224930",
+                "start": 109,
+                "username": "MinakoOikawa"
+              },
+              {
+                "end": 161,
+                "id": "1535225423658770434",
+                "start": 149,
+                "username": "maid_crypto"
+              }
+            ]
+          },
+          "text": "原来也曾是加密DEV啊🧐就是8年前的小岛美奈子\n\n月之暗面 Dev Rel 小岛出圈，前项目搭子加密女仆爆料其币圈往事\n\n月之暗面（Moonshot AI）研发工程师兼开发者关系负责人唐飞虎（网名小岛、岛娘，X 账号 @MinakoOikawa）近日因女装大佬的身份出圈了一把。前项目搭子加密女仆（@maid_crypto）发长文回顾两人过往合作。\n\n公开信息显示，唐飞虎是竞赛出身的老牌工程师：ACM/ICPC 亚洲赛区多枚金牌、2015 年微软“编程之美”总冠军，前谷歌上海工程师，做过区块链相关创业（ GameFi《以太水浒》、），目前在月之暗面负责开发者关系，同时保留研发角色。\n\n他自学生时期便长期 Cosplay、穿女装，身边人习惯称呼他为“小岛”或“岛娘”。\n\n据加密女仆描述，两人早期是做项目的搭子。小岛一边跟她做项目，一边接外包让她代收款项（按 6% 抽成、70% 交付），累计收到数百个 ETH。\n小岛表面上兜里不留钱、一直装穷并让她出资，后来她才得知小岛从投资人处拿了 100 枚 BTC。\n\n加密女仆称，小岛与投资人帅初开会时会让她旁听。她觉得割得太狠时，会直接拿小岛的钱给别人赔付。两人还做过 BSC 上最早的 swap 之一。\n\n加密女仆表示是自己通过越洋电话把 DeFi 安利给小岛的；Meme 行情时又打过电话，但小岛表示死活不回币圈。疫情期间困在美国时，小岛一直卖 U 给她换人民币。之后小岛搞过一个公司，多次改名后决定叫 meta，结果不久 Facebook 改名 Meta，项目不做了，卖域名挣了一笔。再后来想做独立游戏，加密女仆帮忙研究并剪预告片，小岛却突然转向 AI，最终成为月之暗面早期员工之一。\n\n加密女仆写道：“看着小岛挣钱，比杀了我还难受。但实际上，一直很替姐妹觉得开心的。”\n小岛本人随后回复：“時光已逝永不回，往事只能回味 ...”\n\n目前月之暗面正推进港股 IPO，估值已传至约 500 亿美元。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 197507,
+          "like_count": 30,
+          "quote_count": 3,
+          "reply_count": 14,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122992637410247033",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "原来也曾是加密DEV啊🧐就是8年前的小岛美奈子\n\n月之暗面 Dev Rel 小岛出圈，前项目搭子加密女仆爆料其币圈往事\n\n月之暗面（Moonshot AI）研发工程师兼开发者关系负责人唐飞虎（网名小岛、岛娘，X 账号 https://t.co/5JQBza9Fe1 https://t.co/uEHyviKskA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2127035332453609959",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2124477561510265103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2727,
+          "following_count": 1215,
+          "like_count": 5297,
+          "listed_count": 4,
+          "media_count": 559,
+          "tweet_count": 2790
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-08-07T05:09:48.000Z",
+        "description": "亚太地区领先的加密媒体平台\nAPP下载：https://t.co/N5EHg9ypjL\nTG订阅：https://t.co/xF7bTaWyGL\n预测市场资讯订阅：https://t.co/QrI2aBcMA7\n联系合作：marketing@odaily.email",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "m.odaily.news/zh-CN/download",
+                "end": 43,
+                "expanded_url": "https://m.odaily.news/zh-CN/download",
+                "start": 20,
+                "url": "https://t.co/N5EHg9ypjL"
+              },
+              {
+                "display_url": "t.me/Odaily_News",
+                "end": 72,
+                "expanded_url": "https://t.me/Odaily_News",
+                "start": 49,
+                "url": "https://t.co/xF7bTaWyGL"
+              },
+              {
+                "display_url": "t.me/Odaily_Seer",
+                "end": 105,
+                "expanded_url": "https://t.me/Odaily_Seer",
+                "start": 82,
+                "url": "https://t.co/QrI2aBcMA7"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "odaily.news",
+                "end": 23,
+                "expanded_url": "https://www.odaily.news/",
+                "start": 0,
+                "url": "https://t.co/o0rEpUwHcU"
+              }
+            ]
+          }
+        },
+        "id": "1026696890304233473",
+        "is_identity_verified": false,
+        "location": "Beijing",
+        "most_recent_tweet_id": "2127015844878397746",
+        "name": "OdailyNews",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1026696890304233473/1753374999",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2055130933863518208/jsiop-O7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70359,
+          "following_count": 855,
+          "like_count": 1723,
+          "listed_count": 1096,
+          "media_count": 11767,
+          "tweet_count": 27509
+        },
+        "url": "https://t.co/o0rEpUwHcU",
+        "username": "OdailyChina",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

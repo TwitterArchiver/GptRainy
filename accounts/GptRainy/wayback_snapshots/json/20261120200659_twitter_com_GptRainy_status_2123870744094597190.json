@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123767977590104065"
+      ],
+      "media_source_tweet_id": [
+        "2123767988226867402"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2123870744094597190",
+    "created_at": "2026-11-20T20:06:59.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T21:06:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123870744094597190"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2885028194",
+          "start": 3,
+          "username": "MizukawaYui"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JRYkaIjTmg",
+          "end": 89,
+          "expanded_url": "https://x.com/MizukawaYui/status/2123767988226867402/photo/1",
+          "media_key": "3_2123767977590104065",
+          "start": 66,
+          "url": "https://t.co/JRYkaIjTmg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123870744094597190",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123767977590104065"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123767988226867402",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MizukawaYui: “同时寒涟漪本人再次确认了和寒涟漪本人在2年以内所有发生过性关系的人，生存状态均正常”\n\n？？？ https://t.co/JRYkaIjTmg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1320,
+        "media_key": "3_2123767977590104065",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkjuTGboAEIsqJ.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123767977590104065"
+          ],
+          "media_source_tweet_id": [
+            "2123767988226867402"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2123870744094597190",
+        "created_at": "2026-11-20T20:06:59.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T21:06:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123870744094597190"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2885028194",
+              "start": 3,
+              "username": "MizukawaYui"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JRYkaIjTmg",
+              "end": 89,
+              "expanded_url": "https://x.com/MizukawaYui/status/2123767988226867402/photo/1",
+              "media_key": "3_2123767977590104065",
+              "start": 66,
+              "url": "https://t.co/JRYkaIjTmg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123870744094597190",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123767977590104065"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123767988226867402",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MizukawaYui: “同时寒涟漪本人再次确认了和寒涟漪本人在2年以内所有发生过性关系的人，生存状态均正常”\n\n？？？ https://t.co/JRYkaIjTmg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123767977590104065"
+          ]
+        },
+        "author_id": "2885028194",
+        "conversation_id": "2123767988226867402",
+        "created_at": "2026-11-20T13:18:40.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T14:18:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123767988226867402"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JRYkaIjTmg",
+              "end": 72,
+              "expanded_url": "https://x.com/MizukawaYui/status/2123767988226867402/photo/1",
+              "media_key": "3_2123767977590104065",
+              "start": 49,
+              "url": "https://t.co/JRYkaIjTmg"
+            },
+            {
+              "display_url": "x.com/lianyiganyu/st…",
+              "end": 96,
+              "expanded_url": "https://twitter.com/lianyiganyu/status/2123366002109141138",
+              "start": 73,
+              "url": "https://t.co/gVFLUinbQv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123767988226867402",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123767977590104065"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1520,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123366002109141138",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“同时寒涟漪本人再次确认了和寒涟漪本人在2年以内所有发生过性关系的人，生存状态均正常”\n\n？？？ https://t.co/JRYkaIjTmg https://t.co/gVFLUinbQv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2123870744094597190",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2630,
+          "following_count": 1180,
+          "like_count": 4706,
+          "listed_count": 3,
+          "media_count": 534,
+          "tweet_count": 2541
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-10-31T12:37:59.000Z",
+        "description": "Transfem🏳️‍⚧️/She,Her/INFP-T/♏️/HRTing/Depression/Vegetarian/Feminist/#ProtectTransKids #AnimalRights #AbortionRightsAreHumanRights CP:@EN__Ien",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 87,
+                "start": 70,
+                "tag": "ProtectTransKids"
+              },
+              {
+                "end": 101,
+                "start": 88,
+                "tag": "AnimalRights"
+              },
+              {
+                "end": 131,
+                "start": 102,
+                "tag": "AbortionRightsAreHumanRights"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 143,
+                "start": 135,
+                "username": "EN__Ien"
+              }
+            ]
+          }
+        },
+        "id": "2885028194",
+        "is_identity_verified": false,
+        "location": "光启市精神卫生中心",
+        "most_recent_tweet_id": "2123843941644800040",
+        "name": "水川ゆい/🤏🏻#AbortionRightsAreHumanRights",
+        "pinned_tweet_id": "1434361967280488448",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2885028194/1646294436",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1948950324213059584/0TLSHqMK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5005,
+          "following_count": 926,
+          "like_count": 25648,
+          "listed_count": 15,
+          "media_count": 6713,
+          "tweet_count": 30475
+        },
+        "url": "",
+        "username": "MizukawaYui",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2117488832136482849",
+    "created_at": "2026-11-03T05:27:33.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T06:27:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117488832136482849"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1672291777687195648",
+          "start": 3,
+          "username": "25enamizuki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117488832136482849",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117139545972253140",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @25enamizuki: 现在来看，真的要庆幸进步派全力帮赛义德拿下密歇根民主党参议员提名，如果根据“可当选性”去支持海莉·史蒂文森，我们会得到一个会在关键时刻叛逃至共和党一方的叛徒。不能反川反右翼的“可当选性”对于民主党和美国社会的未来有任何价值吗？\n初选选的应该是值…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2117488832136482849",
+        "created_at": "2026-11-03T05:27:33.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T06:27:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117488832136482849"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1672291777687195648",
+              "start": 3,
+              "username": "25enamizuki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117488832136482849",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117139545972253140",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @25enamizuki: 现在来看，真的要庆幸进步派全力帮赛义德拿下密歇根民主党参议员提名，如果根据“可当选性”去支持海莉·史蒂文森，我们会得到一个会在关键时刻叛逃至共和党一方的叛徒。不能反川反右翼的“可当选性”对于民主党和美国社会的未来有任何价值吗？\n初选选的应该是值…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672291777687195648",
+        "conversation_id": "2117139545972253140",
+        "created_at": "2026-11-02T06:19:36.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:19:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117139545972253140"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117139545972253140",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1500,
+          "like_count": 50,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "现在来看，真的要庆幸进步派全力帮赛义德拿下密歇根民主党参议员提名，如果根据“可当选性”去支持海莉·史蒂文森，我们会得到一个会在关键时刻叛逃至共和党一方的叛徒。不能反川反右翼的“可当选性”对于民主党和美国社会的未来有任何价值吗？\n初选选的应该是值得赢的人，而不是可能赢的敌人。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2117488832136482849",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2248,
+          "following_count": 1006,
+          "like_count": 3814,
+          "listed_count": 0,
+          "media_count": 474,
+          "tweet_count": 2084
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-23T17:13:35.000Z",
+        "description": "癒えない　見えない傷ほど\nきっと瘡蓋だって出来やしないと\nボクは知っていた\n悔やむと書いてミライ",
+        "id": "1672291777687195648",
+        "is_identity_verified": false,
+        "location": "神山高中",
+        "most_recent_tweet_id": "2117477585047466077",
+        "name": "Shinonome Ena",
+        "pinned_tweet_id": "2113868808544989680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672291777687195648/1791727842",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117174054214053888/JWZ5VyPy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 562,
+          "following_count": 2440,
+          "like_count": 17456,
+          "listed_count": 9,
+          "media_count": 537,
+          "tweet_count": 11219
+        },
+        "url": "",
+        "username": "25enamizuki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

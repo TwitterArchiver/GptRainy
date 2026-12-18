@@ -1,0 +1,731 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Jungkook (정국) - member of BTS",
+          "id": "895369861504749568",
+          "name": "Jungkook"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "description": "Jungkook (정국) - member of BTS",
+          "id": "895369861504749568",
+          "name": "Jungkook"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "K-Pop",
+          "id": "888105153038958593",
+          "name": "K-pop"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Jungkook (정국) - member of BTS",
+          "id": "895369861504749568",
+          "name": "Jungkook"
+        }
+      }
+    ],
+    "conversation_id": "2120112718208536795",
+    "created_at": "2026-11-10T11:13:56.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T12:13:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120112718208536795"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 100,
+          "start": 97,
+          "tag": "杭州"
+        },
+        {
+          "end": 104,
+          "start": 101,
+          "tag": "jk"
+        },
+        {
+          "end": 108,
+          "start": 105,
+          "tag": "萝莉"
+        },
+        {
+          "end": 113,
+          "start": 109,
+          "tag": "爸爸活"
+        },
+        {
+          "end": 118,
+          "start": 114,
+          "tag": "江浙沪"
+        },
+        {
+          "end": 123,
+          "start": 119,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 128,
+          "start": 124,
+          "tag": "门槛姐"
+        },
+        {
+          "end": 132,
+          "start": 129,
+          "tag": "线下"
+        },
+        {
+          "end": 136,
+          "start": 133,
+          "tag": "包夜"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2118961024317767680",
+          "start": 3,
+          "username": "G1yka2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120112718208536795",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119871498966249688",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @G1yka2: 大家好 我是猫猫 大号被msk冻结 重新回归 因生活费不够因此来做门槛妹  我会用你们给我的钱买好吃的 \n入我门槛的宝宝我会好好对待你的🥹\n欢迎女宝来跟我互转互fo～\n #杭州 #jk #萝莉 ＃爸爸活 #江浙沪 ＃门槛妹 #门槛姐 #线下 #包夜 #女…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1145,
+        "media_key": "3_2119871489793269760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWtL426bIAAoBkS.jpg",
+        "width": 1060
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2119871489797431297",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWtL427aoAEaVNJ.jpg",
+        "width": 785
+      },
+      {
+        "height": 1023,
+        "media_key": "3_2119871489810092032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWtL42-b0AAKdRN.jpg",
+        "width": 790
+      },
+      {
+        "height": 1282,
+        "media_key": "3_2119871489805836288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWtL429a4AAzY-Z.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Jungkook (정국) - member of BTS",
+              "id": "895369861504749568",
+              "name": "Jungkook"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Jungkook (정국) - member of BTS",
+              "id": "895369861504749568",
+              "name": "Jungkook"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Jungkook (정국) - member of BTS",
+              "id": "895369861504749568",
+              "name": "Jungkook"
+            }
+          }
+        ],
+        "conversation_id": "2120112718208536795",
+        "created_at": "2026-11-10T11:13:56.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T12:13:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120112718208536795"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 100,
+              "start": 97,
+              "tag": "杭州"
+            },
+            {
+              "end": 104,
+              "start": 101,
+              "tag": "jk"
+            },
+            {
+              "end": 108,
+              "start": 105,
+              "tag": "萝莉"
+            },
+            {
+              "end": 113,
+              "start": 109,
+              "tag": "爸爸活"
+            },
+            {
+              "end": 118,
+              "start": 114,
+              "tag": "江浙沪"
+            },
+            {
+              "end": 123,
+              "start": 119,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 128,
+              "start": 124,
+              "tag": "门槛姐"
+            },
+            {
+              "end": 132,
+              "start": 129,
+              "tag": "线下"
+            },
+            {
+              "end": 136,
+              "start": 133,
+              "tag": "包夜"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2118961024317767680",
+              "start": 3,
+              "username": "G1yka2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120112718208536795",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119871498966249688",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @G1yka2: 大家好 我是猫猫 大号被msk冻结 重新回归 因生活费不够因此来做门槛妹  我会用你们给我的钱买好吃的 \n入我门槛的宝宝我会好好对待你的🥹\n欢迎女宝来跟我互转互fo～\n #杭州 #jk #萝莉 ＃爸爸活 #江浙沪 ＃门槛妹 #门槛姐 #线下 #包夜 #女…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119871489793269760",
+            "3_2119871489797431297",
+            "3_2119871489810092032",
+            "3_2119871489805836288"
+          ]
+        },
+        "author_id": "2118961024317767680",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Jungkook (정국) - member of BTS",
+              "id": "895369861504749568",
+              "name": "Jungkook"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Jungkook (정국) - member of BTS",
+              "id": "895369861504749568",
+              "name": "Jungkook"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "K-Pop",
+              "id": "888105153038958593",
+              "name": "K-pop"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Jungkook (정국) - member of BTS",
+              "id": "895369861504749568",
+              "name": "Jungkook"
+            }
+          }
+        ],
+        "conversation_id": "2119871498966249688",
+        "created_at": "2026-11-09T19:15:25.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T20:15:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119871498966249688"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 88,
+              "start": 85,
+              "tag": "杭州"
+            },
+            {
+              "end": 92,
+              "start": 89,
+              "tag": "jk"
+            },
+            {
+              "end": 96,
+              "start": 93,
+              "tag": "萝莉"
+            },
+            {
+              "end": 101,
+              "start": 97,
+              "tag": "爸爸活"
+            },
+            {
+              "end": 106,
+              "start": 102,
+              "tag": "江浙沪"
+            },
+            {
+              "end": 111,
+              "start": 107,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 116,
+              "start": 112,
+              "tag": "门槛姐"
+            },
+            {
+              "end": 120,
+              "start": 117,
+              "tag": "线下"
+            },
+            {
+              "end": 124,
+              "start": 121,
+              "tag": "包夜"
+            },
+            {
+              "end": 128,
+              "start": 125,
+              "tag": "女大"
+            },
+            {
+              "end": 132,
+              "start": 129,
+              "tag": "女高"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SYikJXw0kH",
+              "end": 156,
+              "expanded_url": "https://x.com/G1yka2/status/2119871498966249688/photo/1",
+              "media_key": "3_2119871489793269760",
+              "start": 133,
+              "url": "https://t.co/SYikJXw0kH"
+            },
+            {
+              "display_url": "pic.x.com/SYikJXw0kH",
+              "end": 156,
+              "expanded_url": "https://x.com/G1yka2/status/2119871498966249688/photo/1",
+              "media_key": "3_2119871489797431297",
+              "start": 133,
+              "url": "https://t.co/SYikJXw0kH"
+            },
+            {
+              "display_url": "pic.x.com/SYikJXw0kH",
+              "end": 156,
+              "expanded_url": "https://x.com/G1yka2/status/2119871498966249688/photo/1",
+              "media_key": "3_2119871489810092032",
+              "start": 133,
+              "url": "https://t.co/SYikJXw0kH"
+            },
+            {
+              "display_url": "pic.x.com/SYikJXw0kH",
+              "end": 156,
+              "expanded_url": "https://x.com/G1yka2/status/2119871498966249688/photo/1",
+              "media_key": "3_2119871489805836288",
+              "start": 133,
+              "url": "https://t.co/SYikJXw0kH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119871498966249688",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119871489793269760"
+          },
+          {
+            "media_key": "3_2119871489797431297"
+          },
+          {
+            "media_key": "3_2119871489810092032"
+          },
+          {
+            "media_key": "3_2119871489805836288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 193,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "大家好 我是猫猫 大号被msk冻结 重新回归 因生活费不够因此来做门槛妹  我会用你们给我的钱买好吃的 \n入我门槛的宝宝我会好好对待你的🥹\n欢迎女宝来跟我互转互fo～\n #杭州 #jk #萝莉 ＃爸爸活 #江浙沪 ＃门槛妹 #门槛姐 #线下 #包夜 #女大 #女高 https://t.co/SYikJXw0kH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2120112718208536795",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2457,
+          "following_count": 1082,
+          "like_count": 4190,
+          "listed_count": 1,
+          "media_count": 504,
+          "tweet_count": 2293
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-07T06:59:56.000Z",
+        "description": "坐标杭州 非常萌的一个小女孩 收到门槛会非常开心😋 全国可✈️ 只回门槛谢谢喵～",
+        "id": "2118961024317767680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120111892626571662",
+        "name": "🐱",
+        "pinned_tweet_id": "2119871498966249688",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118961024317767680/1794035102",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118962644757721088/9OkIp75O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17,
+          "following_count": 10,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 7
+        },
+        "url": "",
+        "username": "G1yka2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

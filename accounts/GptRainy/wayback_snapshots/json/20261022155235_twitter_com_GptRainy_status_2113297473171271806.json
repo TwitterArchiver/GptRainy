@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2113297473171271806",
+    "created_at": "2026-10-22T15:52:35.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T16:52:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113297473171271806"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/EvansRichter/s…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/EvansRichter/status/2112906883757650343",
+          "start": 5,
+          "url": "https://t.co/dsCMhtRzAm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113297473171271806",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112906883757650343",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "何意味？ https://t.co/dsCMhtRzAm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2113297473171271806",
+        "created_at": "2026-10-22T15:52:35.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:52:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113297473171271806"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/EvansRichter/s…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/EvansRichter/status/2112906883757650343",
+              "start": 5,
+              "url": "https://t.co/dsCMhtRzAm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113297473171271806",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112906883757650343",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "何意味？ https://t.co/dsCMhtRzAm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083858416402079745",
+        "conversation_id": "2112841279856087280",
+        "created_at": "2026-10-21T14:00:31.000Z",
+        "display_text_range": [
+          14,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T15:00:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112906883757650343"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "906829343480938496",
+              "start": 0,
+              "username": "Nevernessian"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/GEneX4everY/st…",
+              "end": 37,
+              "expanded_url": "https://x.com/GEneX4everY/status/2112828737922195792",
+              "start": 14,
+              "url": "https://t.co/PC3ANHiwbl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112906883757650343",
+        "in_reply_to_user_id": "2083858416402079745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "x.com/GEneX4everY/st…",
+                "end": 23,
+                "expanded_url": "https://x.com/GEneX4everY/status/2112828737922195792",
+                "start": 0,
+                "url": "https://t.co/lwp5WcvWgU"
+              }
+            ]
+          },
+          "text": "https://t.co/lwp5WcvWgU\n我就拿这个事情举例子。\n这件事有两个意义：\n1.你能不能做成事，看的是你能付出多少，决心多少。所谓“假装硬气”那当然是没用的，但你要是真硬气，真有决心，那显然不一样。\n2.要求正在承受巨大痛苦的人去“组织，计划，思考”，这种苛求可以说是一种残忍和恶毒，你看这个孕妇，以她当时的条件，她有理性思考的能力吗？而“性别认知障碍者”（我姑且用这个词）同样每天都在承受各种各样的痛苦。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1104,
+          "like_count": 1,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112828737922195792",
+            "type": "quoted"
+          },
+          {
+            "id": "2112904866943443157",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nevernessian https://t.co/PC3ANHiwbl\n我就拿这个事情举例子。\n这件事有两个意义：\n1.你能不能做成事，看的是你能付出多少，决心多少。所谓“假装硬气”那当然是没用的，但你要是真硬气，真有决心，那显然不一样。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2113297473171271806",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1846,
+          "following_count": 952,
+          "like_count": 3397,
+          "listed_count": 0,
+          "media_count": 426,
+          "tweet_count": 1816
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T10:13:53.000Z",
+        "description": "男 \n自由意志共产主义\n马克思主义\nLGBTQ+全友好\n🇵🇸🕊️\n07\nENFP\n欢迎互fo，互fo欢迎扩列",
+        "id": "2083858416402079745",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113297108518453413",
+        "name": "穿靴子的猫",
+        "pinned_tweet_id": "2101715146641211874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083858416402079745/1785666289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098376155514724352/Dmxindkp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 461,
+          "following_count": 1063,
+          "like_count": 17252,
+          "listed_count": 0,
+          "media_count": 143,
+          "tweet_count": 4295
+        },
+        "url": "",
+        "username": "EvansRichter",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

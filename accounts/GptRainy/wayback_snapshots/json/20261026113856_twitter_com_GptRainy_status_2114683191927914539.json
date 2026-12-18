@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2114683191927914539",
+    "created_at": "2026-10-26T11:38:56.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T12:38:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114683191927914539"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2091916146199105536",
+          "start": 3,
+          "username": "Leninbeliever"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114683191927914539",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114663462869864665",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Leninbeliever: 😅这下知道所谓的“女人对政治军事历史不感兴趣”这种傻逼言论是怎么来的了…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2114683191927914539",
+        "created_at": "2026-10-26T11:38:56.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T12:38:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114683191927914539"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2091916146199105536",
+              "start": 3,
+              "username": "Leninbeliever"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114683191927914539",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114663462869864665",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Leninbeliever: 😅这下知道所谓的“女人对政治军事历史不感兴趣”这种傻逼言论是怎么来的了…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2091916146199105536",
+        "conversation_id": "2114663462869864665",
+        "created_at": "2026-10-26T10:20:32.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T11:20:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114663462869864665"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/DanielSprarc/s…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/DanielSprarc/status/2114355071735804189",
+              "start": 36,
+              "url": "https://t.co/zYjzQiw9Pc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114663462869864665",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "😅这下知道所谓的“女人对政治军事历史不感兴趣”这种傻逼言论是怎么来的了\n\n社会规训让女孩小时候接触的玩具是可爱的洋娃娃，男孩接触的是军事武器和机械模型，唯物主义告诉你人的认识会受到外部条件和客观实践经历的影响和限制，那你怎么能要求那些从小抱着粉色洋娃娃的女孩长大后就凭空产生对军事政治的兴趣？ \n是你们自己先入为主觉得女人不可能对兵戈刀枪感兴趣所以不给小女孩们买机器人尝试一下，不给她们从小培养对军事的兴趣，等她们长大了又怪她们对这些不感兴趣，真的是😅\n\n而且史同女不是一抓一大把吗？推特上都有一大堆搞中表的呢"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 419,
+          "like_count": 20,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114355071735804189",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "😅这下知道所谓的“女人对政治军事历史不感兴趣”这种傻逼言论是怎么来的了 https://t.co/zYjzQiw9Pc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2114683191927914539",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2076,
+          "following_count": 982,
+          "like_count": 3572,
+          "listed_count": 0,
+          "media_count": 441,
+          "tweet_count": 1908
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-24T15:53:50.000Z",
+        "description": "中国深圳女高中生/高二/列宁梦女/列宁狂热爱好者/马克思主义—女性主义/LGBTQ友好/支持各民族种族平等\n只支持文明交流，朝我骂脏话的我会骂完你之后立马拉黑\n厌女者，顺直，民粹和狗坐一桌",
+        "id": "2091916146199105536",
+        "is_identity_verified": false,
+        "location": "列宁的床上",
+        "most_recent_tweet_id": "2114680943311266139",
+        "name": "伯恩施坦谈治国理政",
+        "pinned_tweet_id": "2111201995973603706",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091916146199105536/1788718129",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098861687982227456/7BuLpXoh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1045,
+          "following_count": 40,
+          "like_count": 1537,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 1082
+        },
+        "url": "",
+        "username": "Leninbeliever",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

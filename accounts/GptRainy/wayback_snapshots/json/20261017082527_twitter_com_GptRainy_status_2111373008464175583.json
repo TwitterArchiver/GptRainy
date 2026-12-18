@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2111373008464175583",
+    "created_at": "2026-10-17T08:25:27.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T09:25:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111373008464175583"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Fellow_Ashley/…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/Fellow_Ashley/status/2111334520234316285",
+          "start": 17,
+          "url": "https://t.co/S88p1QaUWf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111373008464175583",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111334520234316285",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "世界上最正常的社民人belike https://t.co/S88p1QaUWf"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2111373008464175583",
+        "created_at": "2026-10-17T08:25:27.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T09:25:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111373008464175583"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Fellow_Ashley/…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/Fellow_Ashley/status/2111334520234316285",
+              "start": 17,
+              "url": "https://t.co/S88p1QaUWf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111373008464175583",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111334520234316285",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "世界上最正常的社民人belike https://t.co/S88p1QaUWf"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2045017079665844224",
+        "conversation_id": "2111334520234316285",
+        "created_at": "2026-10-17T05:52:30.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T06:52:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111334520234316285"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111334520234316285",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 318,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "虽然我支持AFD、支持共和党、玩屠同吧、开盒药娘、觉得性别焦虑是一种需要矫正的疾病、号召右翼看黄不要给左➗留口实，但我依然是社民呀~🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2111373008464175583",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2109512586853232646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1768,
+          "following_count": 909,
+          "like_count": 3207,
+          "listed_count": 0,
+          "media_count": 413,
+          "tweet_count": 1714
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-17T06:04:26.000Z",
+        "description": "萨文科夫梦女，纯正的革命投机家，啃继承制的尼格霍德，变异的社会自由主义者，旧政学系支持者，泛蓝然pro绿党太阳花，Grüne选民，饥肠辘辘的无产阶级",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ashlilith.straw.page",
+                "end": 23,
+                "expanded_url": "https://ashlilith.straw.page",
+                "start": 0,
+                "url": "https://t.co/rNpvyYYsBP"
+              }
+            ]
+          }
+        },
+        "id": "2045017079665844224",
+        "is_identity_verified": false,
+        "location": "Gensokyo",
+        "most_recent_tweet_id": "2111337367399235709",
+        "name": "于连•索雷尔",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045017079665844224/1785952910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099177701886373888/ZiQtcYiT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 521,
+          "following_count": 787,
+          "like_count": 18544,
+          "listed_count": 3,
+          "media_count": 278,
+          "tweet_count": 5860
+        },
+        "url": "https://t.co/rNpvyYYsBP",
+        "username": "Fellow_Ashley",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

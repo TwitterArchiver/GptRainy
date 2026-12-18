@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2118985556776689951",
+    "created_at": "2026-11-07T08:35:00.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T09:35:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118985556776689951"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/doggyi_2026/st…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/doggyi_2026/status/2118750462522298690",
+          "start": 25,
+          "url": "https://t.co/0r4xczVRRk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118985556776689951",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118750462522298690",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "然后，私信也会消失，一切存在过的都会被抹除……😌 https://t.co/0r4xczVRRk"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2118985556776689951",
+        "created_at": "2026-11-07T08:35:00.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T09:35:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118985556776689951"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/doggyi_2026/st…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/doggyi_2026/status/2118750462522298690",
+              "start": 25,
+              "url": "https://t.co/0r4xczVRRk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118985556776689951",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118750462522298690",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "然后，私信也会消失，一切存在过的都会被抹除……😌 https://t.co/0r4xczVRRk"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079190862861312000",
+        "conversation_id": "2118750462522298690",
+        "created_at": "2026-11-06T17:00:49.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T18:00:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118750462522298690"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118750462522298690",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 35662,
+          "like_count": 690,
+          "quote_count": 17,
+          "reply_count": 35,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "在推特，一个人一旦销号，就再也点不进他的个人主页，也找不到他发的任何一句话，就好像这个人从来没有存在过。但如果你和他发过私信，你们的对话框和历史记录却会被保留，并且仍然可以继续发，不会有任何系统提示阻止你。只不过发出去的话永远是已发送，再也不会被已读了。这个人永远不会再出现了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2118985556776689951",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2390,
+          "following_count": 1049,
+          "like_count": 4062,
+          "listed_count": 0,
+          "media_count": 497,
+          "tweet_count": 2218
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-20T13:07:10.000Z",
+        "description": "有主有男友/欢迎交友，但不保证回应质量/礼貌用语，平等沟通，发私信时请不要把我当成小动物/不看裸照，不发任何照片",
+        "id": "2079190862861312000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118920965346275519",
+        "name": "⪩. .⪨",
+        "pinned_tweet_id": "2117859323434910206",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079190862861312000/1786885073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088869860822380544/hLL8dB29_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 59,
+          "like_count": 84,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 1204
+        },
+        "url": "",
+        "username": "doggyi_2026",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

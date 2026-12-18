@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2121853351445028934",
+    "created_at": "2026-11-16T00:15:30.000Z",
+    "display_text_range": [
+      24,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T01:15:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122121346977280182"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "54608439",
+          "start": 0,
+          "username": "AngieNixon"
+        },
+        {
+          "end": 23,
+          "id": "1293199744332959750",
+          "start": 12,
+          "username": "TYRISPRINT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122121346977280182",
+    "in_reply_to_user_id": "54608439",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122074377806045576",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AngieNixon @TYRISPRINT i wish angie like me🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2121853351445028934",
+        "created_at": "2026-11-16T00:15:30.000Z",
+        "display_text_range": [
+          24,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T01:15:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122121346977280182"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "54608439",
+              "start": 0,
+              "username": "AngieNixon"
+            },
+            {
+              "end": 23,
+              "id": "1293199744332959750",
+              "start": 12,
+              "username": "TYRISPRINT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122121346977280182",
+        "in_reply_to_user_id": "54608439",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122074377806045576",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AngieNixon @TYRISPRINT i wish angie like me🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "54608439",
+        "conversation_id": "2121853351445028934",
+        "created_at": "2026-11-15T21:08:52.000Z",
+        "display_text_range": [
+          12,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T22:08:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122074377806045576"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1293199744332959750",
+              "start": 0,
+              "username": "TYRISPRINT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122074377806045576",
+        "in_reply_to_user_id": "1293199744332959750",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2626,
+          "like_count": 50,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121853351445028934",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TYRISPRINT Ring the Alarm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2122121346977280182",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2516,
+          "following_count": 1108,
+          "like_count": 4422,
+          "listed_count": 2,
+          "media_count": 518,
+          "tweet_count": 2409
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-07-07T17:04:57.000Z",
+        "description": "Mom. Organizer. Fighting for a Florida we can all afford. ☀️ \nChange can’t wait.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angienixon.com",
+                "end": 23,
+                "expanded_url": "https://angienixon.com",
+                "start": 0,
+                "url": "https://t.co/GNmEV0dEma"
+              }
+            ]
+          }
+        },
+        "id": "54608439",
+        "is_identity_verified": true,
+        "location": "Jacksonville, FL",
+        "most_recent_tweet_id": "2122074377806045576",
+        "name": "Angie Nixon",
+        "pinned_tweet_id": "2117809547158929421",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/54608439/1782952101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060701729088585728/HeHWnPaE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 95252,
+          "following_count": 1061,
+          "like_count": 2198,
+          "listed_count": 491,
+          "media_count": 2627,
+          "tweet_count": 14427
+        },
+        "url": "https://t.co/GNmEV0dEma",
+        "username": "AngieNixon",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-11T14:57:12.000Z",
+        "description": "the main him. 23 ♈︎ 📧: tyrisprint@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/tyrisprint",
+                "end": 23,
+                "expanded_url": "http://instagram.com/tyrisprint",
+                "start": 0,
+                "url": "https://t.co/B1f6ljqB28"
+              }
+            ]
+          }
+        },
+        "id": "1293199744332959750",
+        "is_identity_verified": false,
+        "location": "#LouskiWay 4.26🕊️",
+        "most_recent_tweet_id": "2122094668024537467",
+        "name": "tyris ✰",
+        "pinned_tweet_id": "1645249793021599744",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1293199744332959750/1749248327",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091593090997866496/hyCStxty_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89960,
+          "following_count": 3729,
+          "like_count": 95178,
+          "listed_count": 101,
+          "media_count": 8368,
+          "tweet_count": 44895
+        },
+        "url": "https://t.co/B1f6ljqB28",
+        "username": "TYRISPRINT",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

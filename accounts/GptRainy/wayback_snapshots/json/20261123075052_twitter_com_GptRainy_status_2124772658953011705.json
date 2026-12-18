@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2124772658953011705",
+    "created_at": "2026-11-23T07:50:52.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T08:50:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124772658953011705"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1869440990970556416",
+          "start": 3,
+          "username": "SnowfairySerina"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124772658953011705",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124745666404491411",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SnowfairySerina: 我会英文和日文 这俩主要是日常沟通 英文有一定商务水平 我做过客户服务两年 也熟悉各种接客对应 我运营过十年线上社区 为什么没人给我一份远程工作 我只需要$1500就能解决一切问题 否则我会死在这里 我知道卖明信片和写小说不是长久之计…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2124772658953011705",
+        "created_at": "2026-11-23T07:50:52.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T08:50:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124772658953011705"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1869440990970556416",
+              "start": 3,
+              "username": "SnowfairySerina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124772658953011705",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124745666404491411",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SnowfairySerina: 我会英文和日文 这俩主要是日常沟通 英文有一定商务水平 我做过客户服务两年 也熟悉各种接客对应 我运营过十年线上社区 为什么没人给我一份远程工作 我只需要$1500就能解决一切问题 否则我会死在这里 我知道卖明信片和写小说不是长久之计…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1869440990970556416",
+        "conversation_id": "2124745666404491411",
+        "created_at": "2026-11-23T06:03:37.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:03:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124745666404491411"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SnowfairySerin…",
+              "end": 171,
+              "expanded_url": "https://twitter.com/SnowfairySerina/status/2124738497118343360",
+              "start": 148,
+              "url": "https://t.co/hOW1dckyXk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124745666404491411",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 442,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124738497118343360",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我会英文和日文 这俩主要是日常沟通 英文有一定商务水平 我做过客户服务两年 也熟悉各种接客对应 我运营过十年线上社区 为什么没人给我一份远程工作 我只需要$1500就能解决一切问题 否则我会死在这里 我知道卖明信片和写小说不是长久之计 谁来看我一眼 给我一个工作机会 能不能求你们看大V也看看我 https://t.co/hOW1dckyXk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 144,
+                "start": 133,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2124772658953011705",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2640,
+          "following_count": 1184,
+          "like_count": 4844,
+          "listed_count": 3,
+          "media_count": 540,
+          "tweet_count": 2606
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-18T17:54:48.000Z",
+        "description": "请给我一份$1000-1500的远程工作 我不想乞讨 谢谢",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sites.google.com/view/snowfairy…",
+                "end": 23,
+                "expanded_url": "https://sites.google.com/view/snowfairygiftshop1026/",
+                "start": 0,
+                "url": "https://t.co/0pMrgaWnai"
+              }
+            ]
+          }
+        },
+        "id": "1869440990970556416",
+        "is_identity_verified": false,
+        "location": "珠宝盒星系 千载云屏“我想回星空去”",
+        "most_recent_tweet_id": "2124769424523628862",
+        "name": "永不炒作 永不乞讨 永不屈服",
+        "pinned_tweet_id": "2124745666404491411",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1869440990970556416/1789746510",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124541639498620928/qIrhwufh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1334,
+          "following_count": 1344,
+          "like_count": 5231,
+          "listed_count": 6,
+          "media_count": 994,
+          "tweet_count": 7712
+        },
+        "url": "https://t.co/0pMrgaWnai",
+        "username": "SnowfairySerina",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

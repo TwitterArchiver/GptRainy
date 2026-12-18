@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2122643805161865460",
+    "created_at": "2026-11-17T10:51:34.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T11:51:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122643805161865460"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/gsjzyyy/status…",
+          "end": 91,
+          "expanded_url": "https://twitter.com/gsjzyyy/status/2120342827079229669",
+          "start": 68,
+          "url": "https://t.co/1odTwsoGFN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122643805161865460",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120342827079229669",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "transparent：跨性别家长\ntransplant：跨性别植物\ntranscript：跨性别脚本\ntranslate：跨性别晚了 https://t.co/1odTwsoGFN"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2122643805161865460",
+        "created_at": "2026-11-17T10:51:34.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T11:51:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122643805161865460"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gsjzyyy/status…",
+              "end": 91,
+              "expanded_url": "https://twitter.com/gsjzyyy/status/2120342827079229669",
+              "start": 68,
+              "url": "https://t.co/1odTwsoGFN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122643805161865460",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120342827079229669",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "transparent：跨性别家长\ntransplant：跨性别植物\ntranscript：跨性别脚本\ntranslate：跨性别晚了 https://t.co/1odTwsoGFN"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1366512947015520259",
+        "conversation_id": "2120342827079229669",
+        "created_at": "2026-11-11T02:28:18.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T03:28:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120342827079229669"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120342827079229669",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 731,
+          "like_count": 20,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "homeless 家庭女同 \nhelpless帮助女同\ncountless计算女同\nendless结束女同\nhopeless希望女同\ncareless细心女同\nLess is more 女同是多的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2122643805161865460",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2556,
+          "following_count": 1136,
+          "like_count": 4519,
+          "listed_count": 3,
+          "media_count": 524,
+          "tweet_count": 2460
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-01T22:17:43.000Z",
+        "description": "我们将吟唱着古老诗句，持续那场终将到来的游行。@dirty_luve",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 23,
+                "username": "dirty_luve"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "goresee.com/w/aCB6wp6TYaMy…",
+                "end": 23,
+                "expanded_url": "https://goresee.com/w/aCB6wp6TYaMyPNc1zG7MRN",
+                "start": 0,
+                "url": "https://t.co/w5WnMfQnea"
+              }
+            ]
+          }
+        },
+        "id": "1366512947015520259",
+        "is_identity_verified": false,
+        "location": "距离您的位置50米",
+        "most_recent_tweet_id": "2122614969506431046",
+        "name": "❄焚蒿🍺【胧月🌙雪华斩🧊】🤧",
+        "pinned_tweet_id": "1905459125469020289",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1366512947015520259/1728116815",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117524615283331073/kL-j4I40_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1857,
+          "following_count": 1612,
+          "like_count": 128023,
+          "listed_count": 9,
+          "media_count": 2246,
+          "tweet_count": 29962
+        },
+        "url": "https://t.co/w5WnMfQnea",
+        "username": "gsjzyyy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

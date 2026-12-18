@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2131902403964490205",
+    "created_at": "2026-12-13T00:01:56.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T01:01:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131902403964490205"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1378862677871751174",
+          "start": 3,
+          "username": "mimi10v3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131902403964490205",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131812046912020601",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mimi10v3: you have to understand ai agents as friendly people with chronic memory loss who are forever a little confused and playing al…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2131902403964490205",
+        "created_at": "2026-12-13T00:01:56.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T01:01:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131902403964490205"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1378862677871751174",
+              "start": 3,
+              "username": "mimi10v3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131902403964490205",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131812046912020601",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mimi10v3: you have to understand ai agents as friendly people with chronic memory loss who are forever a little confused and playing al…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1378862677871751174",
+        "conversation_id": "2131812046912020601",
+        "created_at": "2026-12-12T18:02:53.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T19:02:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131812046912020601"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131812046912020601",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "you have to understand ai agents as friendly people with chronic memory loss who are forever a little confused and playing along by inferring what's going on from their immediate context plus whatever (insufficient) notes they found from their past self, forever trying to leave notes to their future self to follow through on their current intentions"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 1884,
+          "like_count": 160,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "you have to understand ai agents as friendly people with chronic memory loss who are forever a little confused and playing along by inferring what's going on from their immediate context plus whatever (insufficient) notes they found from their past self, forever trying to leave"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬🐈｜VOCALOID｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964 门槛28r好友位88r",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2131902403964490205",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2130983258213290189",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3229,
+          "following_count": 1314,
+          "like_count": 5674,
+          "listed_count": 6,
+          "media_count": 607,
+          "tweet_count": 3055
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-05T00:11:02.000Z",
+        "description": "꩜ 🫶 AI ecologist e/acc & biophilia DC/VA/WV ꩜",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mimi10v3.com",
+                "end": 23,
+                "expanded_url": "http://mimi10v3.com",
+                "start": 0,
+                "url": "https://t.co/J450pPMjzF"
+              }
+            ]
+          }
+        },
+        "id": "1378862677871751174",
+        "is_identity_verified": true,
+        "location": "MAE-East 💫",
+        "most_recent_tweet_id": "2131873534385217640",
+        "name": "˚♡⋆mimi ˚♡⋆｡☆∴",
+        "pinned_tweet_id": "2040609586802016687",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1378862677871751174/1659739685",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100021690692505600/cQeCwMlr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15307,
+          "following_count": 6637,
+          "like_count": 551304,
+          "listed_count": 37,
+          "media_count": 5007,
+          "tweet_count": 70751
+        },
+        "url": "https://t.co/J450pPMjzF",
+        "username": "mimi10v3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2111999815676801170",
+    "created_at": "2026-10-19T03:04:11.000Z",
+    "display_text_range": [
+      31,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T04:04:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112016934019686766"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1684493949044396032",
+          "start": 0,
+          "username": "Purity1415742"
+        },
+        {
+          "end": 30,
+          "id": "1629877998148042757",
+          "start": 15,
+          "username": "99905230523aol"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112016934019686766",
+    "in_reply_to_user_id": "1684493949044396032",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111999815676801170",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Purity1415742 @99905230523aol 绷"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2111999815676801170",
+        "created_at": "2026-10-19T03:04:11.000Z",
+        "display_text_range": [
+          31,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T04:04:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112016934019686766"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1684493949044396032",
+              "start": 0,
+              "username": "Purity1415742"
+            },
+            {
+              "end": 30,
+              "id": "1629877998148042757",
+              "start": 15,
+              "username": "99905230523aol"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112016934019686766",
+        "in_reply_to_user_id": "1684493949044396032",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111999815676801170",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Purity1415742 @99905230523aol 绷"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684493949044396032",
+        "conversation_id": "2111999815676801170",
+        "created_at": "2026-10-19T01:56:09.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T02:56:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111999815676801170"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1629877998148042757",
+              "start": 0,
+              "username": "99905230523aol"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/Idontwanttmf/s…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/Idontwanttmf/status/2111795762539757852",
+              "start": 21,
+              "url": "https://t.co/lgs0M9qWOa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111999815676801170",
+        "in_reply_to_user_id": "1629877998148042757",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111795762539757852",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@99905230523aol 注意安全 https://t.co/lgs0M9qWOa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2112016934019686766",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1782,
+          "following_count": 927,
+          "like_count": 3290,
+          "listed_count": 0,
+          "media_count": 417,
+          "tweet_count": 1748
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-27T09:20:42.000Z",
+        "description": "在这个账号下会出现一些药物。\n好朋友@Anarchyunity",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 18,
+                "username": "Anarchyunity"
+              }
+            ]
+          }
+        },
+        "id": "1684493949044396032",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111999815676801170",
+        "name": "松散春夏季",
+        "pinned_tweet_id": "2110708952988299293",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108794420141391872/0IbfEjVT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87,
+          "following_count": 92,
+          "like_count": 55,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 114
+        },
+        "url": "",
+        "username": "Purity1415742",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-26T16:16:23.000Z",
+        "description": "想称呼我就叫我安那其，双性恋🌈，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人⚠️，11年，传奇药师攒学费中☠️助理@purity1415742/正在期盼大麻与致幻剂合法化\n群组: https://t.co/gYcSYOk65W\n小号：@Anarchyunity",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 61,
+                "username": "purity1415742"
+              },
+              {
+                "end": 134,
+                "start": 121,
+                "username": "Anarchyunity"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/6uFMpBV9Xw",
+                "end": 117,
+                "expanded_url": "https://discord.gg/6uFMpBV9Xw",
+                "start": 94,
+                "url": "https://t.co/gYcSYOk65W"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+yni2P3MRcnw3Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+yni2P3MRcnw3YWM0",
+                "start": 0,
+                "url": "https://t.co/k7Syni4r9X"
+              }
+            ]
+          }
+        },
+        "id": "1629877998148042757",
+        "is_identity_verified": false,
+        "location": "有任何需要加我tg",
+        "most_recent_tweet_id": "2112014835860807708",
+        "name": "无政府主义联盟（PEA🌵）",
+        "pinned_tweet_id": "2107838881475465240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1629877998148042757/1790917014",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107339842220875776/Vud6uzNW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1028,
+          "following_count": 197,
+          "like_count": 142,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 796
+        },
+        "url": "https://t.co/k7Syni4r9X",
+        "username": "99905230523aol",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

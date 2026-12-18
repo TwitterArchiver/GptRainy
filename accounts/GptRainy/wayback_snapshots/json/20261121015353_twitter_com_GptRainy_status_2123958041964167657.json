@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2123835735744946283",
+    "created_at": "2026-11-21T01:53:53.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T02:53:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123958041964167657"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2320028310",
+          "start": 0,
+          "username": "AlexSuperabc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123958041964167657",
+    "in_reply_to_user_id": "2320028310",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123835735744946283",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AlexSuperabc 老师可以互关吗……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2123835735744946283",
+        "created_at": "2026-11-21T01:53:53.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T02:53:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123958041964167657"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2320028310",
+              "start": 0,
+              "username": "AlexSuperabc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123958041964167657",
+        "in_reply_to_user_id": "2320028310",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123835735744946283",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AlexSuperabc 老师可以互关吗……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2320028310",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "California",
+              "id": "856860158428798977",
+              "name": "California"
+            }
+          }
+        ],
+        "conversation_id": "2123835735744946283",
+        "created_at": "2026-11-20T17:47:53.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T18:47:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123835735744946283"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/XavierBecerra/…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/XavierBecerra/status/2123831902297821197",
+              "start": 28,
+              "url": "https://t.co/nYX6hgIIUK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123835735744946283",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 399,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123831902297821197",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "西海岸 包容之光\n\n（以防万一说一声这是加州新任州长） https://t.co/nYX6hgIIUK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2123958041964167657",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2626,
+          "following_count": 1183,
+          "like_count": 4728,
+          "listed_count": 3,
+          "media_count": 534,
+          "tweet_count": 2546
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-01-31T01:45:36.000Z",
+        "description": "大龄mtf，旧金山湾区 码农 装机狗\nPrev. SWE @Google\n不键政 不涉黄 \n永不（划掉） 已经翻车\n人比较腼腆，不私信别人，但是欢迎私信我",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 29,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ale12321876",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ale12321876",
+                "start": 0,
+                "url": "https://t.co/W0F9lcnVoY"
+              }
+            ]
+          }
+        },
+        "id": "2320028310",
+        "is_identity_verified": false,
+        "location": "California 匿名提问👉",
+        "most_recent_tweet_id": "2123948463922770232",
+        "name": "Ale 流连 🏳️‍⚧️🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104774259285626880/HoCysST2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 628,
+          "following_count": 304,
+          "like_count": 524,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 761
+        },
+        "url": "https://t.co/W0F9lcnVoY",
+        "username": "AlexSuperabc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

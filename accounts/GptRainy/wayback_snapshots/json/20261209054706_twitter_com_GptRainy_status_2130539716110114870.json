@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2130539716110114870",
+    "created_at": "2026-12-09T05:47:06.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T06:47:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130539716110114870"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 13,
+          "start": 0,
+          "tag": "时与势都站在性别研究一边"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/amber_medusozo…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/amber_medusozoa/status/2130003825960665093",
+          "start": 14,
+          "url": "https://t.co/W9BeZkZhJf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130539716110114870",
+    "lang": "qht",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130003825960665093",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "#时与势都站在性别研究一边 https://t.co/W9BeZkZhJf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2130003821958983680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9LMNoW8AA8-lm.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2130539716110114870",
+        "created_at": "2026-12-09T05:47:06.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T06:47:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130539716110114870"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 0,
+              "tag": "时与势都站在性别研究一边"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/amber_medusozoa/status/2130003825960665093",
+              "start": 14,
+              "url": "https://t.co/W9BeZkZhJf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130539716110114870",
+        "lang": "qht",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130003825960665093",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#时与势都站在性别研究一边 https://t.co/W9BeZkZhJf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130003821958983680"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "conversation_id": "2130003825960665093",
+        "created_at": "2026-12-07T18:17:40.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T19:17:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130003825960665093"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mxTD6Mozzg",
+              "end": 26,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2130003825960665093/photo/1",
+              "media_key": "3_2130003821958983680",
+              "start": 3,
+              "url": "https://t.co/mxTD6Mozzg"
+            },
+            {
+              "display_url": "x.com/nakushinatamon…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/nakushinatamono/status/2129952871496192140",
+              "start": 27,
+              "url": "https://t.co/WBBJz6QMed"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130003825960665093",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130003821958983680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 12655,
+          "like_count": 273,
+          "quote_count": 5,
+          "reply_count": 22,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129952871496192140",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "来了 https://t.co/mxTD6Mozzg https://t.co/WBBJz6QMed"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Jinan, Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  116.99722,
+                  36.66833
+                ],
+                "type": "Point"
+              },
+              "locality": "Jinan",
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · transgirl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦 | Bestie❤️ @Retepa8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 147,
+                "start": 136,
+                "username": "Retepa8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Jinan, 🇨🇳",
+        "most_recent_tweet_id": "2130539716110114870",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2129876612430938261",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3189,
+          "following_count": 1318,
+          "like_count": 5604,
+          "listed_count": 5,
+          "media_count": 592,
+          "tweet_count": 2987
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf @amber_toffee / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 24,
+                "start": 11,
+                "username": "amber_toffee"
+              },
+              {
+                "end": 42,
+                "start": 29,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 ᴛʀᴛ /🚪$50",
+        "most_recent_tweet_id": "2130533041143496852",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130003710143078400/ORh1OCdE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15025,
+          "following_count": 1660,
+          "like_count": 17608,
+          "listed_count": 31,
+          "media_count": 662,
+          "tweet_count": 10445
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

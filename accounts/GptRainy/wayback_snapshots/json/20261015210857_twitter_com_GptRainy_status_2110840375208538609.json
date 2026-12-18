@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2054196065172344832",
+    "conversation_id": "2110636064801259758",
+    "created_at": "2026-10-15T21:08:57.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T22:08:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110840375208538609"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2098823008022671360",
+          "start": 0,
+          "username": "DearDoll_Love"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110840375208538609",
+    "in_reply_to_user_id": "2098823008022671360",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110636064801259758",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DearDoll_Love 我真不行了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2110636058409115648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUp8T_-bIAAG6Ew.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2110636058681700352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUp8UA_acAATccZ.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2110636064801259758",
+        "created_at": "2026-10-15T21:08:57.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T22:08:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110840375208538609"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2098823008022671360",
+              "start": 0,
+              "username": "DearDoll_Love"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110840375208538609",
+        "in_reply_to_user_id": "2098823008022671360",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110636064801259758",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DearDoll_Love 我真不行了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110636058409115648",
+            "3_2110636058681700352"
+          ]
+        },
+        "author_id": "2098823008022671360",
+        "conversation_id": "2110636064801259758",
+        "created_at": "2026-10-15T07:37:06.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T08:37:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110636064801259758"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uTb8PSocXq",
+              "end": 82,
+              "expanded_url": "https://x.com/DearDoll_Love/status/2110636064801259758/photo/1",
+              "media_key": "3_2110636058409115648",
+              "start": 59,
+              "url": "https://t.co/uTb8PSocXq"
+            },
+            {
+              "display_url": "pic.x.com/uTb8PSocXq",
+              "end": 82,
+              "expanded_url": "https://x.com/DearDoll_Love/status/2110636064801259758/photo/1",
+              "media_key": "3_2110636058681700352",
+              "start": 59,
+              "url": "https://t.co/uTb8PSocXq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110636064801259758",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110636058409115648"
+          },
+          {
+            "media_key": "3_2110636058681700352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 89,
+          "impression_count": 145324,
+          "like_count": 1364,
+          "quote_count": 30,
+          "reply_count": 279,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "你妈的我要笑死了我草为什么调教还要发这个表情包啊我草啊啊啊啊啊啊我草笑死我了笑死我了我肚子好痛谁能救救我我的肚子好痛 https://t.co/uTb8PSocXq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2110840375208538609",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2109512586853232646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1757,
+          "following_count": 919,
+          "like_count": 3095,
+          "listed_count": 0,
+          "media_count": 412,
+          "tweet_count": 1678
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T17:16:59.000Z",
+        "description": "原来我们都如此可爱的存在着\n严格遵守X规则 我是真人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "FreeXOvO.t.me",
+                "end": 23,
+                "expanded_url": "http://FreeXOvO.t.me",
+                "start": 0,
+                "url": "https://t.co/zil6ucftLz"
+              }
+            ]
+          }
+        },
+        "id": "2098823008022671360",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2110800349397496154",
+        "name": "FreeX",
+        "pinned_tweet_id": "2108932950465339868",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098823008022671360/1791781029",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104886438827536384/ikqjGx29_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18800,
+          "following_count": 2,
+          "like_count": 839,
+          "listed_count": 11,
+          "media_count": 89,
+          "tweet_count": 390
+        },
+        "url": "https://t.co/zil6ucftLz",
+        "username": "DearDoll_Love",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

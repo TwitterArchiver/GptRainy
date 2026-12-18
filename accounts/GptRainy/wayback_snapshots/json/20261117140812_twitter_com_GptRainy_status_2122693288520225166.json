@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122693281205346305"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2122693288520225166",
+    "created_at": "2026-11-17T14:08:12.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T15:08:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122693288520225166"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fOEz19WUyW",
+          "end": 75,
+          "expanded_url": "https://x.com/GptRainy/status/2122693288520225166/photo/1",
+          "media_key": "3_2122693281205346305",
+          "start": 52,
+          "url": "https://t.co/fOEz19WUyW"
+        },
+        {
+          "display_url": "x.com/GptRainy/statu…",
+          "end": 99,
+          "expanded_url": "https://twitter.com/GptRainy/status/2122604749325533429",
+          "start": 76,
+          "url": "https://t.co/44f33Oxqpi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122693288520225166",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122693281205346305"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122604749325533429",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "22:06 效果变弱了，感受到了轻微的戒断反应😿，不过比snpt的居然好很多！snpt的真的是生不如死 https://t.co/fOEz19WUyW https://t.co/44f33Oxqpi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1074,
+        "media_key": "3_2122693281205346305",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVSSvFaYAEYDkk.jpg",
+        "width": 1078
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122693281205346305"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2122693288520225166",
+        "created_at": "2026-11-17T14:08:12.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:08:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122693288520225166"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fOEz19WUyW",
+              "end": 75,
+              "expanded_url": "https://x.com/GptRainy/status/2122693288520225166/photo/1",
+              "media_key": "3_2122693281205346305",
+              "start": 52,
+              "url": "https://t.co/fOEz19WUyW"
+            },
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 99,
+              "expanded_url": "https://twitter.com/GptRainy/status/2122604749325533429",
+              "start": 76,
+              "url": "https://t.co/44f33Oxqpi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122693288520225166",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122693281205346305"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122604749325533429",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "22:06 效果变弱了，感受到了轻微的戒断反应😿，不过比snpt的居然好很多！snpt的真的是生不如死 https://t.co/fOEz19WUyW https://t.co/44f33Oxqpi"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2054196065172344832",
+        "conversation_id": "2122604749325533429",
+        "created_at": "2026-11-17T08:16:22.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T09:16:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122604749325533429"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/GptRainy/statu…",
+              "end": 64,
+              "expanded_url": "https://twitter.com/GptRainy/status/2122582229524316502",
+              "start": 41,
+              "url": "https://t.co/caqlHSwX2Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122604749325533429",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 535,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122582229524316502",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "16:09 欣快感减弱了一些，目前感觉和和曲多多类似诶！我现在好健全！我爱阿片🥰 https://t.co/caqlHSwX2Z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · ASD · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜🚬｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2122693288520225166",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2118713088954540061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2563,
+          "following_count": 1142,
+          "like_count": 4526,
+          "listed_count": 3,
+          "media_count": 525,
+          "tweet_count": 2464
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,450 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114513430786785280",
+        "3_2114513436944072704",
+        "3_2114513444200206336"
+      ],
+      "media_source_tweet_id": [
+        "2114513448734445961",
+        "2114513448734445961",
+        "2114513448734445961"
+      ]
+    },
+    "author_id": "2054196065172344832",
+    "conversation_id": "2114534629025947900",
+    "created_at": "2026-10-26T01:48:36.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T02:48:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114534629025947900"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 34,
+          "start": 28,
+          "tag": "pkspe"
+        },
+        {
+          "end": 43,
+          "start": 35,
+          "tag": "pokespe"
+        },
+        {
+          "end": 66,
+          "start": 44,
+          "tag": "preciousmetalshipping"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1944591577642618880",
+          "start": 3,
+          "username": "kirose_19"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Pm6jOTTO46",
+          "end": 90,
+          "expanded_url": "https://x.com/kirose_19/status/2114513448734445961/photo/1",
+          "media_key": "3_2114513430786785280",
+          "start": 67,
+          "url": "https://t.co/Pm6jOTTO46"
+        },
+        {
+          "display_url": "pic.x.com/Pm6jOTTO46",
+          "end": 90,
+          "expanded_url": "https://x.com/kirose_19/status/2114513448734445961/photo/1",
+          "media_key": "3_2114513436944072704",
+          "start": 67,
+          "url": "https://t.co/Pm6jOTTO46"
+        },
+        {
+          "display_url": "pic.x.com/Pm6jOTTO46",
+          "end": 90,
+          "expanded_url": "https://x.com/kirose_19/status/2114513448734445961/photo/1",
+          "media_key": "3_2114513444200206336",
+          "start": 67,
+          "url": "https://t.co/Pm6jOTTO46"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114534629025947900",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2114513430786785280"
+      },
+      {
+        "media_key": "3_2114513436944072704"
+      },
+      {
+        "media_key": "3_2114513444200206336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114513448734445961",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kirose_19: É 13 CARALHO #pkspe #pokespe #preciousmetalshipping https://t.co/Pm6jOTTO46"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 636,
+        "media_key": "3_2114513430786785280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhCwxrWwAAiv6E.jpg",
+        "width": 599
+      },
+      {
+        "height": 1507,
+        "media_key": "3_2114513436944072704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhCxInXgAAkBW-.jpg",
+        "width": 1822
+      },
+      {
+        "height": 571,
+        "media_key": "3_2114513444200206336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhCxjpXUAAf7lO.jpg",
+        "width": 537
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114513430786785280",
+            "3_2114513436944072704",
+            "3_2114513444200206336"
+          ],
+          "media_source_tweet_id": [
+            "2114513448734445961",
+            "2114513448734445961",
+            "2114513448734445961"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2114534629025947900",
+        "created_at": "2026-10-26T01:48:36.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T02:48:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114534629025947900"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 28,
+              "tag": "pkspe"
+            },
+            {
+              "end": 43,
+              "start": 35,
+              "tag": "pokespe"
+            },
+            {
+              "end": 66,
+              "start": 44,
+              "tag": "preciousmetalshipping"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1944591577642618880",
+              "start": 3,
+              "username": "kirose_19"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Pm6jOTTO46",
+              "end": 90,
+              "expanded_url": "https://x.com/kirose_19/status/2114513448734445961/photo/1",
+              "media_key": "3_2114513430786785280",
+              "start": 67,
+              "url": "https://t.co/Pm6jOTTO46"
+            },
+            {
+              "display_url": "pic.x.com/Pm6jOTTO46",
+              "end": 90,
+              "expanded_url": "https://x.com/kirose_19/status/2114513448734445961/photo/1",
+              "media_key": "3_2114513436944072704",
+              "start": 67,
+              "url": "https://t.co/Pm6jOTTO46"
+            },
+            {
+              "display_url": "pic.x.com/Pm6jOTTO46",
+              "end": 90,
+              "expanded_url": "https://x.com/kirose_19/status/2114513448734445961/photo/1",
+              "media_key": "3_2114513444200206336",
+              "start": 67,
+              "url": "https://t.co/Pm6jOTTO46"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114534629025947900",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2114513430786785280"
+          },
+          {
+            "media_key": "3_2114513436944072704"
+          },
+          {
+            "media_key": "3_2114513444200206336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114513448734445961",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kirose_19: É 13 CARALHO #pkspe #pokespe #preciousmetalshipping https://t.co/Pm6jOTTO46"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114513430786785280",
+            "3_2114513436944072704",
+            "3_2114513444200206336"
+          ]
+        },
+        "author_id": "1944591577642618880",
+        "conversation_id": "2114513448734445961",
+        "created_at": "2026-10-26T00:24:26.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T01:24:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114513448734445961"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 19,
+              "start": 13,
+              "tag": "pkspe"
+            },
+            {
+              "end": 28,
+              "start": 20,
+              "tag": "pokespe"
+            },
+            {
+              "end": 51,
+              "start": 29,
+              "tag": "preciousmetalshipping"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Pm6jOTTO46",
+              "end": 75,
+              "expanded_url": "https://x.com/kirose_19/status/2114513448734445961/photo/1",
+              "media_key": "3_2114513430786785280",
+              "start": 52,
+              "url": "https://t.co/Pm6jOTTO46"
+            },
+            {
+              "display_url": "pic.x.com/Pm6jOTTO46",
+              "end": 75,
+              "expanded_url": "https://x.com/kirose_19/status/2114513448734445961/photo/1",
+              "media_key": "3_2114513436944072704",
+              "start": 52,
+              "url": "https://t.co/Pm6jOTTO46"
+            },
+            {
+              "display_url": "pic.x.com/Pm6jOTTO46",
+              "end": 75,
+              "expanded_url": "https://x.com/kirose_19/status/2114513448734445961/photo/1",
+              "media_key": "3_2114513444200206336",
+              "start": 52,
+              "url": "https://t.co/Pm6jOTTO46"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114513448734445961",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2114513430786785280"
+          },
+          {
+            "media_key": "3_2114513436944072704"
+          },
+          {
+            "media_key": "3_2114513444200206336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 55,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "É 13 CARALHO #pkspe #pokespe #preciousmetalshipping https://t.co/Pm6jOTTO46"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shandong Sheng, China",
+              "geo": {
+                "coordinates": [
+                  119.0,
+                  36.0
+                ],
+                "type": "Point"
+              },
+              "region": "Shandong Sheng"
+            }
+          ]
+        },
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2114534629025947900",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2111823947474096568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2065,
+          "following_count": 979,
+          "like_count": 3539,
+          "listed_count": 0,
+          "media_count": 440,
+          "tweet_count": 1895
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-14T02:56:01.000Z",
+        "description": "20 | 🇧🇷🇪🇸🏳️‍🌈 |Bichinha pós-estrururalista que desenha e faz mil coisas!| Amo Death Metal|  Megafone de PKSPE, Hellsing e Sepultura",
+        "id": "1944591577642618880",
+        "is_identity_verified": false,
+        "location": "Artes Visuais 4/8 UFPEL",
+        "most_recent_tweet_id": "2114532496666661220",
+        "name": "PRECIOUSMETALSHIPPING PETISTA MOGGANDO BOZO",
+        "pinned_tweet_id": "2107199508874502475",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1944591577642618880/1791482540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108256565698367488/EEzBXNIi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66,
+          "following_count": 157,
+          "like_count": 25253,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 4584
+        },
+        "url": "",
+        "username": "kirose_19",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
